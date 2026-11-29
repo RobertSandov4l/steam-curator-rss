@@ -1510,5 +1510,19 @@
     "first_seen": "Sun, 29 Nov 2026 22:20:17 GMT",
     "last_updated": "Sun, 29 Nov 2026 22:20:17 GMT",
     "pub_date": "Sun, 29 Nov 2026 22:20:17 GMT"
+  },
+  "https://store.steampowered.com/app/5549930/KICKDOWN_Highway_Traffic_Racing/": {
+    "curator_id": "9753302",
+    "game_title": "KICKDOWN Highway Traffic Racing",
+    "title": "[Recomendado] KICKDOWN Highway Traffic Racing",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5549930/KICKDOWN_Highway_Traffic_Racing/",
+    "description": "El divertido juego de carreras del clásico Brick Game con gráficos detallados y autos personalizables. El tráfico será tu único enemigo: esquívalo y zigzaguea a toda velocidad en sus 9 modos únicos.",
+    "comments": "",
+    "content_hash": "fec3c7d339",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5549930-KICKDOWN_Highway_Traffic_Racing--fec3c7d339",
+    "first_seen": "Sun, 29 Nov 2026 23:50:17 GMT",
+    "last_updated": "Sun, 29 Nov 2026 23:50:17 GMT",
+    "pub_date": "Sun, 29 Nov 2026 23:50:17 GMT"
   }
 }

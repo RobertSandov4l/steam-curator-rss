@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] KICKDOWN Highway Traffic Racing</title>
+      <link>https://store.steampowered.com/app/5549930/KICKDOWN_Highway_Traffic_Racing/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5549930-KICKDOWN_Highway_Traffic_Racing--fec3c7d339</guid>
+      <pubDate>Sun, 29 Nov 2026 23:50:17 GMT</pubDate>
+      <description>El divertido juego de carreras del clásico Brick Game con gráficos detallados y autos personalizables. El tráfico será tu único enemigo: esquívalo y zigzaguea a toda velocidad en sus 9 modos únicos.</description>
+    </item>
+    <item>
       <title>[Recomendado] Touhou Gomoku</title>
       <link>https://store.steampowered.com/app/5607210/Touhou_Gomoku/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5607210-Touhou_Gomoku--7d1e188350</guid>
@@ -229,14 +236,6 @@
       <pubDate>Tue, 24 Nov 2026 21:20:19 GMT</pubDate>
       <description>Brawler cómico con estética de plastilina para hasta 8 jugadores, campaña, personalización y lanzamiento de objetos. Divertido y bien optimizado, pero con apuntado mejorable.</description>
       <comments>https://juegohispano.com/mensaje/resena-knuckle-creek</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Kick</title>
-      <link>https://store.steampowered.com/app/3760370/Kick/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3760370-Kick--12b08fa5fc</guid>
-      <pubDate>Tue, 24 Nov 2026 21:20:19 GMT</pubDate>
-      <description>Plataformas con física de balón donde llevas a un niño pateando una pelota al colegio en 23 niveles. Sencillo, nostálgico y entretenido, con temporizador opcional y coleccionables.</description>
-      <comments>https://juegohispano.com/mensaje/resena-kick</comments>
     </item>
   </channel>
 </rss>
