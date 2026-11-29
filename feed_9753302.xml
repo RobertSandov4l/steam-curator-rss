@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Touhou Gomoku</title>
+      <link>https://store.steampowered.com/app/5607210/Touhou_Gomoku/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5607210-Touhou_Gomoku--7d1e188350</guid>
+      <pubDate>Sun, 29 Nov 2026 22:20:17 GMT</pubDate>
+      <description>Cinco en raya con cartas de hechizo de Touhou. Muy entretenido, didáctico y desafiante, ideal para retar a sus 9 chicas, aprender gomoku o jugar en multijugador local y en línea.</description>
+    </item>
+    <item>
       <title>[Recomendado] Terrible Lizards</title>
       <link>https://store.steampowered.com/app/2920220/Terrible_Lizards/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2920220-Terrible_Lizards--889242e8fd</guid>
@@ -230,14 +237,6 @@
       <pubDate>Tue, 24 Nov 2026 21:20:19 GMT</pubDate>
       <description>Plataformas con física de balón donde llevas a un niño pateando una pelota al colegio en 23 niveles. Sencillo, nostálgico y entretenido, con temporizador opcional y coleccionables.</description>
       <comments>https://juegohispano.com/mensaje/resena-kick</comments>
-    </item>
-    <item>
-      <title>[Informativo] I Know a Spot</title>
-      <link>https://store.steampowered.com/app/4207100/I_Know_a_Spot/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4207100-I_Know_a_Spot--9448e27936</guid>
-      <pubDate>Tue, 24 Nov 2026 21:10:19 GMT</pubDate>
-      <description>Exploración y campamento sin prisas con vehículo y perro personalizables. Relajante y sencillo, pero con conducción rígida, cámara fija al auto, mapa pequeño y zona de pruebas visible.</description>
-      <comments>https://juegohispano.com/mensaje/resena-i-know-a-spot</comments>
     </item>
   </channel>
 </rss>
