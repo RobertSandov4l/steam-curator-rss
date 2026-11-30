@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] MMA Tactics Martial Arts</title>
+      <link>https://store.steampowered.com/app/5186420/MMA_Tactics_Martial_Arts/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5186420-MMA_Tactics_Martial_Arts--21b519642c</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:27 GMT</pubDate>
+      <description>Simulador MMA de luchadores por turnos. Cumple para pasar el rato por su excelente progresión, pero su jugabilidad simple, interfaz básica y combates repetitivos limitan la experiencia.</description>
+    </item>
+    <item>
       <title>[Recomendado] Yo soy Konrad Voss</title>
       <link>https://store.steampowered.com/app/5577450/Yo_soy_Konrad_Voss/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5577450-Yo_soy_Konrad_Voss--3a057d8ec9</guid>
@@ -221,14 +228,6 @@
       <pubDate>Tue, 24 Nov 2026 22:10:18 GMT</pubDate>
       <description>Party-game caótico y absurdo de cerdos armados en acceso anticipado con 3 modos, físicas torpes y zombis. Divertido con amigos, pero falto de contenido y sin lobbies públicos.</description>
       <comments>https://juegohispano.com/mensaje/resena-pig-king</comments>
-    </item>
-    <item>
-      <title>[Informativo] Permafrost</title>
-      <link>https://store.steampowered.com/app/2254990/Permafrost/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2254990-Permafrost--5292df3e6c</guid>
-      <pubDate>Tue, 24 Nov 2026 22:00:23 GMT</pubDate>
-      <description>Supervivencia invernal en acceso anticipado con construcción, progresión ágil y trama lineal. Buena atmósfera y enfoque narrativo, pero con caídas de FPS, mala IA y multijugador problemático.</description>
-      <comments>https://juegohispano.com/mensaje/resena-permafrost</comments>
     </item>
   </channel>
 </rss>

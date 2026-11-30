@@ -1636,5 +1636,19 @@
     "first_seen": "Mon, 30 Nov 2026 19:30:23 GMT",
     "last_updated": "Mon, 30 Nov 2026 19:30:23 GMT",
     "pub_date": "Mon, 30 Nov 2026 19:30:23 GMT"
+  },
+  "https://store.steampowered.com/app/5186420/MMA_Tactics_Martial_Arts/": {
+    "curator_id": "9753302",
+    "game_title": "MMA Tactics Martial Arts",
+    "title": "[Informativo] MMA Tactics Martial Arts",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5186420/MMA_Tactics_Martial_Arts/",
+    "description": "Simulador MMA de luchadores por turnos. Cumple para pasar el rato por su excelente progresión, pero su jugabilidad simple, interfaz básica y combates repetitivos limitan la experiencia.",
+    "comments": "",
+    "content_hash": "21b519642c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5186420-MMA_Tactics_Martial_Arts--21b519642c",
+    "first_seen": "Mon, 30 Nov 2026 20:00:27 GMT",
+    "last_updated": "Mon, 30 Nov 2026 20:00:27 GMT",
+    "pub_date": "Mon, 30 Nov 2026 20:00:27 GMT"
   }
 }
