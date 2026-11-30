@@ -1748,5 +1748,61 @@
     "first_seen": "Mon, 30 Nov 2026 21:00:24 GMT",
     "last_updated": "Mon, 30 Nov 2026 21:00:24 GMT",
     "pub_date": "Mon, 30 Nov 2026 21:00:24 GMT"
+  },
+  "https://store.steampowered.com/app/4071650/Stream_Train/": {
+    "curator_id": "9753302",
+    "game_title": "Stream Train",
+    "title": "[Informativo] Stream Train",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/4071650/Stream_Train/",
+    "description": "Terror y humor en tren grabando anomalías para ganar donaciones y avanzar por el valle. Buena idea y ambientación, pero con economía dura al inicio y sin salas públicas.",
+    "comments": "https://juegohispano.com/mensaje/resena-stream-train",
+    "content_hash": "85ebe9d898",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4071650-Stream_Train--85ebe9d898",
+    "first_seen": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:10:32 GMT"
+  },
+  "https://store.steampowered.com/app/3325390/Slumber_Realm/": {
+    "curator_id": "9753302",
+    "game_title": "Slumber Realm",
+    "title": "[Recomendado] Slumber Realm",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3325390/Slumber_Realm/",
+    "description": "Roguelite de cartas y dados con ciclo día-noche, presión de peligro y decoración de cuarto. Muy adictivo y estratégico, pero solo en inglés.",
+    "comments": "https://juegohispano.com/mensaje/resena-slumber-realm",
+    "content_hash": "cce70c1535",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3325390-Slumber_Realm--cce70c1535",
+    "first_seen": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:10:32 GMT"
+  },
+  "https://store.steampowered.com/app/4428910/Slots_Skulls/": {
+    "curator_id": "9753302",
+    "game_title": "Slots Skulls",
+    "title": "[Recomendado] Slots Skulls",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4428910/Slots_Skulls/",
+    "description": "Roguelike por turnos con máquina tragamonedas, más de 100 símbolos y modo automático. Adictivo y con buen arte pixelado, pero muy dependiente del azar y con riesgo de romper mejoras.",
+    "comments": "https://juegohispano.com/mensaje/resena-slots-skulls",
+    "content_hash": "aa8c6d1b2a",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4428910-Slots_Skulls--aa8c6d1b2a",
+    "first_seen": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:10:32 GMT"
+  },
+  "https://store.steampowered.com/app/2333000/Silver_Pines/": {
+    "curator_id": "9753302",
+    "game_title": "Silver Pines",
+    "title": "[Recomendado] Silver Pines",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2333000/Silver_Pines/",
+    "description": "Survival horror 2.5D neo-noir con exploración metroidvania, puzles y 3 finales. Gran atmósfera y rotoscopia, pero combate tosco, backtracking pesado y guardado algo tedioso.",
+    "comments": "https://juegohispano.com/mensaje/resena-silver-pines",
+    "content_hash": "728102e25b",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2333000-Silver_Pines--728102e25b",
+    "first_seen": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:10:32 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:10:32 GMT"
   }
 }
