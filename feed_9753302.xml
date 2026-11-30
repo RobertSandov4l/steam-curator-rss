@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] 3 Estrellas</title>
+      <link>https://store.steampowered.com/app/4982580/3_Estrellas/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4982580-3_Estrellas--052b172016</guid>
+      <pubDate>Mon, 30 Nov 2026 03:10:29 GMT</pubDate>
+      <description>Fútbol arcade con temática retro muy disfrutable. Juega partidos de hasta 6 jugadores en local o en línea. Cuenta con torneos y minijuegos variados, además de tener controles accesibles.</description>
+    </item>
+    <item>
       <title>[Recomendado] 2 birds 1 stone</title>
       <link>https://store.steampowered.com/app/5498600/2_birds_1_stone/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5498600-2_birds_1_stone--7727194c1b</guid>
@@ -226,14 +233,6 @@
       <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
       <description>Supervivencia en un archipiélago de 24 islas con exploración libre, construcción, jefes y magia. Progresión gratificante y misteriosa, pero exigente al inicio y con inventario limitado.</description>
       <comments>https://juegohispano.com/mensaje/resena-mayday-the-survival-island</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Legion Was Here</title>
-      <link>https://store.steampowered.com/app/3492120/Legion_Was_Here/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3492120-Legion_Was_Here--440085f314</guid>
-      <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
-      <description>Investigación y deducción donde operas tu rostro y respondes preguntas para suplantar identidades en 6 contratos. Muy original y adictivo, pero sin español y con fallos menores.</description>
-      <comments>https://juegohispano.com/mensaje/resena-legion-was-here</comments>
     </item>
   </channel>
 </rss>

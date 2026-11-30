@@ -1552,5 +1552,19 @@
     "first_seen": "Mon, 30 Nov 2026 00:30:20 GMT",
     "last_updated": "Mon, 30 Nov 2026 00:30:20 GMT",
     "pub_date": "Mon, 30 Nov 2026 00:30:20 GMT"
+  },
+  "https://store.steampowered.com/app/4982580/3_Estrellas/": {
+    "curator_id": "9753302",
+    "game_title": "3 Estrellas",
+    "title": "[Recomendado] 3 Estrellas",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4982580/3_Estrellas/",
+    "description": "Fútbol arcade con temática retro muy disfrutable. Juega partidos de hasta 6 jugadores en local o en línea. Cuenta con torneos y minijuegos variados, además de tener controles accesibles.",
+    "comments": "",
+    "content_hash": "052b172016",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4982580-3_Estrellas--052b172016",
+    "first_seen": "Mon, 30 Nov 2026 03:10:29 GMT",
+    "last_updated": "Mon, 30 Nov 2026 03:10:29 GMT",
+    "pub_date": "Mon, 30 Nov 2026 03:10:29 GMT"
   }
 }
