@@ -2028,5 +2028,19 @@
     "first_seen": "Mon, 30 Nov 2026 21:40:19 GMT",
     "last_updated": "Mon, 30 Nov 2026 21:40:19 GMT",
     "pub_date": "Mon, 30 Nov 2026 21:40:19 GMT"
+  },
+  "https://store.steampowered.com/app/4069200/ComboBench/": {
+    "curator_id": "9753302",
+    "game_title": "ComboBench",
+    "title": "[Recomendado] ComboBench",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4069200/ComboBench/",
+    "description": "Útil herramienta para medir el rendimiento real de tu equipo sin ocupar mucho espacio. Ideal si buscas diagnosticar fallos de potencia o identificar qué componente limita tu computadora.",
+    "comments": "",
+    "content_hash": "f56c099e42",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4069200-ComboBench--f56c099e42",
+    "first_seen": "Mon, 30 Nov 2026 21:50:19 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:50:19 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:50:19 GMT"
   }
 }

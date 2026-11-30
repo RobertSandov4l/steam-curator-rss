@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] ComboBench</title>
+      <link>https://store.steampowered.com/app/4069200/ComboBench/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4069200-ComboBench--f56c099e42</guid>
+      <pubDate>Mon, 30 Nov 2026 21:50:19 GMT</pubDate>
+      <description>Útil herramienta para medir el rendimiento real de tu equipo sin ocupar mucho espacio. Ideal si buscas diagnosticar fallos de potencia o identificar qué componente limita tu computadora.</description>
+    </item>
+    <item>
       <title>[Recomendado] Weed Lord Simulator</title>
       <link>https://store.steampowered.com/app/4825910/Weed_Lord_Simulator/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4825910-Weed_Lord_Simulator--fb061a14fd</guid>
@@ -232,13 +239,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5577450-Yo_soy_Konrad_Voss--3a057d8ec9</guid>
       <pubDate>Mon, 30 Nov 2026 19:30:23 GMT</pubDate>
       <description>Atraviesa el laberinto hasta la verdad en esta aventura de ciencia ficción futurista. Cuenta con controles accesibles, buena banda sonora y mezcla misterio, disparos, conducción y una nave espacial.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Patch Zero</title>
-      <link>https://store.steampowered.com/app/2444400/Patch_Zero/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2444400-Patch_Zero--c4ecc606cb</guid>
-      <pubDate>Mon, 30 Nov 2026 18:10:19 GMT</pubDate>
-      <description>Divertido roguelite donde combates malware en una red infestada. Salva el servidor completando los desafíos, mejorando tu arsenal y adentrándote en la tienda para obtener ventajas permanentes.</description>
     </item>
   </channel>
 </rss>
