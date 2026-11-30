@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Cuida Bien Tu Mandioca</title>
+      <link>https://store.steampowered.com/app/5343830/Cuida_Bien_Tu_Mandioca/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5343830-Cuida_Bien_Tu_Mandioca--f57bc110b7</guid>
+      <pubDate>Mon, 30 Nov 2026 04:50:25 GMT</pubDate>
+      <description>Acogedor idle en pixel art que baila en tu escritorio. Desbloquea decoraciones y personaliza el escenario de tu pequeña mandioca. Tiene invitados, logros divertidos y un minijuego para probar suerte.</description>
+    </item>
+    <item>
       <title>[Recomendado] 3 Estrellas</title>
       <link>https://store.steampowered.com/app/4982580/3_Estrellas/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4982580-3_Estrellas--052b172016</guid>
@@ -225,14 +232,6 @@
       <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
       <description>Puzles y botones contrarreloj con multiplicadores, modo Zen y estética de experimento psicológico. Adictivo y rejugable, pero con cierta repetición y algunos términos sin traducir.</description>
       <comments>https://juegohispano.com/mensaje/resena-neuron-activation</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Mayday The Survival Island</title>
-      <link>https://store.steampowered.com/app/1686230/Mayday_The_Survival_Island/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1686230-Mayday_The_Survival_Island--e8bb535e3e</guid>
-      <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
-      <description>Supervivencia en un archipiélago de 24 islas con exploración libre, construcción, jefes y magia. Progresión gratificante y misteriosa, pero exigente al inicio y con inventario limitado.</description>
-      <comments>https://juegohispano.com/mensaje/resena-mayday-the-survival-island</comments>
     </item>
   </channel>
 </rss>

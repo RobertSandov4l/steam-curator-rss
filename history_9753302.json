@@ -1566,5 +1566,19 @@
     "first_seen": "Mon, 30 Nov 2026 03:10:29 GMT",
     "last_updated": "Mon, 30 Nov 2026 03:10:29 GMT",
     "pub_date": "Mon, 30 Nov 2026 03:10:29 GMT"
+  },
+  "https://store.steampowered.com/app/5343830/Cuida_Bien_Tu_Mandioca/": {
+    "curator_id": "9753302",
+    "game_title": "Cuida Bien Tu Mandioca",
+    "title": "[Recomendado] Cuida Bien Tu Mandioca",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5343830/Cuida_Bien_Tu_Mandioca/",
+    "description": "Acogedor idle en pixel art que baila en tu escritorio. Desbloquea decoraciones y personaliza el escenario de tu pequeña mandioca. Tiene invitados, logros divertidos y un minijuego para probar suerte.",
+    "comments": "",
+    "content_hash": "f57bc110b7",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5343830-Cuida_Bien_Tu_Mandioca--f57bc110b7",
+    "first_seen": "Mon, 30 Nov 2026 04:50:25 GMT",
+    "last_updated": "Mon, 30 Nov 2026 04:50:25 GMT",
+    "pub_date": "Mon, 30 Nov 2026 04:50:25 GMT"
   }
 }
