@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Guildlands</title>
+      <link>https://store.steampowered.com/app/5545970/Guildlands/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5545970-Guildlands--2ce206207d</guid>
+      <pubDate>Mon, 30 Nov 2026 22:30:22 GMT</pubDate>
+      <description>Original idle que mezcla RPG progresivo con comercio entre jugadores. Tu héroe combate, mina y pesca desde la barra de tareas. Perfecto para dejar en segundo plano y probar las diferentes clases.</description>
+    </item>
+    <item>
       <title>[Recomendado] ComboBench</title>
       <link>https://store.steampowered.com/app/4069200/ComboBench/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4069200-ComboBench--f56c099e42</guid>
@@ -232,13 +239,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5186420-MMA_Tactics_Martial_Arts--21b519642c</guid>
       <pubDate>Mon, 30 Nov 2026 20:00:27 GMT</pubDate>
       <description>Simulador MMA de luchadores por turnos. Cumple para pasar el rato por su excelente progresión, pero su jugabilidad simple, interfaz básica y combates repetitivos limitan la experiencia.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Yo soy Konrad Voss</title>
-      <link>https://store.steampowered.com/app/5577450/Yo_soy_Konrad_Voss/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5577450-Yo_soy_Konrad_Voss--3a057d8ec9</guid>
-      <pubDate>Mon, 30 Nov 2026 19:30:23 GMT</pubDate>
-      <description>Atraviesa el laberinto hasta la verdad en esta aventura de ciencia ficción futurista. Cuenta con controles accesibles, buena banda sonora y mezcla misterio, disparos, conducción y una nave espacial.</description>
     </item>
   </channel>
 </rss>

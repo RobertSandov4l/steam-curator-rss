@@ -2042,5 +2042,19 @@
     "first_seen": "Mon, 30 Nov 2026 21:50:19 GMT",
     "last_updated": "Mon, 30 Nov 2026 21:50:19 GMT",
     "pub_date": "Mon, 30 Nov 2026 21:50:19 GMT"
+  },
+  "https://store.steampowered.com/app/5545970/Guildlands/": {
+    "curator_id": "9753302",
+    "game_title": "Guildlands",
+    "title": "[Recomendado] Guildlands",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5545970/Guildlands/",
+    "description": "Original idle que mezcla RPG progresivo con comercio entre jugadores. Tu héroe combate, mina y pesca desde la barra de tareas. Perfecto para dejar en segundo plano y probar las diferentes clases.",
+    "comments": "",
+    "content_hash": "2ce206207d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5545970-Guildlands--2ce206207d",
+    "first_seen": "Mon, 30 Nov 2026 22:30:22 GMT",
+    "last_updated": "Mon, 30 Nov 2026 22:30:22 GMT",
+    "pub_date": "Mon, 30 Nov 2026 22:30:22 GMT"
   }
 }
