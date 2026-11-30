@@ -1972,5 +1972,61 @@
     "first_seen": "Mon, 30 Nov 2026 21:30:23 GMT",
     "last_updated": "Mon, 30 Nov 2026 21:30:23 GMT",
     "pub_date": "Mon, 30 Nov 2026 21:30:23 GMT"
+  },
+  "https://store.steampowered.com/app/4825910/Weed_Lord_Simulator/": {
+    "curator_id": "9753302",
+    "game_title": "Weed Lord Simulator",
+    "title": "[Recomendado] Weed Lord Simulator",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4825910/Weed_Lord_Simulator/",
+    "description": "Simulador en primera persona para crear un imperio de marihuana con cultivo, ventas, automatización y expansión. Sólido y entretenido, pero con conducción extraña y policía torpe.",
+    "comments": "https://juegohispano.com/mensaje/resena-weed-lord-simulator",
+    "content_hash": "fb061a14fd",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4825910-Weed_Lord_Simulator--fb061a14fd",
+    "first_seen": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:40:19 GMT"
+  },
+  "https://store.steampowered.com/app/3960600/Warrior_Cats_Clans_of_the_Forest/": {
+    "curator_id": "9753302",
+    "game_title": "Warrior Cats Clans of the Forest",
+    "title": "[Recomendado] Warrior Cats Clans of the Forest",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3960600/Warrior_Cats_Clans_of_the_Forest/",
+    "description": "RPG de gatos con 4 clanes, historias originales y combates por turnos estilo Pokémon con posturas. Muy entretenido y en español, pero con misiones secundarias básicas.",
+    "comments": "https://juegohispano.com/mensaje/resena-warrior-cats-clans-of-the-forest",
+    "content_hash": "f08739e65a",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3960600-Warrior_Cats_Clans_of_the_Forest--f08739e65a",
+    "first_seen": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:40:19 GMT"
+  },
+  "https://store.steampowered.com/app/5030670/Warehouse_Catastrophe/": {
+    "curator_id": "9753302",
+    "game_title": "Warehouse Catastrophe",
+    "title": "[Recomendado] Warehouse Catastrophe",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5030670/Warehouse_Catastrophe/",
+    "description": "Simulador relajado en primera persona ordenando paquetes tras un desastre felino con mejoras y secretos. Entretenido y sin prisas, pero algo repetitivo y con pasillos similares.",
+    "comments": "https://juegohispano.com/mensaje/resena-warehouse-catastrophe",
+    "content_hash": "a58987be42",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5030670-Warehouse_Catastrophe--a58987be42",
+    "first_seen": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:40:19 GMT"
+  },
+  "https://store.steampowered.com/app/3554630/VMX/": {
+    "curator_id": "9753302",
+    "game_title": "VMX",
+    "title": "[Recomendado] VMX",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3554630/VMX/",
+    "description": "Patio de recreo en RV de BMX, MTB y patinetes con trucos, pintura con espray y multijugador. Divertido y creativo, pero algo falto de profundidad y propenso a mareos.",
+    "comments": "https://juegohispano.com/mensaje/resena-vmx",
+    "content_hash": "53f589db84",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3554630-VMX--53f589db84",
+    "first_seen": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "last_updated": "Mon, 30 Nov 2026 21:40:19 GMT",
+    "pub_date": "Mon, 30 Nov 2026 21:40:19 GMT"
   }
 }
