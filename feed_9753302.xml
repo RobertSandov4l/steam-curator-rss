@@ -5,6 +5,20 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] 2 birds 1 stone</title>
+      <link>https://store.steampowered.com/app/5498600/2_birds_1_stone/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5498600-2_birds_1_stone--7727194c1b</guid>
+      <pubDate>Mon, 30 Nov 2026 00:30:20 GMT</pubDate>
+      <description>El clásico Duck Hunt transformado en un divertido idle. Haz clic, caza aves, véndelas y completa el bestiario. Mejora tu arsenal y recluta cazadores con bumeranes, piedras y lanzallamas a tu equipo.</description>
+    </item>
+    <item>
+      <title>[Recomendado] Kleromancy</title>
+      <link>https://store.steampowered.com/app/4968160/Kleromancy/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4968160-Kleromancy--2e55b5c404</guid>
+      <pubDate>Mon, 30 Nov 2026 00:30:20 GMT</pubDate>
+      <description>Kleromancy combina dados y estrategia en una progresión entretenida. Al principio cuesta entender las sinergias, pero descubrir combinaciones efectivas hace que cada partida sea más satisfactoria.</description>
+    </item>
+    <item>
       <title>[Recomendado] KICKDOWN Highway Traffic Racing</title>
       <link>https://store.steampowered.com/app/5549930/KICKDOWN_Highway_Traffic_Racing/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5549930-KICKDOWN_Highway_Traffic_Racing--fec3c7d339</guid>
@@ -220,22 +234,6 @@
       <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
       <description>Investigación y deducción donde operas tu rostro y respondes preguntas para suplantar identidades en 6 contratos. Muy original y adictivo, pero sin español y con fallos menores.</description>
       <comments>https://juegohispano.com/mensaje/resena-legion-was-here</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Legends of Rock</title>
-      <link>https://store.steampowered.com/app/4227560/Legends_of_Rock/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4227560-Legends_of_Rock--ae003ff7c7</guid>
-      <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
-      <description>Simulador de vida y gestión musical con pixel art en Oslo donde creas una banda, compones temas y tocas en vivo. Carismático y con gran banda sonora rock y metal, aunque el dinero cuesta de reunir.</description>
-      <comments>https://juegohispano.com/mensaje/resena-legends-of-rock-ser-metalero-no-es-facil</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Knuckle Creek</title>
-      <link>https://store.steampowered.com/app/4652930/Knuckle_Creek/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4652930-Knuckle_Creek--8ba596095b</guid>
-      <pubDate>Tue, 24 Nov 2026 21:20:19 GMT</pubDate>
-      <description>Brawler cómico con estética de plastilina para hasta 8 jugadores, campaña, personalización y lanzamiento de objetos. Divertido y bien optimizado, pero con apuntado mejorable.</description>
-      <comments>https://juegohispano.com/mensaje/resena-knuckle-creek</comments>
     </item>
   </channel>
 </rss>

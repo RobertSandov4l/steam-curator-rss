@@ -1524,5 +1524,33 @@
     "first_seen": "Sun, 29 Nov 2026 23:50:17 GMT",
     "last_updated": "Sun, 29 Nov 2026 23:50:17 GMT",
     "pub_date": "Sun, 29 Nov 2026 23:50:17 GMT"
+  },
+  "https://store.steampowered.com/app/5498600/2_birds_1_stone/": {
+    "curator_id": "9753302",
+    "game_title": "2 birds 1 stone",
+    "title": "[Recomendado] 2 birds 1 stone",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5498600/2_birds_1_stone/",
+    "description": "El clásico Duck Hunt transformado en un divertido idle. Haz clic, caza aves, véndelas y completa el bestiario. Mejora tu arsenal y recluta cazadores con bumeranes, piedras y lanzallamas a tu equipo.",
+    "comments": "",
+    "content_hash": "7727194c1b",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5498600-2_birds_1_stone--7727194c1b",
+    "first_seen": "Mon, 30 Nov 2026 00:30:20 GMT",
+    "last_updated": "Mon, 30 Nov 2026 00:30:20 GMT",
+    "pub_date": "Mon, 30 Nov 2026 00:30:20 GMT"
+  },
+  "https://store.steampowered.com/app/4968160/Kleromancy/": {
+    "curator_id": "9753302",
+    "game_title": "Kleromancy",
+    "title": "[Recomendado] Kleromancy",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4968160/Kleromancy/",
+    "description": "Kleromancy combina dados y estrategia en una progresión entretenida. Al principio cuesta entender las sinergias, pero descubrir combinaciones efectivas hace que cada partida sea más satisfactoria.",
+    "comments": "",
+    "content_hash": "2e55b5c404",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4968160-Kleromancy--2e55b5c404",
+    "first_seen": "Mon, 30 Nov 2026 00:30:20 GMT",
+    "last_updated": "Mon, 30 Nov 2026 00:30:20 GMT",
+    "pub_date": "Mon, 30 Nov 2026 00:30:20 GMT"
   }
 }
