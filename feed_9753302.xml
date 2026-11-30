@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Trebuchet Holdem</title>
+      <link>https://store.steampowered.com/app/857650/Trebuchet_Holdem/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-857650-Trebuchet_Holdem--f1a223dc75</guid>
+      <pubDate>Mon, 30 Nov 2026 23:30:28 GMT</pubDate>
+      <description>Derriba fortalezas en esta divertida fusión de póker con estrategia medieval por turnos. Arma tu mazo, desbloquea mejoras y comanda tus tropas para abrirte paso conquistando distintas regiones.</description>
+    </item>
+    <item>
       <title>[Recomendado] Guildlands</title>
       <link>https://store.steampowered.com/app/5545970/Guildlands/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5545970-Guildlands--2ce206207d</guid>
@@ -232,13 +239,6 @@
       <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
       <description>RPG de acción en primera persona retrofantástico con exploración interconectada, espada con movilidad, evolución de armas y gran bestiario. Combate exigente y muy variado.</description>
       <comments>https://juegohispano.com/mensaje/resena-queens-domain</comments>
-    </item>
-    <item>
-      <title>[Informativo] MMA Tactics Martial Arts</title>
-      <link>https://store.steampowered.com/app/5186420/MMA_Tactics_Martial_Arts/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5186420-MMA_Tactics_Martial_Arts--21b519642c</guid>
-      <pubDate>Mon, 30 Nov 2026 20:00:27 GMT</pubDate>
-      <description>Simulador MMA de luchadores por turnos. Cumple para pasar el rato por su excelente progresión, pero su jugabilidad simple, interfaz básica y combates repetitivos limitan la experiencia.</description>
     </item>
   </channel>
 </rss>
