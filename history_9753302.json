@@ -1594,5 +1594,19 @@
     "first_seen": "Mon, 30 Nov 2026 05:10:19 GMT",
     "last_updated": "Mon, 30 Nov 2026 05:10:19 GMT",
     "pub_date": "Mon, 30 Nov 2026 05:10:19 GMT"
+  },
+  "https://store.steampowered.com/app/4021100/留白/": {
+    "curator_id": "9753302",
+    "game_title": "留白",
+    "title": "[Recomendado] 留白",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4021100/留白/",
+    "description": "Emotivo manhua interactivo con minijuegos y buena música. Narra la historia de un hombre arrepentido que recuerda los días que pasó junto a su amada. Muy recomendado para quienes quieran llorar.",
+    "comments": "",
+    "content_hash": "0352e1f05c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4021100--0352e1f05c",
+    "first_seen": "Mon, 30 Nov 2026 17:20:18 GMT",
+    "last_updated": "Mon, 30 Nov 2026 17:20:18 GMT",
+    "pub_date": "Mon, 30 Nov 2026 17:20:18 GMT"
   }
 }

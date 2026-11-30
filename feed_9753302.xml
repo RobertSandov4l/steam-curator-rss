@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] 留白</title>
+      <link>https://store.steampowered.com/app/4021100/留白/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4021100--0352e1f05c</guid>
+      <pubDate>Mon, 30 Nov 2026 17:20:18 GMT</pubDate>
+      <description>Emotivo manhua interactivo con minijuegos y buena música. Narra la historia de un hombre arrepentido que recuerda los días que pasó junto a su amada. Muy recomendado para quienes quieran llorar.</description>
+    </item>
+    <item>
       <title>[Recomendado] DriftyLands</title>
       <link>https://store.steampowered.com/app/5195430/DriftyLands/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5195430-DriftyLands--9e89ca951c</guid>
@@ -224,13 +231,6 @@
       <pubDate>Tue, 24 Nov 2026 22:00:23 GMT</pubDate>
       <description>Supervivencia zombi cooperativa con muerte permanente, escasez de recursos y buen gunplay. Tenso y estratégico con amigos, pero sin progresión en solitario, sin selector de mapas y con caídas de FPS.</description>
       <comments>https://juegohispano.com/mensaje/resena-no-more-room-in-hell-2</comments>
-    </item>
-    <item>
-      <title>[Informativo] ThiccThocc Keyboard Studio</title>
-      <link>https://store.steampowered.com/app/4548640/ThiccThocc_Keyboard_Studio/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4548640-ThiccThocc_Keyboard_Studio--90cd872b20</guid>
-      <pubDate>Tue, 24 Nov 2026 21:50:22 GMT</pubDate>
-      <description>Utilidad que reproduce sonidos de teclados mecánicos reales grabados en estudio tecla por tecla en todo el sistema. Incluye filtros de audio, creación de perfiles propios, soporte para Steam Workshop</description>
     </item>
   </channel>
 </rss>
