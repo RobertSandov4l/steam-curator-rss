@@ -1608,5 +1608,19 @@
     "first_seen": "Mon, 30 Nov 2026 17:20:18 GMT",
     "last_updated": "Mon, 30 Nov 2026 17:20:18 GMT",
     "pub_date": "Mon, 30 Nov 2026 17:20:18 GMT"
+  },
+  "https://store.steampowered.com/app/2444400/Patch_Zero/": {
+    "curator_id": "9753302",
+    "game_title": "Patch Zero",
+    "title": "[Recomendado] Patch Zero",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2444400/Patch_Zero/",
+    "description": "Divertido roguelite donde combates malware en una red infestada. Salva el servidor completando los desafíos, mejorando tu arsenal y adentrándote en la tienda para obtener ventajas permanentes.",
+    "comments": "",
+    "content_hash": "c4ecc606cb",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2444400-Patch_Zero--c4ecc606cb",
+    "first_seen": "Mon, 30 Nov 2026 18:10:19 GMT",
+    "last_updated": "Mon, 30 Nov 2026 18:10:19 GMT",
+    "pub_date": "Mon, 30 Nov 2026 18:10:19 GMT"
   }
 }

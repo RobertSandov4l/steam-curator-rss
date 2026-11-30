@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Patch Zero</title>
+      <link>https://store.steampowered.com/app/2444400/Patch_Zero/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2444400-Patch_Zero--c4ecc606cb</guid>
+      <pubDate>Mon, 30 Nov 2026 18:10:19 GMT</pubDate>
+      <description>Divertido roguelite donde combates malware en una red infestada. Salva el servidor completando los desafíos, mejorando tu arsenal y adentrándote en la tienda para obtener ventajas permanentes.</description>
+    </item>
+    <item>
       <title>[Recomendado] 留白</title>
       <link>https://store.steampowered.com/app/4021100/留白/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4021100--0352e1f05c</guid>
@@ -223,14 +230,6 @@
       <pubDate>Tue, 24 Nov 2026 22:00:23 GMT</pubDate>
       <description>Terror cooperativo en un almacén laberíntico donde completas pedidos contra reloj esquivando criaturas. Divertido para pasar el rato, pero con dinámica individual y visibilidad complicada.</description>
       <comments>https://juegohispano.com/mensaje/resena-overdue</comments>
-    </item>
-    <item>
-      <title>[Recomendado] No More Room in Hell 2</title>
-      <link>https://store.steampowered.com/app/292000/No_More_Room_in_Hell_2/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-292000-No_More_Room_in_Hell_2--2414973b41</guid>
-      <pubDate>Tue, 24 Nov 2026 22:00:23 GMT</pubDate>
-      <description>Supervivencia zombi cooperativa con muerte permanente, escasez de recursos y buen gunplay. Tenso y estratégico con amigos, pero sin progresión en solitario, sin selector de mapas y con caídas de FPS.</description>
-      <comments>https://juegohispano.com/mensaje/resena-no-more-room-in-hell-2</comments>
     </item>
   </channel>
 </rss>
