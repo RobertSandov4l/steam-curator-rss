@@ -1622,5 +1622,19 @@
     "first_seen": "Mon, 30 Nov 2026 18:10:19 GMT",
     "last_updated": "Mon, 30 Nov 2026 18:10:19 GMT",
     "pub_date": "Mon, 30 Nov 2026 18:10:19 GMT"
+  },
+  "https://store.steampowered.com/app/5577450/Yo_soy_Konrad_Voss/": {
+    "curator_id": "9753302",
+    "game_title": "Yo soy Konrad Voss",
+    "title": "[Recomendado] Yo soy Konrad Voss",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5577450/Yo_soy_Konrad_Voss/",
+    "description": "Atraviesa el laberinto hasta la verdad en esta aventura de ciencia ficción futurista. Cuenta con controles accesibles, buena banda sonora y mezcla misterio, disparos, conducción y una nave espacial.",
+    "comments": "",
+    "content_hash": "3a057d8ec9",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5577450-Yo_soy_Konrad_Voss--3a057d8ec9",
+    "first_seen": "Mon, 30 Nov 2026 19:30:23 GMT",
+    "last_updated": "Mon, 30 Nov 2026 19:30:23 GMT",
+    "pub_date": "Mon, 30 Nov 2026 19:30:23 GMT"
   }
 }

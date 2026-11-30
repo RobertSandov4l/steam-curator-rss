@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Yo soy Konrad Voss</title>
+      <link>https://store.steampowered.com/app/5577450/Yo_soy_Konrad_Voss/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5577450-Yo_soy_Konrad_Voss--3a057d8ec9</guid>
+      <pubDate>Mon, 30 Nov 2026 19:30:23 GMT</pubDate>
+      <description>Atraviesa el laberinto hasta la verdad en esta aventura de ciencia ficción futurista. Cuenta con controles accesibles, buena banda sonora y mezcla misterio, disparos, conducción y una nave espacial.</description>
+    </item>
+    <item>
       <title>[Recomendado] Patch Zero</title>
       <link>https://store.steampowered.com/app/2444400/Patch_Zero/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2444400-Patch_Zero--c4ecc606cb</guid>
@@ -222,14 +229,6 @@
       <pubDate>Tue, 24 Nov 2026 22:00:23 GMT</pubDate>
       <description>Supervivencia invernal en acceso anticipado con construcción, progresión ágil y trama lineal. Buena atmósfera y enfoque narrativo, pero con caídas de FPS, mala IA y multijugador problemático.</description>
       <comments>https://juegohispano.com/mensaje/resena-permafrost</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Overdue</title>
-      <link>https://store.steampowered.com/app/4456180/Overdue/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4456180-Overdue--590494d025</guid>
-      <pubDate>Tue, 24 Nov 2026 22:00:23 GMT</pubDate>
-      <description>Terror cooperativo en un almacén laberíntico donde completas pedidos contra reloj esquivando criaturas. Divertido para pasar el rato, pero con dinámica individual y visibilidad complicada.</description>
-      <comments>https://juegohispano.com/mensaje/resena-overdue</comments>
     </item>
   </channel>
 </rss>
