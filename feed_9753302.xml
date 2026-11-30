@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] DriftyLands</title>
+      <link>https://store.steampowered.com/app/5195430/DriftyLands/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5195430-DriftyLands--9e89ca951c</guid>
+      <pubDate>Mon, 30 Nov 2026 05:10:19 GMT</pubDate>
+      <description>Relajante juego vóxel en primera persona con buena progresión de misiones, música lo-fi y construcciones automáticas. Un título sencillo donde admirar el cielo nocturno resulta inolvidable.</description>
+    </item>
+    <item>
       <title>[Recomendado] Cuida Bien Tu Mandioca</title>
       <link>https://store.steampowered.com/app/5343830/Cuida_Bien_Tu_Mandioca/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5343830-Cuida_Bien_Tu_Mandioca--f57bc110b7</guid>
@@ -224,14 +231,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4548640-ThiccThocc_Keyboard_Studio--90cd872b20</guid>
       <pubDate>Tue, 24 Nov 2026 21:50:22 GMT</pubDate>
       <description>Utilidad que reproduce sonidos de teclados mecánicos reales grabados en estudio tecla por tecla en todo el sistema. Incluye filtros de audio, creación de perfiles propios, soporte para Steam Workshop</description>
-    </item>
-    <item>
-      <title>[Recomendado] Neuron Activation</title>
-      <link>https://store.steampowered.com/app/3978110/Neuron_Activation/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3978110-Neuron_Activation--8e12a2e314</guid>
-      <pubDate>Tue, 24 Nov 2026 21:40:19 GMT</pubDate>
-      <description>Puzles y botones contrarreloj con multiplicadores, modo Zen y estética de experimento psicológico. Adictivo y rejugable, pero con cierta repetición y algunos términos sin traducir.</description>
-      <comments>https://juegohispano.com/mensaje/resena-neuron-activation</comments>
     </item>
   </channel>
 </rss>
