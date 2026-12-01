@@ -2154,5 +2154,19 @@
     "first_seen": "Tue, 01 Dec 2026 05:20:18 GMT",
     "last_updated": "Tue, 01 Dec 2026 05:20:18 GMT",
     "pub_date": "Tue, 01 Dec 2026 05:20:18 GMT"
+  },
+  "https://store.steampowered.com/app/5433650/Gaslamp_Cases_12_The_Silent_Codex/": {
+    "curator_id": "9753302",
+    "game_title": "Gaslamp Cases 12 The Silent Codex",
+    "title": "[Informativo] Gaslamp Cases 12 The Silent Codex",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5433650/Gaslamp_Cases_12_The_Silent_Codex/",
+    "description": "Match-3 de misterio donde acompañas a los detectives Morgan y Jack a resolver un asesinato. Ideal para partidas casuales, aunque usa arte de IA y viene sin traducción al español.",
+    "comments": "",
+    "content_hash": "f5f53d6ffc",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5433650-Gaslamp_Cases_12_The_Silent_Codex--f5f53d6ffc",
+    "first_seen": "Tue, 01 Dec 2026 05:50:19 GMT",
+    "last_updated": "Tue, 01 Dec 2026 05:50:19 GMT",
+    "pub_date": "Tue, 01 Dec 2026 05:50:19 GMT"
   }
 }

@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Gaslamp Cases 12 The Silent Codex</title>
+      <link>https://store.steampowered.com/app/5433650/Gaslamp_Cases_12_The_Silent_Codex/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5433650-Gaslamp_Cases_12_The_Silent_Codex--f5f53d6ffc</guid>
+      <pubDate>Tue, 01 Dec 2026 05:50:19 GMT</pubDate>
+      <description>Match-3 de misterio donde acompañas a los detectives Morgan y Jack a resolver un asesinato. Ideal para partidas casuales, aunque usa arte de IA y viene sin traducción al español.</description>
+    </item>
+    <item>
       <title>[Recomendado] Pistara</title>
       <link>https://store.steampowered.com/app/5522780/Pistara/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5522780-Pistara--5ac01ed3b2</guid>
@@ -225,14 +232,6 @@
       <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
       <description>Survival horror 2.5D neo-noir con exploración metroidvania, puzles y 3 finales. Gran atmósfera y rotoscopia, pero combate tosco, backtracking pesado y guardado algo tedioso.</description>
       <comments>https://juegohispano.com/mensaje/resena-silver-pines</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Seferia Matrix</title>
-      <link>https://store.steampowered.com/app/4515500/Seferia_Matrix/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4515500-Seferia_Matrix--33112235cc</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
-      <description>Roguelike mágico estilo Yahtzee con gemas, hechizos y artefactos para escalar daño y crear sinergias. Muy adictivo, pero con fuerte azar; tutorial algo escaso y textos en inglés.</description>
-      <comments>https://juegohispano.com/mensaje/resena-seferia-matrix</comments>
     </item>
   </channel>
 </rss>
