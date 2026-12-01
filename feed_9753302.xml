@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Cinderwake</title>
+      <link>https://store.steampowered.com/app/5404010/Cinderwake/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5404010-Cinderwake--3157761d6f</guid>
+      <pubDate>Tue, 01 Dec 2026 14:10:17 GMT</pubDate>
+      <description>Elige tu personaje, selecciona su clase, gestiona árbol de habilidades, sube de nivel y a su mascota mientras derrotas enemigos cada vez más fuertes y recibe tu recompensa. Dificultad gradual por zona</description>
+    </item>
+    <item>
       <title>[Recomendado] Title II</title>
       <link>https://store.steampowered.com/app/5328940/Title_II/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5328940-Title_II--a2abc161fc</guid>
@@ -223,14 +230,6 @@
       <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
       <description>Roguelite de cartas y dados con ciclo día-noche, presión de peligro y decoración de cuarto. Muy adictivo y estratégico, pero solo en inglés.</description>
       <comments>https://juegohispano.com/mensaje/resena-slumber-realm</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Slots Skulls</title>
-      <link>https://store.steampowered.com/app/4428910/Slots_Skulls/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4428910-Slots_Skulls--aa8c6d1b2a</guid>
-      <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
-      <description>Roguelike por turnos con máquina tragamonedas, más de 100 símbolos y modo automático. Adictivo y con buen arte pixelado, pero muy dependiente del azar y con riesgo de romper mejoras.</description>
-      <comments>https://juegohispano.com/mensaje/resena-slots-skulls</comments>
     </item>
   </channel>
 </rss>

@@ -2182,5 +2182,19 @@
     "first_seen": "Tue, 01 Dec 2026 08:10:19 GMT",
     "last_updated": "Tue, 01 Dec 2026 08:10:19 GMT",
     "pub_date": "Tue, 01 Dec 2026 08:10:19 GMT"
+  },
+  "https://store.steampowered.com/app/5404010/Cinderwake/": {
+    "curator_id": "9753302",
+    "game_title": "Cinderwake",
+    "title": "[Recomendado] Cinderwake",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5404010/Cinderwake/",
+    "description": "Elige tu personaje, selecciona su clase, gestiona árbol de habilidades, sube de nivel y a su mascota mientras derrotas enemigos cada vez más fuertes y recibe tu recompensa. Dificultad gradual por zona",
+    "comments": "",
+    "content_hash": "3157761d6f",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5404010-Cinderwake--3157761d6f",
+    "first_seen": "Tue, 01 Dec 2026 14:10:17 GMT",
+    "last_updated": "Tue, 01 Dec 2026 14:10:17 GMT",
+    "pub_date": "Tue, 01 Dec 2026 14:10:17 GMT"
   }
 }
