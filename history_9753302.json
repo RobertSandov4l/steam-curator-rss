@@ -2126,5 +2126,19 @@
     "first_seen": "Tue, 01 Dec 2026 03:00:24 GMT",
     "last_updated": "Tue, 01 Dec 2026 03:00:24 GMT",
     "pub_date": "Tue, 01 Dec 2026 03:00:24 GMT"
+  },
+  "https://store.steampowered.com/app/5273550/Ecos_de_Valdrenne/": {
+    "curator_id": "9753302",
+    "game_title": "Ecos de Valdrenne",
+    "title": "[Recomendado] Ecos de Valdrenne",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5273550/Ecos_de_Valdrenne/",
+    "description": "JRPG de fantasía oscura por turnos en 2D con jugabilidad sencilla. Utiliza el resonador y reúne a tres desconocidos en una aventura donde anticiparte a los ataques enemigos te garantiza la victoria.",
+    "comments": "",
+    "content_hash": "da258b197e",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5273550-Ecos_de_Valdrenne--da258b197e",
+    "first_seen": "Tue, 01 Dec 2026 04:00:30 GMT",
+    "last_updated": "Tue, 01 Dec 2026 04:00:30 GMT",
+    "pub_date": "Tue, 01 Dec 2026 04:00:30 GMT"
   }
 }

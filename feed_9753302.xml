@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Ecos de Valdrenne</title>
+      <link>https://store.steampowered.com/app/5273550/Ecos_de_Valdrenne/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5273550-Ecos_de_Valdrenne--da258b197e</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:30 GMT</pubDate>
+      <description>JRPG de fantasía oscura por turnos en 2D con jugabilidad sencilla. Utiliza el resonador y reúne a tres desconocidos en una aventura donde anticiparte a los ataques enemigos te garantiza la victoria.</description>
+    </item>
+    <item>
       <title>[Informativo] Gestalt Journey</title>
       <link>https://store.steampowered.com/app/5308360/Gestalt_Journey/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5308360-Gestalt_Journey--500f8610e6</guid>
@@ -227,14 +234,6 @@
       <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
       <description>Cooperativo caótico en submarino hasta 6 jugadores gestionando sistemas, averías, misiones y krakens. Muy divertido y pulido en Steam Deck, ideal en grupo aunque exigente en coordinación.</description>
       <comments>https://juegohispano.com/mensaje/resena-sonar</comments>
-    </item>
-    <item>
-      <title>[Recomendado] ROLLA</title>
-      <link>https://store.steampowered.com/app/3975830/ROLLA/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3975830-ROLLA--cbd42d57de</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
-      <description>Arcade de terror gore donde ruedas como masa de carne devorando y destruyendo en 8 niveles con rankings. Muy adictivo y desenfadado, pero mejor con mando y con final nuclear.</description>
-      <comments>https://juegohispano.com/mensaje/resena-rolla</comments>
     </item>
   </channel>
 </rss>
