@@ -2168,5 +2168,19 @@
     "first_seen": "Tue, 01 Dec 2026 05:50:19 GMT",
     "last_updated": "Tue, 01 Dec 2026 05:50:19 GMT",
     "pub_date": "Tue, 01 Dec 2026 05:50:19 GMT"
+  },
+  "https://store.steampowered.com/app/5328940/Title_II/": {
+    "curator_id": "9753302",
+    "game_title": "Title II",
+    "title": "[Recomendado] Title II",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5328940/Title_II/",
+    "description": "Simulador de venta clandestina de armas. Ensambla pistolas a mano, soborna policías y expande tu negocio. Jugabilidad decente y gráficos toscos, pero cuenta con modo cooperativo de hasta 8 jugadores.",
+    "comments": "",
+    "content_hash": "a2abc161fc",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5328940-Title_II--a2abc161fc",
+    "first_seen": "Tue, 01 Dec 2026 08:10:19 GMT",
+    "last_updated": "Tue, 01 Dec 2026 08:10:19 GMT",
+    "pub_date": "Tue, 01 Dec 2026 08:10:19 GMT"
   }
 }

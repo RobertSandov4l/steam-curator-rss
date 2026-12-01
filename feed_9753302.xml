@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Title II</title>
+      <link>https://store.steampowered.com/app/5328940/Title_II/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5328940-Title_II--a2abc161fc</guid>
+      <pubDate>Tue, 01 Dec 2026 08:10:19 GMT</pubDate>
+      <description>Simulador de venta clandestina de armas. Ensambla pistolas a mano, soborna policías y expande tu negocio. Jugabilidad decente y gráficos toscos, pero cuenta con modo cooperativo de hasta 8 jugadores.</description>
+    </item>
+    <item>
       <title>[Informativo] Gaslamp Cases 12 The Silent Codex</title>
       <link>https://store.steampowered.com/app/5433650/Gaslamp_Cases_12_The_Silent_Codex/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5433650-Gaslamp_Cases_12_The_Silent_Codex--f5f53d6ffc</guid>
@@ -224,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
       <description>Roguelike por turnos con máquina tragamonedas, más de 100 símbolos y modo automático. Adictivo y con buen arte pixelado, pero muy dependiente del azar y con riesgo de romper mejoras.</description>
       <comments>https://juegohispano.com/mensaje/resena-slots-skulls</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Silver Pines</title>
-      <link>https://store.steampowered.com/app/2333000/Silver_Pines/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2333000-Silver_Pines--728102e25b</guid>
-      <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
-      <description>Survival horror 2.5D neo-noir con exploración metroidvania, puzles y 3 finales. Gran atmósfera y rotoscopia, pero combate tosco, backtracking pesado y guardado algo tedioso.</description>
-      <comments>https://juegohispano.com/mensaje/resena-silver-pines</comments>
     </item>
   </channel>
 </rss>
