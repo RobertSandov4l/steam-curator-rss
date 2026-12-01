@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Gestalt Journey</title>
+      <link>https://store.steampowered.com/app/5308360/Gestalt_Journey/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5308360-Gestalt_Journey--500f8610e6</guid>
+      <pubDate>Tue, 01 Dec 2026 03:00:24 GMT</pubDate>
+      <description>Clicker sobre la historia de la terapia Gestalt donde ganas seguidores y aprendes psicología. Sus datos históricos están muy bien cuidados, aunque parece más un programa educativo que un juego.</description>
+    </item>
+    <item>
       <title>[Recomendado] Wonder Garden Desktop Plants</title>
       <link>https://store.steampowered.com/app/5441740/Wonder_Garden_Desktop_Plants/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5441740-Wonder_Garden_Desktop_Plants--4fb5325158</guid>
@@ -228,14 +235,6 @@
       <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
       <description>Arcade de terror gore donde ruedas como masa de carne devorando y destruyendo en 8 niveles con rankings. Muy adictivo y desenfadado, pero mejor con mando y con final nuclear.</description>
       <comments>https://juegohispano.com/mensaje/resena-rolla</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Rise of the Merchants</title>
-      <link>https://store.steampowered.com/app/5031210/Rise_of_the_Merchants/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5031210-Rise_of_the_Merchants--cd70ee3736</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
-      <description>Estrategia y simulación comercial medieval en acceso anticipado con mundo multijugador persistente, caravanas, aldeanos y decisiones. Muy social y rejugable, con español y Steam Deck.</description>
-      <comments>https://juegohispano.com/mensaje/resena-rise-of-the-merchants</comments>
     </item>
   </channel>
 </rss>

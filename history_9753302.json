@@ -2112,5 +2112,19 @@
     "first_seen": "Tue, 01 Dec 2026 02:20:29 GMT",
     "last_updated": "Tue, 01 Dec 2026 02:20:29 GMT",
     "pub_date": "Tue, 01 Dec 2026 02:20:29 GMT"
+  },
+  "https://store.steampowered.com/app/5308360/Gestalt_Journey/": {
+    "curator_id": "9753302",
+    "game_title": "Gestalt Journey",
+    "title": "[Informativo] Gestalt Journey",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5308360/Gestalt_Journey/",
+    "description": "Clicker sobre la historia de la terapia Gestalt donde ganas seguidores y aprendes psicología. Sus datos históricos están muy bien cuidados, aunque parece más un programa educativo que un juego.",
+    "comments": "",
+    "content_hash": "500f8610e6",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5308360-Gestalt_Journey--500f8610e6",
+    "first_seen": "Tue, 01 Dec 2026 03:00:24 GMT",
+    "last_updated": "Tue, 01 Dec 2026 03:00:24 GMT",
+    "pub_date": "Tue, 01 Dec 2026 03:00:24 GMT"
   }
 }
