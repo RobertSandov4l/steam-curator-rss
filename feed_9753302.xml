@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Pistara</title>
+      <link>https://store.steampowered.com/app/5522780/Pistara/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5522780-Pistara--5ac01ed3b2</guid>
+      <pubDate>Tue, 01 Dec 2026 05:20:18 GMT</pubDate>
+      <description>Entretenido juego de misterio y deducción lógica donde investigas distintos casos. Conviértete en detective primerizo, reconstruye la escena del crimen y halla al culpable.</description>
+    </item>
+    <item>
       <title>[Recomendado] Ecos de Valdrenne</title>
       <link>https://store.steampowered.com/app/5273550/Ecos_de_Valdrenne/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5273550-Ecos_de_Valdrenne--da258b197e</guid>
@@ -226,14 +233,6 @@
       <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
       <description>Roguelike mágico estilo Yahtzee con gemas, hechizos y artefactos para escalar daño y crear sinergias. Muy adictivo, pero con fuerte azar; tutorial algo escaso y textos en inglés.</description>
       <comments>https://juegohispano.com/mensaje/resena-seferia-matrix</comments>
-    </item>
-    <item>
-      <title>[Recomendado] SONAR Submarine Operators Not Actually Ready</title>
-      <link>https://store.steampowered.com/app/4096830/SONAR_Submarine_Operators_Not_Actually_Ready/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4096830-SONAR_Submarine_Operators_Not_Actually_Ready--c26ce8e0f9</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
-      <description>Cooperativo caótico en submarino hasta 6 jugadores gestionando sistemas, averías, misiones y krakens. Muy divertido y pulido en Steam Deck, ideal en grupo aunque exigente en coordinación.</description>
-      <comments>https://juegohispano.com/mensaje/resena-sonar</comments>
     </item>
   </channel>
 </rss>

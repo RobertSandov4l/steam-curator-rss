@@ -2140,5 +2140,19 @@
     "first_seen": "Tue, 01 Dec 2026 04:00:30 GMT",
     "last_updated": "Tue, 01 Dec 2026 04:00:30 GMT",
     "pub_date": "Tue, 01 Dec 2026 04:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/5522780/Pistara/": {
+    "curator_id": "9753302",
+    "game_title": "Pistara",
+    "title": "[Recomendado] Pistara",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5522780/Pistara/",
+    "description": "Entretenido juego de misterio y deducción lógica donde investigas distintos casos. Conviértete en detective primerizo, reconstruye la escena del crimen y halla al culpable.",
+    "comments": "",
+    "content_hash": "5ac01ed3b2",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5522780-Pistara--5ac01ed3b2",
+    "first_seen": "Tue, 01 Dec 2026 05:20:18 GMT",
+    "last_updated": "Tue, 01 Dec 2026 05:20:18 GMT",
+    "pub_date": "Tue, 01 Dec 2026 05:20:18 GMT"
   }
 }
