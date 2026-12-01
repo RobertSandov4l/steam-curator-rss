@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Wonder Garden Desktop Plants</title>
+      <link>https://store.steampowered.com/app/5441740/Wonder_Garden_Desktop_Plants/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5441740-Wonder_Garden_Desktop_Plants--4fb5325158</guid>
+      <pubDate>Tue, 01 Dec 2026 02:20:29 GMT</pubDate>
+      <description>Un jardín idle de escritorio donde cultivas plantas únicas y decoras repisas a tu gusto. Ideal si buscas un fondo relajante mientras realizas tus actividades diarias frente a la computadora.</description>
+    </item>
+    <item>
       <title>[Recomendado] Good President Simulator</title>
       <link>https://store.steampowered.com/app/5354450/Good_President_Simulator/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5354450-Good_President_Simulator--1abda4427a</guid>
@@ -229,14 +236,6 @@
       <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
       <description>Estrategia y simulación comercial medieval en acceso anticipado con mundo multijugador persistente, caravanas, aldeanos y decisiones. Muy social y rejugable, con español y Steam Deck.</description>
       <comments>https://juegohispano.com/mensaje/resena-rise-of-the-merchants</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Rat Game</title>
-      <link>https://store.steampowered.com/app/3347910/Rat_Game/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3347910-Rat_Game--e0442b494f</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
-      <description>Multijugador asimétrico y cooperativo en una cocina donde ratas sabotean un restaurante o juegas como chef. Divertido con amigos y chat de voz, pero exigente en solitario y con un solo mapa.</description>
-      <comments>https://juegohispano.com/mensaje/resena-rat-game</comments>
     </item>
   </channel>
 </rss>
