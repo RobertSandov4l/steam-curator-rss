@@ -2084,5 +2084,19 @@
     "first_seen": "Tue, 01 Dec 2026 00:30:26 GMT",
     "last_updated": "Tue, 01 Dec 2026 00:30:26 GMT",
     "pub_date": "Tue, 01 Dec 2026 00:30:26 GMT"
+  },
+  "https://store.steampowered.com/app/5354450/Good_President_Simulator/": {
+    "curator_id": "9753302",
+    "game_title": "Good President Simulator",
+    "title": "[Recomendado] Good President Simulator",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5354450/Good_President_Simulator/",
+    "description": "Divertido simulador presidencial donde tú tienes el control. Aprueba o rechaza leyes, enfrenta el juicio público y mira cómo tus decisiones se reflejan en el periódico al día siguiente.",
+    "comments": "",
+    "content_hash": "1abda4427a",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5354450-Good_President_Simulator--1abda4427a",
+    "first_seen": "Tue, 01 Dec 2026 01:20:19 GMT",
+    "last_updated": "Tue, 01 Dec 2026 01:20:19 GMT",
+    "pub_date": "Tue, 01 Dec 2026 01:20:19 GMT"
   }
 }
