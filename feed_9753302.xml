@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Visual Novel</title>
+      <link>https://store.steampowered.com/app/5498410/Visual_Novel/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5498410-Visual_Novel--c8152b54cd</guid>
+      <pubDate>Tue, 01 Dec 2026 00:30:26 GMT</pubDate>
+      <description>Aventura de detectives con arte de IA donde el final depende de tus decisiones. Su nombre suena genérico, pero ofrece una historia noir económica y atrapante, aunque no tiene traducción al español.</description>
+    </item>
+    <item>
       <title>[Recomendado] Trebuchet Holdem</title>
       <link>https://store.steampowered.com/app/857650/Trebuchet_Holdem/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-857650-Trebuchet_Holdem--f1a223dc75</guid>
@@ -231,14 +238,6 @@
       <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
       <description>Matamarcianos clásico de 1994 remasterizado en 3D con cápsula Fuerza, disparos cargados y alta dificultad. Muy fiel y espectacular, pero con caídas de FPS en el nivel 3 y audio extra de pago.</description>
       <comments>https://juegohispano.com/mensaje/resena-r-type-dimensions-3</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Queens Domain</title>
-      <link>https://store.steampowered.com/app/1799840/Queens_Domain/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1799840-Queens_Domain--5583a3179d</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:24 GMT</pubDate>
-      <description>RPG de acción en primera persona retrofantástico con exploración interconectada, espada con movilidad, evolución de armas y gran bestiario. Combate exigente y muy variado.</description>
-      <comments>https://juegohispano.com/mensaje/resena-queens-domain</comments>
     </item>
   </channel>
 </rss>

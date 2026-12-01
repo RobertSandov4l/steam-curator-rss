@@ -2070,5 +2070,19 @@
     "first_seen": "Mon, 30 Nov 2026 23:30:28 GMT",
     "last_updated": "Mon, 30 Nov 2026 23:30:28 GMT",
     "pub_date": "Mon, 30 Nov 2026 23:30:28 GMT"
+  },
+  "https://store.steampowered.com/app/5498410/Visual_Novel/": {
+    "curator_id": "9753302",
+    "game_title": "Visual Novel",
+    "title": "[Informativo] Visual Novel",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5498410/Visual_Novel/",
+    "description": "Aventura de detectives con arte de IA donde el final depende de tus decisiones. Su nombre suena genérico, pero ofrece una historia noir económica y atrapante, aunque no tiene traducción al español.",
+    "comments": "",
+    "content_hash": "c8152b54cd",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5498410-Visual_Novel--c8152b54cd",
+    "first_seen": "Tue, 01 Dec 2026 00:30:26 GMT",
+    "last_updated": "Tue, 01 Dec 2026 00:30:26 GMT",
+    "pub_date": "Tue, 01 Dec 2026 00:30:26 GMT"
   }
 }
