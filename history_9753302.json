@@ -2238,5 +2238,19 @@
     "first_seen": "Fri, 04 Dec 2026 02:10:19 GMT",
     "last_updated": "Fri, 04 Dec 2026 02:10:19 GMT",
     "pub_date": "Fri, 04 Dec 2026 02:10:19 GMT"
+  },
+  "https://store.steampowered.com/app/3498700/Appulse/": {
+    "curator_id": "9753302",
+    "game_title": "Appulse",
+    "title": "[Recomendado] Appulse",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3498700/Appulse/",
+    "description": "Un roguelite de pinball y disparos adictivo, pulido y con gran rejugabilidad. Una compra muy recomendable para los amantes de la acción arcade.",
+    "comments": "https://juegohispano.com/mensaje/resena-appulse",
+    "content_hash": "6bee80ee15",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3498700-Appulse--6bee80ee15",
+    "first_seen": "Fri, 04 Dec 2026 02:40:19 GMT",
+    "last_updated": "Fri, 04 Dec 2026 02:40:19 GMT",
+    "pub_date": "Fri, 04 Dec 2026 02:40:19 GMT"
   }
 }

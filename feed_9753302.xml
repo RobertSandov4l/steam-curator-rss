@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Appulse</title>
+      <link>https://store.steampowered.com/app/3498700/Appulse/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3498700-Appulse--6bee80ee15</guid>
+      <pubDate>Fri, 04 Dec 2026 02:40:19 GMT</pubDate>
+      <description>Un roguelite de pinball y disparos adictivo, pulido y con gran rejugabilidad. Una compra muy recomendable para los amantes de la acción arcade.</description>
+      <comments>https://juegohispano.com/mensaje/resena-appulse</comments>
+    </item>
+    <item>
       <title>[Recomendado] Amazing Slot Survivor ASS</title>
       <link>https://store.steampowered.com/app/4582650/Amazing_Slot_Survivor_ASS/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4582650-Amazing_Slot_Survivor_ASS--a3f2f43a8f</guid>
@@ -222,14 +230,6 @@
       <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
       <description>Novela visual interactiva con actores reales, romance, decisiones con peso y opción para retroceder. Carismática y entretenida, pero sin español.</description>
       <comments>https://juegohispano.com/mensaje/resena-the-fame-game-ii-l-a-heartbreaker</comments>
-    </item>
-    <item>
-      <title>[Informativo] The Boss Gangster Criminal Empire</title>
-      <link>https://store.steampowered.com/app/2774040/The_Boss_Gangster_Criminal_Empire/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2774040-The_Boss_Gangster_Criminal_Empire--84955a82a0</guid>
-      <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
-      <description>Mundo abierto criminal y gestión de imperio con negocios, bandas y oficios. Buena faceta empresarial y ambiente, pero con policía poco exigente y animaciones rígidas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-boss-gangster-criminal-empire</comments>
     </item>
   </channel>
 </rss>
