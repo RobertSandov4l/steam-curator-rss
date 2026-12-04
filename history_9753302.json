@@ -2266,5 +2266,19 @@
     "first_seen": "Fri, 04 Dec 2026 03:00:26 GMT",
     "last_updated": "Fri, 04 Dec 2026 03:00:26 GMT",
     "pub_date": "Fri, 04 Dec 2026 03:00:26 GMT"
+  },
+  "https://store.steampowered.com/app/2873750/Pool_of_Madness/": {
+    "curator_id": "9753302",
+    "game_title": "Pool of Madness",
+    "title": "[Recomendado] Pool of Madness",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2873750/Pool_of_Madness/",
+    "description": "Pool of Madness, un roguelite de pool y terror psicológico a bordo de un barco maldito. Adictivo y lleno de ideas, aunque el miedo se queda corto.",
+    "comments": "https://juegohispano.com/mensaje/resena-pool-of-madness",
+    "content_hash": "43034d3363",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2873750-Pool_of_Madness--43034d3363",
+    "first_seen": "Fri, 04 Dec 2026 05:30:22 GMT",
+    "last_updated": "Fri, 04 Dec 2026 05:30:22 GMT",
+    "pub_date": "Fri, 04 Dec 2026 05:30:22 GMT"
   }
 }

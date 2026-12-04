@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Pool of Madness</title>
+      <link>https://store.steampowered.com/app/2873750/Pool_of_Madness/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2873750-Pool_of_Madness--43034d3363</guid>
+      <pubDate>Fri, 04 Dec 2026 05:30:22 GMT</pubDate>
+      <description>Pool of Madness, un roguelite de pool y terror psicológico a bordo de un barco maldito. Adictivo y lleno de ideas, aunque el miedo se queda corto.</description>
+      <comments>https://juegohispano.com/mensaje/resena-pool-of-madness</comments>
+    </item>
+    <item>
       <title>[Recomendado] A Game About Digging A Hole Together</title>
       <link>https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4018610-A_Game_About_Digging_A_Hole_Together--c320ed57af</guid>
@@ -222,14 +230,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3120010-Kipple--ab2662613d</guid>
       <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
       <description>Simpática mascota virtual que te acompaña desde el escritorio. Puedes charlar con ella y acariciarla, además genera criaturas únicas que se pueden intercambiar en el mercado de Steam.</description>
-    </item>
-    <item>
-      <title>[Recomendado] The Red Cathedral</title>
-      <link>https://store.steampowered.com/app/3239710/The_Red_Cathedral/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3239710-The_Red_Cathedral--719b1c4ae7</guid>
-      <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
-      <description>Juego de mesa digital sobre construir la Catedral de San Basilio con dados, cartas, rublos e influencia. Estratégico y con buen arte 2D, pero con música repetitiva.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-red-cathedral</comments>
     </item>
   </channel>
 </rss>
