@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] A Game About Digging A Hole Together</title>
+      <link>https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4018610-A_Game_About_Digging_A_Hole_Together--c320ed57af</guid>
+      <pubDate>Fri, 04 Dec 2026 03:00:26 GMT</pubDate>
+      <description>Cavar, vender y mejorar en cooperativo es un bucle tan simple como adictivo. Se queda corto y le falta música, pero engancha y merece la pena.</description>
+      <comments>https://juegohispano.com/mensaje/resena-a-game-about-digging-a-hole-together</comments>
+    </item>
+    <item>
       <title>[Recomendado] Appulse</title>
       <link>https://store.steampowered.com/app/3498700/Appulse/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3498700-Appulse--6bee80ee15</guid>
@@ -222,14 +230,6 @@
       <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
       <description>Juego de mesa digital sobre construir la Catedral de San Basilio con dados, cartas, rublos e influencia. Estratégico y con buen arte 2D, pero con música repetitiva.</description>
       <comments>https://juegohispano.com/mensaje/resena-the-red-cathedral</comments>
-    </item>
-    <item>
-      <title>[Recomendado] The Fame Game II LA Heartbreaker</title>
-      <link>https://store.steampowered.com/app/4870960/The_Fame_Game_II_LA_Heartbreaker/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4870960-The_Fame_Game_II_LA_Heartbreaker--eb33c8f733</guid>
-      <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
-      <description>Novela visual interactiva con actores reales, romance, decisiones con peso y opción para retroceder. Carismática y entretenida, pero sin español.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-fame-game-ii-l-a-heartbreaker</comments>
     </item>
   </channel>
 </rss>
