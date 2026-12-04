@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Origament A Paper Adventure</title>
+      <link>https://store.steampowered.com/app/3448430/Origament_A_Paper_Adventure/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3448430-Origament_A_Paper_Adventure--3d3c8280ef</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:23 GMT</pubDate>
+      <description>Aventura relajante de puzles y transformaciones de origami. Su variedad visual y fluidez compensan una cámara mejorable y la falta de incentivo para las monedas. Recomendable para explorar sin prisas.</description>
+      <comments>https://juegohispano.com/mensaje/resena-origament-a-paper-adventure</comments>
+    </item>
+    <item>
       <title>[Recomendado] Cinderwake</title>
       <link>https://store.steampowered.com/app/5404010/Cinderwake/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5404010-Cinderwake--3157761d6f</guid>
@@ -222,14 +230,6 @@
       <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
       <description>Terror y humor en tren grabando anomalías para ganar donaciones y avanzar por el valle. Buena idea y ambientación, pero con economía dura al inicio y sin salas públicas.</description>
       <comments>https://juegohispano.com/mensaje/resena-stream-train</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Slumber Realm</title>
-      <link>https://store.steampowered.com/app/3325390/Slumber_Realm/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3325390-Slumber_Realm--cce70c1535</guid>
-      <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
-      <description>Roguelite de cartas y dados con ciclo día-noche, presión de peligro y decoración de cuarto. Muy adictivo y estratégico, pero solo en inglés.</description>
-      <comments>https://juegohispano.com/mensaje/resena-slumber-realm</comments>
     </item>
   </channel>
 </rss>
