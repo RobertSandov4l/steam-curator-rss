@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Coffee Talk Episode 2 Hibiscus Butterfly</title>
+      <link>https://store.steampowered.com/app/1663220/Coffee_Talk_Episode_2_Hibiscus_Butterfly/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1663220-Coffee_Talk_Episode_2_Hibiscus_Butterfly--b4f25b2866</guid>
+      <pubDate>Fri, 04 Dec 2026 01:50:17 GMT</pubDate>
+      <description>Una secuela tranquila y cálida que brilla por sus personajes y conversaciones, aunque repite la fórmula con pocas novedades. Ideal si buscas historias cotidianas y un ambiente relajante.</description>
+      <comments>https://juegohispano.com/mensaje/resena-coffee-talk-episode-2-hibiscus-butterfly</comments>
+    </item>
+    <item>
       <title>[Recomendado] Origament A Paper Adventure</title>
       <link>https://store.steampowered.com/app/3448430/Origament_A_Paper_Adventure/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3448430-Origament_A_Paper_Adventure--3d3c8280ef</guid>
@@ -222,14 +230,6 @@
       <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
       <description>Simulador de tienda de coches en miniatura con cajas sorpresa, colección y carreras. Entretenido para coleccionistas, pero con rutina repetitiva, modelos parecidos y atascos.</description>
       <comments>https://juegohispano.com/mensaje/resena-supercar-collection-simulator</comments>
-    </item>
-    <item>
-      <title>[Informativo] Stream Train</title>
-      <link>https://store.steampowered.com/app/4071650/Stream_Train/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4071650-Stream_Train--85ebe9d898</guid>
-      <pubDate>Mon, 30 Nov 2026 21:10:32 GMT</pubDate>
-      <description>Terror y humor en tren grabando anomalías para ganar donaciones y avanzar por el valle. Buena idea y ambientación, pero con economía dura al inicio y sin salas públicas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-stream-train</comments>
     </item>
   </channel>
 </rss>
