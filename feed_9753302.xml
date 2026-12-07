@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Company of Heroes 3</title>
+      <link>https://store.steampowered.com/app/1677280/Company_of_Heroes_3/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1677280-Company_of_Heroes_3--774d3e407e</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:25 GMT</pubDate>
+      <description>Combate táctico sólido y campañas variadas, con un DLC que brilla en lo narrativo y mecánico. Pese a pequeños fallos de rutas en vehículos, sigue siendo referente en estrategia para un jugador.</description>
+      <comments>https://juegohispano.com/mensaje/resena-company-of-heroes-3</comments>
+    </item>
+    <item>
       <title>[Recomendado] Pool of Madness</title>
       <link>https://store.steampowered.com/app/2873750/Pool_of_Madness/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2873750-Pool_of_Madness--43034d3363</guid>
@@ -223,13 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
       <description>Investigación detectivesca en primera persona en una mansión con reloj por acciones, deducción y horarios. Gran misterio y estilo cómic, pero con mucho texto y solo en inglés.</description>
       <comments>https://juegohispano.com/mensaje/the-seance-of-blake-manor-resena</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Kipple</title>
-      <link>https://store.steampowered.com/app/3120010/Kipple/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3120010-Kipple--ab2662613d</guid>
-      <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
-      <description>Simpática mascota virtual que te acompaña desde el escritorio. Puedes charlar con ella y acariciarla, además genera criaturas únicas que se pueden intercambiar en el mercado de Steam.</description>
     </item>
   </channel>
 </rss>

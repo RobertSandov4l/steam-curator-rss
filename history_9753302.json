@@ -2280,5 +2280,19 @@
     "first_seen": "Fri, 04 Dec 2026 05:30:22 GMT",
     "last_updated": "Fri, 04 Dec 2026 05:30:22 GMT",
     "pub_date": "Fri, 04 Dec 2026 05:30:22 GMT"
+  },
+  "https://store.steampowered.com/app/1677280/Company_of_Heroes_3/": {
+    "curator_id": "9753302",
+    "game_title": "Company of Heroes 3",
+    "title": "[Recomendado] Company of Heroes 3",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1677280/Company_of_Heroes_3/",
+    "description": "Combate táctico sólido y campañas variadas, con un DLC que brilla en lo narrativo y mecánico. Pese a pequeños fallos de rutas en vehículos, sigue siendo referente en estrategia para un jugador.",
+    "comments": "https://juegohispano.com/mensaje/resena-company-of-heroes-3",
+    "content_hash": "774d3e407e",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1677280-Company_of_Heroes_3--774d3e407e",
+    "first_seen": "Mon, 07 Dec 2026 19:00:25 GMT",
+    "last_updated": "Mon, 07 Dec 2026 19:00:25 GMT",
+    "pub_date": "Mon, 07 Dec 2026 19:00:25 GMT"
   }
 }
