@@ -2294,5 +2294,19 @@
     "first_seen": "Mon, 07 Dec 2026 19:00:25 GMT",
     "last_updated": "Mon, 07 Dec 2026 19:00:25 GMT",
     "pub_date": "Mon, 07 Dec 2026 19:00:25 GMT"
+  },
+  "https://store.steampowered.com/app/4110770/Apple_Crumble/": {
+    "curator_id": "9753302",
+    "game_title": "Apple Crumble",
+    "title": "[Recomendado] Apple Crumble",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4110770/Apple_Crumble/",
+    "description": "Aventura narrativa corta y muy acogedora que brilla por sus actuaciones de voz y el giro de su historia. Ideal para jugadores sin experiencia, aunque solo está en inglés.",
+    "comments": "https://juegohispano.com/mensaje/resena-apple-crumble",
+    "content_hash": "3b4289d77c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4110770-Apple_Crumble--3b4289d77c",
+    "first_seen": "Mon, 07 Dec 2026 19:40:17 GMT",
+    "last_updated": "Mon, 07 Dec 2026 19:40:17 GMT",
+    "pub_date": "Mon, 07 Dec 2026 19:40:17 GMT"
   }
 }

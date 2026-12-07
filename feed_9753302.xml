@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Apple Crumble</title>
+      <link>https://store.steampowered.com/app/4110770/Apple_Crumble/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4110770-Apple_Crumble--3b4289d77c</guid>
+      <pubDate>Mon, 07 Dec 2026 19:40:17 GMT</pubDate>
+      <description>Aventura narrativa corta y muy acogedora que brilla por sus actuaciones de voz y el giro de su historia. Ideal para jugadores sin experiencia, aunque solo está en inglés.</description>
+      <comments>https://juegohispano.com/mensaje/resena-apple-crumble</comments>
+    </item>
+    <item>
       <title>[Recomendado] Company of Heroes 3</title>
       <link>https://store.steampowered.com/app/1677280/Company_of_Heroes_3/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1677280-Company_of_Heroes_3--774d3e407e</guid>
@@ -223,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
       <description>Roguelite cooperativo de hordas con magos, combos de hechizos y fuego amigo hasta 4 jugadores. Divertido y fluido, pero con inicio duro en solitario y buscador algo lento.</description>
       <comments>https://juegohispano.com/mensaje/resena-the-spell-brigade</comments>
-    </item>
-    <item>
-      <title>[Recomendado] The Séance of Blake Manor</title>
-      <link>https://store.steampowered.com/app/1395520/The_Séance_of_Blake_Manor/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1395520-The_S-ance_of_Blake_Manor--bc1c4cdc38</guid>
-      <pubDate>Mon, 30 Nov 2026 21:20:28 GMT</pubDate>
-      <description>Investigación detectivesca en primera persona en una mansión con reloj por acciones, deducción y horarios. Gran misterio y estilo cómic, pero con mucho texto y solo en inglés.</description>
-      <comments>https://juegohispano.com/mensaje/the-seance-of-blake-manor-resena</comments>
     </item>
   </channel>
 </rss>
