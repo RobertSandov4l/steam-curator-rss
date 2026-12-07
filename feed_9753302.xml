@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Quadrillion Carrots</title>
+      <link>https://store.steampowered.com/app/5152560/Quadrillion_Carrots/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5152560-Quadrillion_Carrots--e0770ef669</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:25 GMT</pubDate>
+      <description>Un simulador incremental relajante y adictivo donde pasas de arrancar zanahorias a mano a automatizar campos enteros con robots y herramientas explosivas. Algo repetitivo, pero muy satisfactorio.</description>
+      <comments>https://juegohispano.com/mensaje/resena-quadrillion-carrots</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Soldiers at War</title>
+      <link>https://store.steampowered.com/app/4834810/Soldiers_at_War/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834810-Soldiers_at_War--25b33da0a4</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:25 GMT</pubDate>
+      <description>Clásico de estrategia táctica por turnos ambientado en la Segunda Guerra Mundial. Su gestión de pelotón y rejugabilidad compensan una interfaz tosca y gráficos anticuados. Muy recomendable.</description>
+      <comments>https://juegohispano.com/mensaje/resena-soldiers-at-war</comments>
+    </item>
+    <item>
       <title>[Recomendado] Theocracy</title>
       <link>https://store.steampowered.com/app/4834790/Theocracy/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834790-Theocracy--726daff63a</guid>
@@ -215,22 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
       <description>Acción y exploración con tintes soulslike y metroidvania en un Salvaje Oeste de terror. Gran atmósfera, arte y español, pero fácil perderse y con adaptación inicial.</description>
       <comments>https://juegohispano.com/mensaje/resena-de-tombwater-terror-en-el-salvaje-oeste</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Tom the Postgirl</title>
-      <link>https://store.steampowered.com/app/2257440/Tom_the_Postgirl/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2257440-Tom_the_Postgirl--cd6dc9f3f3</guid>
-      <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
-      <description>Point and click surrealista y mudo de reparto con humor absurdo y arte en grises y rojo. Muy original y atmosférico, pero corto y de poca rejugabilidad.</description>
-      <comments>https://juegohispano.com/mensaje/resena-tom-the-postgirl</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Tiny Capsule Collector</title>
-      <link>https://store.steampowered.com/app/4438600/Tiny_Capsule_Collector/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4438600-Tiny_Capsule_Collector--1894d8b803</guid>
-      <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
-      <description>Idle de escritorio con tienda gachapón, colección de juguetes, decoración e integración con Twitch. Relajado y adorable para acompañar tu rutina, pero sin gestión profunda ni retos.</description>
-      <comments>https://juegohispano.com/mensaje/resena-tiny-capsule-collector</comments>
     </item>
   </channel>
 </rss>

@@ -2322,5 +2322,33 @@
     "first_seen": "Mon, 07 Dec 2026 22:40:20 GMT",
     "last_updated": "Mon, 07 Dec 2026 22:40:20 GMT",
     "pub_date": "Mon, 07 Dec 2026 22:40:20 GMT"
+  },
+  "https://store.steampowered.com/app/5152560/Quadrillion_Carrots/": {
+    "curator_id": "9753302",
+    "game_title": "Quadrillion Carrots",
+    "title": "[Recomendado] Quadrillion Carrots",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5152560/Quadrillion_Carrots/",
+    "description": "Un simulador incremental relajante y adictivo donde pasas de arrancar zanahorias a mano a automatizar campos enteros con robots y herramientas explosivas. Algo repetitivo, pero muy satisfactorio.",
+    "comments": "https://juegohispano.com/mensaje/resena-quadrillion-carrots",
+    "content_hash": "e0770ef669",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5152560-Quadrillion_Carrots--e0770ef669",
+    "first_seen": "Mon, 07 Dec 2026 23:00:25 GMT",
+    "last_updated": "Mon, 07 Dec 2026 23:00:25 GMT",
+    "pub_date": "Mon, 07 Dec 2026 23:00:25 GMT"
+  },
+  "https://store.steampowered.com/app/4834810/Soldiers_at_War/": {
+    "curator_id": "9753302",
+    "game_title": "Soldiers at War",
+    "title": "[Recomendado] Soldiers at War",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4834810/Soldiers_at_War/",
+    "description": "Clásico de estrategia táctica por turnos ambientado en la Segunda Guerra Mundial. Su gestión de pelotón y rejugabilidad compensan una interfaz tosca y gráficos anticuados. Muy recomendable.",
+    "comments": "https://juegohispano.com/mensaje/resena-soldiers-at-war",
+    "content_hash": "25b33da0a4",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4834810-Soldiers_at_War--25b33da0a4",
+    "first_seen": "Mon, 07 Dec 2026 23:00:25 GMT",
+    "last_updated": "Mon, 07 Dec 2026 23:00:25 GMT",
+    "pub_date": "Mon, 07 Dec 2026 23:00:25 GMT"
   }
 }
