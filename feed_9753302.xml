@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] FootBall Inc</title>
+      <link>https://store.steampowered.com/app/5563500/FootBall_Inc/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5563500-FootBall_Inc--4690e39163</guid>
+      <pubDate>Mon, 07 Dec 2026 23:40:20 GMT</pubDate>
+      <description>Un divertido juego de fútbol de mesa con gran física, modo manager y torre sorpresa. Ideal para partidas casuales, aunque se extrañan licencias oficiales y elegir camisetas.</description>
+      <comments>https://juegohispano.com/mensaje/preview-football-inc</comments>
+    </item>
+    <item>
       <title>[Recomendado] Rooftops Alleys The Parkour Game</title>
       <link>https://store.steampowered.com/app/2703850/Rooftops_Alleys_The_Parkour_Game/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2703850-Rooftops_Alleys_The_Parkour_Game--c34c77a30d</guid>
@@ -223,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
       <description>Supervivencia cozy en primera persona donde construyes y domesticas animales sin dañar el bosque. Relajante, hermoso y con sonido lo-fi, pero con fallos visuales menores por acceso anticipado.</description>
       <comments>https://juegohispano.com/mensaje/resena-under-canopies</comments>
-    </item>
-    <item>
-      <title>[Recomendado] TOYCRAFTER</title>
-      <link>https://store.steampowered.com/app/4116460/TOYCRAFTER/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4116460-TOYCRAFTER--8abb530cc6</guid>
-      <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
-      <description>Terror psicológico en primera persona armando estatuas con piezas de muñecos entre anomalías. Muy inmersivo y con gran audio, pero muy corto (una hora) y giro predecible.</description>
-      <comments>https://juegohispano.com/mensaje/resena-toycrafter</comments>
     </item>
   </channel>
 </rss>

@@ -2364,5 +2364,19 @@
     "first_seen": "Mon, 07 Dec 2026 23:20:30 GMT",
     "last_updated": "Mon, 07 Dec 2026 23:20:30 GMT",
     "pub_date": "Mon, 07 Dec 2026 23:20:30 GMT"
+  },
+  "https://store.steampowered.com/app/5563500/FootBall_Inc/": {
+    "curator_id": "9753302",
+    "game_title": "FootBall Inc",
+    "title": "[Informativo] FootBall Inc",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5563500/FootBall_Inc/",
+    "description": "Un divertido juego de fútbol de mesa con gran física, modo manager y torre sorpresa. Ideal para partidas casuales, aunque se extrañan licencias oficiales y elegir camisetas.",
+    "comments": "https://juegohispano.com/mensaje/preview-football-inc",
+    "content_hash": "4690e39163",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5563500-FootBall_Inc--4690e39163",
+    "first_seen": "Mon, 07 Dec 2026 23:40:20 GMT",
+    "last_updated": "Mon, 07 Dec 2026 23:40:20 GMT",
+    "pub_date": "Mon, 07 Dec 2026 23:40:20 GMT"
   }
 }
