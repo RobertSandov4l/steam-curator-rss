@@ -2350,5 +2350,19 @@
     "first_seen": "Mon, 07 Dec 2026 23:00:25 GMT",
     "last_updated": "Mon, 07 Dec 2026 23:00:25 GMT",
     "pub_date": "Mon, 07 Dec 2026 23:00:25 GMT"
+  },
+  "https://store.steampowered.com/app/2703850/Rooftops_Alleys_The_Parkour_Game/": {
+    "curator_id": "9753302",
+    "game_title": "Rooftops Alleys The Parkour Game",
+    "title": "[Recomendado] Rooftops Alleys The Parkour Game",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2703850/Rooftops_Alleys_The_Parkour_Game/",
+    "description": "Un simulador de parkour con animaciones fluidas, gran libertad de movimiento y un completo editor de niveles. Su curva de aprendizaje es exigente, pero resulta muy recomendable si buscas acrobacias.",
+    "comments": "https://juegohispano.com/mensaje/resena-rooftops-alleys-the-parkour-game",
+    "content_hash": "c34c77a30d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2703850-Rooftops_Alleys_The_Parkour_Game--c34c77a30d",
+    "first_seen": "Mon, 07 Dec 2026 23:20:30 GMT",
+    "last_updated": "Mon, 07 Dec 2026 23:20:30 GMT",
+    "pub_date": "Mon, 07 Dec 2026 23:20:30 GMT"
   }
 }

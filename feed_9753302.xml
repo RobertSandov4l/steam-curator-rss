@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Rooftops Alleys The Parkour Game</title>
+      <link>https://store.steampowered.com/app/2703850/Rooftops_Alleys_The_Parkour_Game/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2703850-Rooftops_Alleys_The_Parkour_Game--c34c77a30d</guid>
+      <pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
+      <description>Un simulador de parkour con animaciones fluidas, gran libertad de movimiento y un completo editor de niveles. Su curva de aprendizaje es exigente, pero resulta muy recomendable si buscas acrobacias.</description>
+      <comments>https://juegohispano.com/mensaje/resena-rooftops-alleys-the-parkour-game</comments>
+    </item>
+    <item>
       <title>[Recomendado] Quadrillion Carrots</title>
       <link>https://store.steampowered.com/app/5152560/Quadrillion_Carrots/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5152560-Quadrillion_Carrots--e0770ef669</guid>
@@ -223,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
       <description>Terror psicológico en primera persona armando estatuas con piezas de muñecos entre anomalías. Muy inmersivo y con gran audio, pero muy corto (una hora) y giro predecible.</description>
       <comments>https://juegohispano.com/mensaje/resena-toycrafter</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Tombwater</title>
-      <link>https://store.steampowered.com/app/3308200/Tombwater/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3308200-Tombwater--dee77d9cd8</guid>
-      <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
-      <description>Acción y exploración con tintes soulslike y metroidvania en un Salvaje Oeste de terror. Gran atmósfera, arte y español, pero fácil perderse y con adaptación inicial.</description>
-      <comments>https://juegohispano.com/mensaje/resena-de-tombwater-terror-en-el-salvaje-oeste</comments>
     </item>
   </channel>
 </rss>
