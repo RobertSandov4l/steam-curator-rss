@@ -2308,5 +2308,19 @@
     "first_seen": "Mon, 07 Dec 2026 19:40:17 GMT",
     "last_updated": "Mon, 07 Dec 2026 19:40:17 GMT",
     "pub_date": "Mon, 07 Dec 2026 19:40:17 GMT"
+  },
+  "https://store.steampowered.com/app/4834790/Theocracy/": {
+    "curator_id": "9753302",
+    "game_title": "Theocracy",
+    "title": "[Recomendado] Theocracy",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4834790/Theocracy/",
+    "description": "Un clásico de estrategia en tiempo real y gestión que propone una ucronía mexica frente a la llegada de Cortés. Exigente y fiel a su época, es una joya imprescindible para fans del género.",
+    "comments": "https://juegohispano.com/mensaje/resena-theocracy",
+    "content_hash": "726daff63a",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4834790-Theocracy--726daff63a",
+    "first_seen": "Mon, 07 Dec 2026 22:40:20 GMT",
+    "last_updated": "Mon, 07 Dec 2026 22:40:20 GMT",
+    "pub_date": "Mon, 07 Dec 2026 22:40:20 GMT"
   }
 }

@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Theocracy</title>
+      <link>https://store.steampowered.com/app/4834790/Theocracy/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834790-Theocracy--726daff63a</guid>
+      <pubDate>Mon, 07 Dec 2026 22:40:20 GMT</pubDate>
+      <description>Un clásico de estrategia en tiempo real y gestión que propone una ucronía mexica frente a la llegada de Cortés. Exigente y fiel a su época, es una joya imprescindible para fans del género.</description>
+      <comments>https://juegohispano.com/mensaje/resena-theocracy</comments>
+    </item>
+    <item>
       <title>[Recomendado] Apple Crumble</title>
       <link>https://store.steampowered.com/app/4110770/Apple_Crumble/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4110770-Apple_Crumble--3b4289d77c</guid>
@@ -223,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
       <description>Idle de escritorio con tienda gachapón, colección de juguetes, decoración e integración con Twitch. Relajado y adorable para acompañar tu rutina, pero sin gestión profunda ni retos.</description>
       <comments>https://juegohispano.com/mensaje/resena-tiny-capsule-collector</comments>
-    </item>
-    <item>
-      <title>[Recomendado] The Spell Brigade</title>
-      <link>https://store.steampowered.com/app/2904000/The_Spell_Brigade/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2904000-The_Spell_Brigade--4f42c0bd68</guid>
-      <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
-      <description>Roguelite cooperativo de hordas con magos, combos de hechizos y fuego amigo hasta 4 jugadores. Divertido y fluido, pero con inicio duro en solitario y buscador algo lento.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-spell-brigade</comments>
     </item>
   </channel>
 </rss>
