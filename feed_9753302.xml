@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] SAGWI</title>
+      <link>https://store.steampowered.com/app/5495540/SAGWI/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5495540-SAGWI--d4bd76bb2c</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:25 GMT</pubDate>
+      <description>Un roguelite de acción en pixel art inspirado en el folclore coreano. Ofrece buena variedad de clases, habilidades y progresión sólida, aunque su inicio resulta algo familiar.</description>
+      <comments>https://juegohispano.com/mensaje/resena-sagwi</comments>
+    </item>
+    <item>
       <title>[Informativo] FootBall Inc</title>
       <link>https://store.steampowered.com/app/5563500/FootBall_Inc/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5563500-FootBall_Inc--4690e39163</guid>
@@ -223,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:40:19 GMT</pubDate>
       <description>Patio de recreo en RV de BMX, MTB y patinetes con trucos, pintura con espray y multijugador. Divertido y creativo, pero algo falto de profundidad y propenso a mareos.</description>
       <comments>https://juegohispano.com/mensaje/resena-vmx</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Under Canopies</title>
-      <link>https://store.steampowered.com/app/2939510/Under_Canopies/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2939510-Under_Canopies--7b7027a475</guid>
-      <pubDate>Mon, 30 Nov 2026 21:30:23 GMT</pubDate>
-      <description>Supervivencia cozy en primera persona donde construyes y domesticas animales sin dañar el bosque. Relajante, hermoso y con sonido lo-fi, pero con fallos visuales menores por acceso anticipado.</description>
-      <comments>https://juegohispano.com/mensaje/resena-under-canopies</comments>
     </item>
   </channel>
 </rss>

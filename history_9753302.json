@@ -2378,5 +2378,19 @@
     "first_seen": "Mon, 07 Dec 2026 23:40:20 GMT",
     "last_updated": "Mon, 07 Dec 2026 23:40:20 GMT",
     "pub_date": "Mon, 07 Dec 2026 23:40:20 GMT"
+  },
+  "https://store.steampowered.com/app/5495540/SAGWI/": {
+    "curator_id": "9753302",
+    "game_title": "SAGWI",
+    "title": "[Recomendado] SAGWI",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5495540/SAGWI/",
+    "description": "Un roguelite de acción en pixel art inspirado en el folclore coreano. Ofrece buena variedad de clases, habilidades y progresión sólida, aunque su inicio resulta algo familiar.",
+    "comments": "https://juegohispano.com/mensaje/resena-sagwi",
+    "content_hash": "d4bd76bb2c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5495540-SAGWI--d4bd76bb2c",
+    "first_seen": "Tue, 08 Dec 2026 00:00:25 GMT",
+    "last_updated": "Tue, 08 Dec 2026 00:00:25 GMT",
+    "pub_date": "Tue, 08 Dec 2026 00:00:25 GMT"
   }
 }
