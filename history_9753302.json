@@ -2420,5 +2420,33 @@
     "first_seen": "Tue, 08 Dec 2026 01:10:18 GMT",
     "last_updated": "Tue, 08 Dec 2026 01:10:18 GMT",
     "pub_date": "Tue, 08 Dec 2026 01:10:18 GMT"
+  },
+  "https://store.steampowered.com/app/4601470/Going_my_way/": {
+    "curator_id": "9753302",
+    "game_title": "Going my way",
+    "title": "[Recomendado] Going my way",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4601470/Going_my_way/",
+    "description": "Atmosférica aventura en primera persona donde debes servir té, detectar entidades ocultas y alimentar un tren insaciable. Corta, inquietante y muy recomendable pese a ciertos diálogos ambiguos.",
+    "comments": "https://juegohispano.com/mensaje/resena-going-my-way",
+    "content_hash": "2066ed7c51",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4601470-Going_my_way--2066ed7c51",
+    "first_seen": "Tue, 08 Dec 2026 01:30:23 GMT",
+    "last_updated": "Tue, 08 Dec 2026 01:30:23 GMT",
+    "pub_date": "Tue, 08 Dec 2026 01:30:23 GMT"
+  },
+  "https://store.steampowered.com/app/3122680/Night_of_the_Living_Toys/": {
+    "curator_id": "9753302",
+    "game_title": "Night of the Living Toys",
+    "title": "[Recomendado] Night of the Living Toys",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3122680/Night_of_the_Living_Toys/",
+    "description": "Ordena más de 3000 figuras en tu tienda de juguetes en solitario o con amigos mientras evitas travesuras paranormales. Una propuesta relajante y divertida para pasar varias horas.",
+    "comments": "https://juegohispano.com/mensaje/resena-night-of-the-living-toys",
+    "content_hash": "9580f2fb53",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3122680-Night_of_the_Living_Toys--9580f2fb53",
+    "first_seen": "Tue, 08 Dec 2026 01:30:23 GMT",
+    "last_updated": "Tue, 08 Dec 2026 01:30:23 GMT",
+    "pub_date": "Tue, 08 Dec 2026 01:30:23 GMT"
   }
 }

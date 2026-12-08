@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Going my way</title>
+      <link>https://store.steampowered.com/app/4601470/Going_my_way/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4601470-Going_my_way--2066ed7c51</guid>
+      <pubDate>Tue, 08 Dec 2026 01:30:23 GMT</pubDate>
+      <description>Atmosférica aventura en primera persona donde debes servir té, detectar entidades ocultas y alimentar un tren insaciable. Corta, inquietante y muy recomendable pese a ciertos diálogos ambiguos.</description>
+      <comments>https://juegohispano.com/mensaje/resena-going-my-way</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Night of the Living Toys</title>
+      <link>https://store.steampowered.com/app/3122680/Night_of_the_Living_Toys/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3122680-Night_of_the_Living_Toys--9580f2fb53</guid>
+      <pubDate>Tue, 08 Dec 2026 01:30:23 GMT</pubDate>
+      <description>Ordena más de 3000 figuras en tu tienda de juguetes en solitario o con amigos mientras evitas travesuras paranormales. Una propuesta relajante y divertida para pasar varias horas.</description>
+      <comments>https://juegohispano.com/mensaje/resena-night-of-the-living-toys</comments>
+    </item>
+    <item>
       <title>[Recomendado] Quiet Bloom</title>
       <link>https://store.steampowered.com/app/5282710/Quiet_Bloom/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5282710-Quiet_Bloom--d7f2bc4598</guid>
@@ -215,22 +231,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4069200-ComboBench--f56c099e42</guid>
       <pubDate>Mon, 30 Nov 2026 21:50:19 GMT</pubDate>
       <description>Útil herramienta para medir el rendimiento real de tu equipo sin ocupar mucho espacio. Ideal si buscas diagnosticar fallos de potencia o identificar qué componente limita tu computadora.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Weed Lord Simulator</title>
-      <link>https://store.steampowered.com/app/4825910/Weed_Lord_Simulator/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4825910-Weed_Lord_Simulator--fb061a14fd</guid>
-      <pubDate>Mon, 30 Nov 2026 21:40:19 GMT</pubDate>
-      <description>Simulador en primera persona para crear un imperio de marihuana con cultivo, ventas, automatización y expansión. Sólido y entretenido, pero con conducción extraña y policía torpe.</description>
-      <comments>https://juegohispano.com/mensaje/resena-weed-lord-simulator</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Warrior Cats Clans of the Forest</title>
-      <link>https://store.steampowered.com/app/3960600/Warrior_Cats_Clans_of_the_Forest/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3960600-Warrior_Cats_Clans_of_the_Forest--f08739e65a</guid>
-      <pubDate>Mon, 30 Nov 2026 21:40:19 GMT</pubDate>
-      <description>RPG de gatos con 4 clanes, historias originales y combates por turnos estilo Pokémon con posturas. Muy entretenido y en español, pero con misiones secundarias básicas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-warrior-cats-clans-of-the-forest</comments>
     </item>
   </channel>
 </rss>
