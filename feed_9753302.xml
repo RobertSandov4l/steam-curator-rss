@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] SHOCK</title>
+      <link>https://store.steampowered.com/app/3391130/SHOCK/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3391130-SHOCK--dead368124</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:40 GMT</pubDate>
+      <description>Un terror psicológico crudo donde sobrevivir en silla de ruedas exige sigilo e ingenio. Pese a un combate algo injusto, su atmósfera y trasfondo bélico lo hacen muy recomendable.</description>
+      <comments>https://juegohispano.com/mensaje/resena-shock</comments>
+    </item>
+    <item>
       <title>[Recomendado] SAGWI</title>
       <link>https://store.steampowered.com/app/5495540/SAGWI/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5495540-SAGWI--d4bd76bb2c</guid>
@@ -223,14 +231,6 @@
       <pubDate>Mon, 30 Nov 2026 21:40:19 GMT</pubDate>
       <description>Simulador relajado en primera persona ordenando paquetes tras un desastre felino con mejoras y secretos. Entretenido y sin prisas, pero algo repetitivo y con pasillos similares.</description>
       <comments>https://juegohispano.com/mensaje/resena-warehouse-catastrophe</comments>
-    </item>
-    <item>
-      <title>[Recomendado] VMX</title>
-      <link>https://store.steampowered.com/app/3554630/VMX/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3554630-VMX--53f589db84</guid>
-      <pubDate>Mon, 30 Nov 2026 21:40:19 GMT</pubDate>
-      <description>Patio de recreo en RV de BMX, MTB y patinetes con trucos, pintura con espray y multijugador. Divertido y creativo, pero algo falto de profundidad y propenso a mareos.</description>
-      <comments>https://juegohispano.com/mensaje/resena-vmx</comments>
     </item>
   </channel>
 </rss>
