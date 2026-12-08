@@ -2406,5 +2406,19 @@
     "first_seen": "Tue, 08 Dec 2026 01:00:40 GMT",
     "last_updated": "Tue, 08 Dec 2026 01:00:40 GMT",
     "pub_date": "Tue, 08 Dec 2026 01:00:40 GMT"
+  },
+  "https://store.steampowered.com/app/5282710/Quiet_Bloom/": {
+    "curator_id": "9753302",
+    "game_title": "Quiet Bloom",
+    "title": "[Recomendado] Quiet Bloom",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5282710/Quiet_Bloom/",
+    "description": "Un incremental tranquilo donde transformas un desierto en un oasis con más de 140 mejoras y progresión pasiva. Ideal para relajarse sin prisas, aunque puede volverse repetitivo.",
+    "comments": "https://juegohispano.com/mensaje/resena-quiet-bloom",
+    "content_hash": "d7f2bc4598",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5282710-Quiet_Bloom--d7f2bc4598",
+    "first_seen": "Tue, 08 Dec 2026 01:10:18 GMT",
+    "last_updated": "Tue, 08 Dec 2026 01:10:18 GMT",
+    "pub_date": "Tue, 08 Dec 2026 01:10:18 GMT"
   }
 }
