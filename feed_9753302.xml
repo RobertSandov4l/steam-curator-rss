@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] STEP THEATER</title>
+      <link>https://store.steampowered.com/app/4264410/STEP_THEATER/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4264410-STEP_THEATER--869e09e27b</guid>
+      <pubDate>Wed, 09 Dec 2026 21:30:22 GMT</pubDate>
+      <description>Encantador juego de ritmo lleno de carisma y personajes adorables. Cada nivel es una película con música pegadiza y mécanicas sencillas. Divertido, variado e intuitivo, aunque no está en español.</description>
+    </item>
+    <item>
       <title>[Recomendado] Going my way</title>
       <link>https://store.steampowered.com/app/4601470/Going_my_way/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4601470-Going_my_way--2066ed7c51</guid>
@@ -224,13 +231,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5545970-Guildlands--2ce206207d</guid>
       <pubDate>Mon, 30 Nov 2026 22:30:22 GMT</pubDate>
       <description>Original idle que mezcla RPG progresivo con comercio entre jugadores. Tu héroe combate, mina y pesca desde la barra de tareas. Perfecto para dejar en segundo plano y probar las diferentes clases.</description>
-    </item>
-    <item>
-      <title>[Recomendado] ComboBench</title>
-      <link>https://store.steampowered.com/app/4069200/ComboBench/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4069200-ComboBench--f56c099e42</guid>
-      <pubDate>Mon, 30 Nov 2026 21:50:19 GMT</pubDate>
-      <description>Útil herramienta para medir el rendimiento real de tu equipo sin ocupar mucho espacio. Ideal si buscas diagnosticar fallos de potencia o identificar qué componente limita tu computadora.</description>
     </item>
   </channel>
 </rss>

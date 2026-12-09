@@ -2448,5 +2448,19 @@
     "first_seen": "Tue, 08 Dec 2026 01:30:23 GMT",
     "last_updated": "Tue, 08 Dec 2026 01:30:23 GMT",
     "pub_date": "Tue, 08 Dec 2026 01:30:23 GMT"
+  },
+  "https://store.steampowered.com/app/4264410/STEP_THEATER/": {
+    "curator_id": "9753302",
+    "game_title": "STEP THEATER",
+    "title": "[Recomendado] STEP THEATER",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4264410/STEP_THEATER/",
+    "description": "Encantador juego de ritmo lleno de carisma y personajes adorables. Cada nivel es una película con música pegadiza y mécanicas sencillas. Divertido, variado e intuitivo, aunque no está en español.",
+    "comments": "",
+    "content_hash": "869e09e27b",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4264410-STEP_THEATER--869e09e27b",
+    "first_seen": "Wed, 09 Dec 2026 21:30:22 GMT",
+    "last_updated": "Wed, 09 Dec 2026 21:30:22 GMT",
+    "pub_date": "Wed, 09 Dec 2026 21:30:22 GMT"
   }
 }
