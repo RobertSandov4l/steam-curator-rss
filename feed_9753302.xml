@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Barnburners</title>
+      <link>https://store.steampowered.com/app/4842990/Barnburners/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4842990-Barnburners--d04741f86e</guid>
+      <pubDate>Thu, 10 Dec 2026 03:00:36 GMT</pubDate>
+      <description>Divertido hockey arcade con estética de 32 bits, controles muy responsivos y modos franquicia y leyenda llenos de personalización. Lástima que solo llegue en inglés.</description>
+      <comments>https://juegohispano.com/mensaje/resena-barnburners</comments>
+    </item>
+    <item>
       <title>[Recomendado] Bellwright</title>
       <link>https://store.steampowered.com/app/1812450/Bellwright/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1812450-Bellwright--836b43ba7e</guid>
@@ -226,13 +234,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5354450-Good_President_Simulator--1abda4427a</guid>
       <pubDate>Tue, 01 Dec 2026 01:20:19 GMT</pubDate>
       <description>Divertido simulador presidencial donde tú tienes el control. Aprueba o rechaza leyes, enfrenta el juicio público y mira cómo tus decisiones se reflejan en el periódico al día siguiente.</description>
-    </item>
-    <item>
-      <title>[Informativo] Visual Novel</title>
-      <link>https://store.steampowered.com/app/5498410/Visual_Novel/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5498410-Visual_Novel--c8152b54cd</guid>
-      <pubDate>Tue, 01 Dec 2026 00:30:26 GMT</pubDate>
-      <description>Aventura de detectives con arte de IA donde el final depende de tus decisiones. Su nombre suena genérico, pero ofrece una historia noir económica y atrapante, aunque no tiene traducción al español.</description>
     </item>
   </channel>
 </rss>
