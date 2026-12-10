@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Spaceborn Awakening</title>
+      <link>https://store.steampowered.com/app/3049240/Spaceborn_Awakening/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3049240-Spaceborn_Awakening--fdb5d69c69</guid>
+      <pubDate>Thu, 10 Dec 2026 03:10:18 GMT</pubDate>
+      <description>Entretenido roguelite espacial de oleadas con 4 clases, anomalías de riesgo y buena base jugable, aunque sus escenarios necesitan más dinamismo y variedad.</description>
+      <comments>https://juegohispano.com/mensaje/resena-spaceborn-awakening</comments>
+    </item>
+    <item>
       <title>[Recomendado] Barnburners</title>
       <link>https://store.steampowered.com/app/4842990/Barnburners/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4842990-Barnburners--d04741f86e</guid>
@@ -227,13 +235,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5441740-Wonder_Garden_Desktop_Plants--4fb5325158</guid>
       <pubDate>Tue, 01 Dec 2026 02:20:29 GMT</pubDate>
       <description>Un jardín idle de escritorio donde cultivas plantas únicas y decoras repisas a tu gusto. Ideal si buscas un fondo relajante mientras realizas tus actividades diarias frente a la computadora.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Good President Simulator</title>
-      <link>https://store.steampowered.com/app/5354450/Good_President_Simulator/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5354450-Good_President_Simulator--1abda4427a</guid>
-      <pubDate>Tue, 01 Dec 2026 01:20:19 GMT</pubDate>
-      <description>Divertido simulador presidencial donde tú tienes el control. Aprueba o rechaza leyes, enfrenta el juicio público y mira cómo tus decisiones se reflejan en el periódico al día siguiente.</description>
     </item>
   </channel>
 </rss>
