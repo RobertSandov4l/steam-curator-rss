@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Ludus Magnatus Gladiator Manager Simulator</title>
+      <link>https://store.steampowered.com/app/4088670/Ludus_Magnatus_Gladiator_Manager_Simulator/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4088670-Ludus_Magnatus_Gladiator_Manager_Simulator--83fbae0270</guid>
+      <pubDate>Thu, 10 Dec 2026 02:30:22 GMT</pubDate>
+      <description>Divertido simulador de gestión y combate automático de gladiadores con gran personalización y soporte de Workshop. Su curva de dificultad es exigente y la IA en arena aún tiene margen de mejora.</description>
+      <comments>https://juegohispano.com/mensaje/resena-ludus-magnatus-gladiator-manager-simulator</comments>
+    </item>
+    <item>
       <title>[Recomendado] STEP THEATER</title>
       <link>https://store.steampowered.com/app/4264410/STEP_THEATER/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4264410-STEP_THEATER--869e09e27b</guid>
@@ -224,13 +232,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-857650-Trebuchet_Holdem--f1a223dc75</guid>
       <pubDate>Mon, 30 Nov 2026 23:30:28 GMT</pubDate>
       <description>Derriba fortalezas en esta divertida fusión de póker con estrategia medieval por turnos. Arma tu mazo, desbloquea mejoras y comanda tus tropas para abrirte paso conquistando distintas regiones.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Guildlands</title>
-      <link>https://store.steampowered.com/app/5545970/Guildlands/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5545970-Guildlands--2ce206207d</guid>
-      <pubDate>Mon, 30 Nov 2026 22:30:22 GMT</pubDate>
-      <description>Original idle que mezcla RPG progresivo con comercio entre jugadores. Tu héroe combate, mina y pesca desde la barra de tareas. Perfecto para dejar en segundo plano y probar las diferentes clases.</description>
     </item>
   </channel>
 </rss>

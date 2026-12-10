@@ -2462,5 +2462,19 @@
     "first_seen": "Wed, 09 Dec 2026 21:30:22 GMT",
     "last_updated": "Wed, 09 Dec 2026 21:30:22 GMT",
     "pub_date": "Wed, 09 Dec 2026 21:30:22 GMT"
+  },
+  "https://store.steampowered.com/app/4088670/Ludus_Magnatus_Gladiator_Manager_Simulator/": {
+    "curator_id": "9753302",
+    "game_title": "Ludus Magnatus Gladiator Manager Simulator",
+    "title": "[Recomendado] Ludus Magnatus Gladiator Manager Simulator",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4088670/Ludus_Magnatus_Gladiator_Manager_Simulator/",
+    "description": "Divertido simulador de gestión y combate automático de gladiadores con gran personalización y soporte de Workshop. Su curva de dificultad es exigente y la IA en arena aún tiene margen de mejora.",
+    "comments": "https://juegohispano.com/mensaje/resena-ludus-magnatus-gladiator-manager-simulator",
+    "content_hash": "83fbae0270",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4088670-Ludus_Magnatus_Gladiator_Manager_Simulator--83fbae0270",
+    "first_seen": "Thu, 10 Dec 2026 02:30:22 GMT",
+    "last_updated": "Thu, 10 Dec 2026 02:30:22 GMT",
+    "pub_date": "Thu, 10 Dec 2026 02:30:22 GMT"
   }
 }
