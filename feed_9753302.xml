@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] No Visitors Allowed</title>
+      <link>https://store.steampowered.com/app/4811080/No_Visitors_Allowed/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4811080-No_Visitors_Allowed--2acc5166fd</guid>
+      <pubDate>Thu, 10 Dec 2026 20:10:28 GMT</pubDate>
+      <description>Once pisos de un hospital postsoviético en bucle. Buen ambiente y un final oculto que asusta, aunque faltan anomalías y su personaje se desaprovecha. Ideal para una sesión corta.</description>
+      <comments>https://juegohispano.com/mensaje/resena-no-visitors-allowed</comments>
+    </item>
+    <item>
       <title>[Recomendado] Secret Shelf Collectible Shop Simulator</title>
       <link>https://store.steampowered.com/app/5127890/Secret_Shelf_Collectible_Shop_Simulator/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5127890-Secret_Shelf_Collectible_Shop_Simulator--3f34f27d4d</guid>
@@ -229,13 +237,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5273550-Ecos_de_Valdrenne--da258b197e</guid>
       <pubDate>Tue, 01 Dec 2026 04:00:30 GMT</pubDate>
       <description>JRPG de fantasía oscura por turnos en 2D con jugabilidad sencilla. Utiliza el resonador y reúne a tres desconocidos en una aventura donde anticiparte a los ataques enemigos te garantiza la victoria.</description>
-    </item>
-    <item>
-      <title>[Informativo] Gestalt Journey</title>
-      <link>https://store.steampowered.com/app/5308360/Gestalt_Journey/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5308360-Gestalt_Journey--500f8610e6</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:24 GMT</pubDate>
-      <description>Clicker sobre la historia de la terapia Gestalt donde ganas seguidores y aprendes psicología. Sus datos históricos están muy bien cuidados, aunque parece más un programa educativo que un juego.</description>
     </item>
   </channel>
 </rss>
