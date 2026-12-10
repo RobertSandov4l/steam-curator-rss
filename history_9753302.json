@@ -2476,5 +2476,19 @@
     "first_seen": "Thu, 10 Dec 2026 02:30:22 GMT",
     "last_updated": "Thu, 10 Dec 2026 02:30:22 GMT",
     "pub_date": "Thu, 10 Dec 2026 02:30:22 GMT"
+  },
+  "https://store.steampowered.com/app/1812450/Bellwright/": {
+    "curator_id": "9753302",
+    "game_title": "Bellwright",
+    "title": "[Recomendado] Bellwright",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1812450/Bellwright/",
+    "description": "RPG medieval de mundo abierto donde levantas tu aldea y lideras tropas en solitario o cooperativo. Con margen de mejora en su acceso anticipado, ya ofrece decenas de horas muy sólidas.",
+    "comments": "https://juegohispano.com/mensaje/resena-bellwright",
+    "content_hash": "836b43ba7e",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1812450-Bellwright--836b43ba7e",
+    "first_seen": "Thu, 10 Dec 2026 02:50:18 GMT",
+    "last_updated": "Thu, 10 Dec 2026 02:50:18 GMT",
+    "pub_date": "Thu, 10 Dec 2026 02:50:18 GMT"
   }
 }

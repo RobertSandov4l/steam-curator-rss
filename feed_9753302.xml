@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Bellwright</title>
+      <link>https://store.steampowered.com/app/1812450/Bellwright/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1812450-Bellwright--836b43ba7e</guid>
+      <pubDate>Thu, 10 Dec 2026 02:50:18 GMT</pubDate>
+      <description>RPG medieval de mundo abierto donde levantas tu aldea y lideras tropas en solitario o cooperativo. Con margen de mejora en su acceso anticipado, ya ofrece decenas de horas muy sólidas.</description>
+      <comments>https://juegohispano.com/mensaje/resena-bellwright</comments>
+    </item>
+    <item>
       <title>[Recomendado] Ludus Magnatus Gladiator Manager Simulator</title>
       <link>https://store.steampowered.com/app/4088670/Ludus_Magnatus_Gladiator_Manager_Simulator/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4088670-Ludus_Magnatus_Gladiator_Manager_Simulator--83fbae0270</guid>
@@ -225,13 +233,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5498410-Visual_Novel--c8152b54cd</guid>
       <pubDate>Tue, 01 Dec 2026 00:30:26 GMT</pubDate>
       <description>Aventura de detectives con arte de IA donde el final depende de tus decisiones. Su nombre suena genérico, pero ofrece una historia noir económica y atrapante, aunque no tiene traducción al español.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Trebuchet Holdem</title>
-      <link>https://store.steampowered.com/app/857650/Trebuchet_Holdem/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-857650-Trebuchet_Holdem--f1a223dc75</guid>
-      <pubDate>Mon, 30 Nov 2026 23:30:28 GMT</pubDate>
-      <description>Derriba fortalezas en esta divertida fusión de póker con estrategia medieval por turnos. Arma tu mazo, desbloquea mejoras y comanda tus tropas para abrirte paso conquistando distintas regiones.</description>
     </item>
   </channel>
 </rss>
