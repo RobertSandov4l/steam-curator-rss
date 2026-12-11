@@ -2546,5 +2546,19 @@
     "first_seen": "Thu, 10 Dec 2026 20:10:28 GMT",
     "last_updated": "Thu, 10 Dec 2026 20:10:28 GMT",
     "pub_date": "Thu, 10 Dec 2026 20:10:28 GMT"
+  },
+  "https://store.steampowered.com/app/5098280/RIGGED2EXPLODE/": {
+    "curator_id": "9753302",
+    "game_title": "RIGGED2EXPLODE",
+    "title": "[Recomendado] RIGGED2EXPLODE",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5098280/RIGGED2EXPLODE/",
+    "description": "Roguelite FPS con estética retro donde quedarte sin balas detona la bomba que llevas. Mantente alerta y dispara a tus enemigos antes de explotar. Aquí los errores se castigan con la muerte.",
+    "comments": "",
+    "content_hash": "bdb2999045",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5098280-RIGGED2EXPLODE--bdb2999045",
+    "first_seen": "Fri, 11 Dec 2026 21:40:21 GMT",
+    "last_updated": "Fri, 11 Dec 2026 21:40:21 GMT",
+    "pub_date": "Fri, 11 Dec 2026 21:40:21 GMT"
   }
 }
