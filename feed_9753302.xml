@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] The Vast White</title>
+      <link>https://store.steampowered.com/app/3301000/The_Vast_White/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3301000-The_Vast_White--a7ce1db295</guid>
+      <pubDate>Sat, 12 Dec 2026 05:10:27 GMT</pubDate>
+      <description>Una aventura de snowboarding y exploración en una montaña nevada. Destaca por su atmósfera relajante, físicas realistas y narrativa entre risueña y cálida en la que un ratón ayudará a los pobladores.</description>
+      <comments>https://juegohispano.com/mensaje/resena-the-vast-white</comments>
+    </item>
+    <item>
       <title>[Recomendado] RIGGED2EXPLODE</title>
       <link>https://store.steampowered.com/app/5098280/RIGGED2EXPLODE/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5098280-RIGGED2EXPLODE--bdb2999045</guid>
@@ -230,13 +238,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5433650-Gaslamp_Cases_12_The_Silent_Codex--f5f53d6ffc</guid>
       <pubDate>Tue, 01 Dec 2026 05:50:19 GMT</pubDate>
       <description>Match-3 de misterio donde acompañas a los detectives Morgan y Jack a resolver un asesinato. Ideal para partidas casuales, aunque usa arte de IA y viene sin traducción al español.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Pistara</title>
-      <link>https://store.steampowered.com/app/5522780/Pistara/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5522780-Pistara--5ac01ed3b2</guid>
-      <pubDate>Tue, 01 Dec 2026 05:20:18 GMT</pubDate>
-      <description>Entretenido juego de misterio y deducción lógica donde investigas distintos casos. Conviértete en detective primerizo, reconstruye la escena del crimen y halla al culpable.</description>
     </item>
   </channel>
 </rss>
