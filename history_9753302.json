@@ -2574,5 +2574,47 @@
     "first_seen": "Sat, 12 Dec 2026 05:10:27 GMT",
     "last_updated": "Sat, 12 Dec 2026 05:10:27 GMT",
     "pub_date": "Sat, 12 Dec 2026 05:10:27 GMT"
+  },
+  "https://store.steampowered.com/app/5515190/Dew_Dink/": {
+    "curator_id": "9753302",
+    "game_title": "Dew Dink",
+    "title": "[Recomendado] Dew Dink",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5515190/Dew_Dink/",
+    "description": "Simulador acogedor de granja y vida isleña. Cultiva, cría animales, pesca y explora minas mientras decoras tu hogar y forjas amistades a tu propio ritmo en una isla llena de vida.",
+    "comments": "",
+    "content_hash": "0bbbe153b3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5515190-Dew_Dink--0bbbe153b3",
+    "first_seen": "Sat, 12 Dec 2026 05:50:28 GMT",
+    "last_updated": "Sat, 12 Dec 2026 05:50:28 GMT",
+    "pub_date": "Sat, 12 Dec 2026 05:50:28 GMT"
+  },
+  "https://store.steampowered.com/app/4207140/Imago_Season/": {
+    "curator_id": "9753302",
+    "game_title": "Imago Season",
+    "title": "[Recomendado] Imago Season",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4207140/Imago_Season/",
+    "description": "Experiencia de rol narrativo sin combate ambientada en una extraña ciudad alienígena. Tira dados, toma decisiones difíciles y asume las consecuencias en un mundo lleno de mutaciones y revoluciones.",
+    "comments": "",
+    "content_hash": "22e95c9f91",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4207140-Imago_Season--22e95c9f91",
+    "first_seen": "Sat, 12 Dec 2026 05:50:28 GMT",
+    "last_updated": "Sat, 12 Dec 2026 05:50:28 GMT",
+    "pub_date": "Sat, 12 Dec 2026 05:50:28 GMT"
+  },
+  "https://store.steampowered.com/app/5302410/Crossing_Space_Zen/": {
+    "curator_id": "9753302",
+    "game_title": "Crossing Space Zen",
+    "title": "[Informativo] Crossing Space Zen",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5302410/Crossing_Space_Zen/",
+    "description": "Experiencia relajante de vuelo espacial en 2D con físicas gravitacionales realistas. Pilota tu nave entre planetas y agujeros negros, explora niveles tranquilos o pon a prueba tus reflejos en modos in",
+    "comments": "",
+    "content_hash": "981bd48e34",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5302410-Crossing_Space_Zen--981bd48e34",
+    "first_seen": "Sat, 12 Dec 2026 05:50:28 GMT",
+    "last_updated": "Sat, 12 Dec 2026 05:50:28 GMT",
+    "pub_date": "Sat, 12 Dec 2026 05:50:28 GMT"
   }
 }
