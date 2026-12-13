@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Retro Empire</title>
+      <link>https://store.steampowered.com/app/5295010/Retro_Empire/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5295010-Retro_Empire--a0fb4cc554</guid>
+      <pubDate>Sun, 13 Dec 2026 00:20:27 GMT</pubDate>
+      <description>Un juego tranquilo que se nota que se ha realizado desde el más puro respeto a nuestra afición. Muchas opciones de reparación y limpieza de consolas y juegos, además de un completo sistema de gestión.</description>
+    </item>
+    <item>
       <title>[Recomendado] Dew Dink</title>
       <link>https://store.steampowered.com/app/5515190/Dew_Dink/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5515190-Dew_Dink--0bbbe153b3</guid>
@@ -230,14 +237,6 @@
       <pubDate>Fri, 04 Dec 2026 01:50:17 GMT</pubDate>
       <description>Una secuela tranquila y cálida que brilla por sus personajes y conversaciones, aunque repite la fórmula con pocas novedades. Ideal si buscas historias cotidianas y un ambiente relajante.</description>
       <comments>https://juegohispano.com/mensaje/resena-coffee-talk-episode-2-hibiscus-butterfly</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Origament A Paper Adventure</title>
-      <link>https://store.steampowered.com/app/3448430/Origament_A_Paper_Adventure/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3448430-Origament_A_Paper_Adventure--3d3c8280ef</guid>
-      <pubDate>Fri, 04 Dec 2026 01:30:23 GMT</pubDate>
-      <description>Aventura relajante de puzles y transformaciones de origami. Su variedad visual y fluidez compensan una cámara mejorable y la falta de incentivo para las monedas. Recomendable para explorar sin prisas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-origament-a-paper-adventure</comments>
     </item>
   </channel>
 </rss>

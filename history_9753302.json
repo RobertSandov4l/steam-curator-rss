@@ -2616,5 +2616,19 @@
     "first_seen": "Sat, 12 Dec 2026 05:50:28 GMT",
     "last_updated": "Sat, 12 Dec 2026 05:50:28 GMT",
     "pub_date": "Sat, 12 Dec 2026 05:50:28 GMT"
+  },
+  "https://store.steampowered.com/app/5295010/Retro_Empire/": {
+    "curator_id": "9753302",
+    "game_title": "Retro Empire",
+    "title": "[Recomendado] Retro Empire",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5295010/Retro_Empire/",
+    "description": "Un juego tranquilo que se nota que se ha realizado desde el más puro respeto a nuestra afición. Muchas opciones de reparación y limpieza de consolas y juegos, además de un completo sistema de gestión.",
+    "comments": "",
+    "content_hash": "a0fb4cc554",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5295010-Retro_Empire--a0fb4cc554",
+    "first_seen": "Sun, 13 Dec 2026 00:20:27 GMT",
+    "last_updated": "Sun, 13 Dec 2026 00:20:27 GMT",
+    "pub_date": "Sun, 13 Dec 2026 00:20:27 GMT"
   }
 }
