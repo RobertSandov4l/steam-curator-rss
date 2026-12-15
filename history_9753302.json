@@ -2672,5 +2672,19 @@
     "first_seen": "Tue, 15 Dec 2026 17:10:20 GMT",
     "last_updated": "Tue, 15 Dec 2026 17:10:20 GMT",
     "pub_date": "Tue, 15 Dec 2026 17:10:20 GMT"
+  },
+  "https://store.steampowered.com/app/5554860/Seoul_Zombie_City/": {
+    "curator_id": "9753302",
+    "game_title": "Seoul Zombie City",
+    "title": "[Recomendado] Seoul Zombie City",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5554860/Seoul_Zombie_City/",
+    "description": "Un curioso roguelite de supervivencia zombi con estética pixel art, combates automáticos y gestión de recursos. Sus bucles temporales y diferentes finales invitan a rejugarlo.",
+    "comments": "",
+    "content_hash": "066620f691",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5554860-Seoul_Zombie_City--066620f691",
+    "first_seen": "Tue, 15 Dec 2026 18:20:31 GMT",
+    "last_updated": "Tue, 15 Dec 2026 18:20:31 GMT",
+    "pub_date": "Tue, 15 Dec 2026 18:20:31 GMT"
   }
 }

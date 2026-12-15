@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Seoul Zombie City</title>
+      <link>https://store.steampowered.com/app/5554860/Seoul_Zombie_City/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5554860-Seoul_Zombie_City--066620f691</guid>
+      <pubDate>Tue, 15 Dec 2026 18:20:31 GMT</pubDate>
+      <description>Un curioso roguelite de supervivencia zombi con estética pixel art, combates automáticos y gestión de recursos. Sus bucles temporales y diferentes finales invitan a rejugarlo.</description>
+    </item>
+    <item>
       <title>[Recomendado] Touhou Alkkagi</title>
       <link>https://store.steampowered.com/app/5607220/Touhou_Alkkagi/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5607220-Touhou_Alkkagi--40e6d187d3</guid>
@@ -226,14 +233,6 @@
       <pubDate>Fri, 04 Dec 2026 05:30:22 GMT</pubDate>
       <description>Pool of Madness, un roguelite de pool y terror psicológico a bordo de un barco maldito. Adictivo y lleno de ideas, aunque el miedo se queda corto.</description>
       <comments>https://juegohispano.com/mensaje/resena-pool-of-madness</comments>
-    </item>
-    <item>
-      <title>[Recomendado] A Game About Digging A Hole Together</title>
-      <link>https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4018610-A_Game_About_Digging_A_Hole_Together--c320ed57af</guid>
-      <pubDate>Fri, 04 Dec 2026 03:00:26 GMT</pubDate>
-      <description>Cavar, vender y mejorar en cooperativo es un bucle tan simple como adictivo. Se queda corto y le falta música, pero engancha y merece la pena.</description>
-      <comments>https://juegohispano.com/mensaje/resena-a-game-about-digging-a-hole-together</comments>
     </item>
   </channel>
 </rss>
