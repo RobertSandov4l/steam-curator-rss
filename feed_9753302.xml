@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Spacetime Chronicles</title>
+      <link>https://store.steampowered.com/app/5020490/Spacetime_Chronicles/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5020490-Spacetime_Chronicles--6bf7124487</guid>
+      <pubDate>Tue, 15 Dec 2026 00:50:18 GMT</pubDate>
+      <description>Un juego un poco extraño, no te cuenta una historia, solo tienes que resolver puzles. Es entretenido al momento de ir resolviendo los acertijos y darte cuenta como se solucionaba.</description>
+    </item>
+    <item>
       <title>[Recomendado] Chefs Arena</title>
       <link>https://store.steampowered.com/app/2951600/Chefs_Arena/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2951600-Chefs_Arena--5890fd9943</guid>
@@ -228,14 +235,6 @@
       <pubDate>Fri, 04 Dec 2026 02:40:19 GMT</pubDate>
       <description>Un roguelite de pinball y disparos adictivo, pulido y con gran rejugabilidad. Una compra muy recomendable para los amantes de la acción arcade.</description>
       <comments>https://juegohispano.com/mensaje/resena-appulse</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Amazing Slot Survivor ASS</title>
-      <link>https://store.steampowered.com/app/4582650/Amazing_Slot_Survivor_ASS/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4582650-Amazing_Slot_Survivor_ASS--a3f2f43a8f</guid>
-      <pubDate>Fri, 04 Dec 2026 02:10:19 GMT</pubDate>
-      <description>Un roguelike frenético y divertido, con jefes muy logrados y partidas ágiles, aunque el azar y algunos detalles técnicos lastran su potencial. Aun así, merece la pena.</description>
-      <comments>https://juegohispano.com/mensaje/resena-amazing-slot-survivor-ass</comments>
     </item>
   </channel>
 </rss>
