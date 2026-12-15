@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] My Snake Likes Apples</title>
+      <link>https://store.steampowered.com/app/5026980/My_Snake_Likes_Apples/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5026980-My_Snake_Likes_Apples--07f9fa3ca1</guid>
+      <pubDate>Tue, 15 Dec 2026 19:40:29 GMT</pubDate>
+      <description>Breve juego incremental y roguelite del clásico Snake donde ayudas a una serpiente torpe. Sencillo, relajante y entretenido; ofrece un buen árbol de mejoras, aunque puede hacerse un poco repetitivo.</description>
+    </item>
+    <item>
       <title>[Recomendado] Touhou Xiangqi Chinese Chess</title>
       <link>https://store.steampowered.com/app/5682190/Touhou_Xiangqi_Chinese_Chess/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5682190-Touhou_Xiangqi_Chinese_Chess--3ccd3d9e9a</guid>
@@ -224,14 +231,6 @@
       <pubDate>Mon, 07 Dec 2026 19:40:17 GMT</pubDate>
       <description>Aventura narrativa corta y muy acogedora que brilla por sus actuaciones de voz y el giro de su historia. Ideal para jugadores sin experiencia, aunque solo está en inglés.</description>
       <comments>https://juegohispano.com/mensaje/resena-apple-crumble</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Company of Heroes 3</title>
-      <link>https://store.steampowered.com/app/1677280/Company_of_Heroes_3/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1677280-Company_of_Heroes_3--774d3e407e</guid>
-      <pubDate>Mon, 07 Dec 2026 19:00:25 GMT</pubDate>
-      <description>Combate táctico sólido y campañas variadas, con un DLC que brilla en lo narrativo y mecánico. Pese a pequeños fallos de rutas en vehículos, sigue siendo referente en estrategia para un jugador.</description>
-      <comments>https://juegohispano.com/mensaje/resena-company-of-heroes-3</comments>
     </item>
   </channel>
 </rss>

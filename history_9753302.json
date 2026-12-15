@@ -2700,5 +2700,19 @@
     "first_seen": "Tue, 15 Dec 2026 19:00:26 GMT",
     "last_updated": "Tue, 15 Dec 2026 19:00:26 GMT",
     "pub_date": "Tue, 15 Dec 2026 19:00:26 GMT"
+  },
+  "https://store.steampowered.com/app/5026980/My_Snake_Likes_Apples/": {
+    "curator_id": "9753302",
+    "game_title": "My Snake Likes Apples",
+    "title": "[Recomendado] My Snake Likes Apples",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5026980/My_Snake_Likes_Apples/",
+    "description": "Breve juego incremental y roguelite del clásico Snake donde ayudas a una serpiente torpe. Sencillo, relajante y entretenido; ofrece un buen árbol de mejoras, aunque puede hacerse un poco repetitivo.",
+    "comments": "",
+    "content_hash": "07f9fa3ca1",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5026980-My_Snake_Likes_Apples--07f9fa3ca1",
+    "first_seen": "Tue, 15 Dec 2026 19:40:29 GMT",
+    "last_updated": "Tue, 15 Dec 2026 19:40:29 GMT",
+    "pub_date": "Tue, 15 Dec 2026 19:40:29 GMT"
   }
 }
