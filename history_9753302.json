@@ -2630,5 +2630,19 @@
     "first_seen": "Sun, 13 Dec 2026 00:20:27 GMT",
     "last_updated": "Sun, 13 Dec 2026 00:20:27 GMT",
     "pub_date": "Sun, 13 Dec 2026 00:20:27 GMT"
+  },
+  "https://store.steampowered.com/app/2951600/Chefs_Arena/": {
+    "curator_id": "9753302",
+    "game_title": "Chefs Arena",
+    "title": "[Recomendado] Chefs Arena",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2951600/Chefs_Arena/",
+    "description": "Una batalla de comida muy entretenida y frenética. Tiene diferentes mecánicas que otorga una jugabilidad a cada batalla, como cazar los ingredientes o robar los platos preparados de los enemigos.",
+    "comments": "",
+    "content_hash": "5890fd9943",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2951600-Chefs_Arena--5890fd9943",
+    "first_seen": "Tue, 15 Dec 2026 00:40:20 GMT",
+    "last_updated": "Tue, 15 Dec 2026 00:40:20 GMT",
+    "pub_date": "Tue, 15 Dec 2026 00:40:20 GMT"
   }
 }

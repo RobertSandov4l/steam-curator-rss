@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Chefs Arena</title>
+      <link>https://store.steampowered.com/app/2951600/Chefs_Arena/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2951600-Chefs_Arena--5890fd9943</guid>
+      <pubDate>Tue, 15 Dec 2026 00:40:20 GMT</pubDate>
+      <description>Una batalla de comida muy entretenida y frenética. Tiene diferentes mecánicas que otorga una jugabilidad a cada batalla, como cazar los ingredientes o robar los platos preparados de los enemigos.</description>
+    </item>
+    <item>
       <title>[Recomendado] Retro Empire</title>
       <link>https://store.steampowered.com/app/5295010/Retro_Empire/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5295010-Retro_Empire--a0fb4cc554</guid>
@@ -229,14 +236,6 @@
       <pubDate>Fri, 04 Dec 2026 02:10:19 GMT</pubDate>
       <description>Un roguelike frenético y divertido, con jefes muy logrados y partidas ágiles, aunque el azar y algunos detalles técnicos lastran su potencial. Aun así, merece la pena.</description>
       <comments>https://juegohispano.com/mensaje/resena-amazing-slot-survivor-ass</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Coffee Talk Episode 2 Hibiscus Butterfly</title>
-      <link>https://store.steampowered.com/app/1663220/Coffee_Talk_Episode_2_Hibiscus_Butterfly/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1663220-Coffee_Talk_Episode_2_Hibiscus_Butterfly--b4f25b2866</guid>
-      <pubDate>Fri, 04 Dec 2026 01:50:17 GMT</pubDate>
-      <description>Una secuela tranquila y cálida que brilla por sus personajes y conversaciones, aunque repite la fórmula con pocas novedades. Ideal si buscas historias cotidianas y un ambiente relajante.</description>
-      <comments>https://juegohispano.com/mensaje/resena-coffee-talk-episode-2-hibiscus-butterfly</comments>
     </item>
   </channel>
 </rss>
