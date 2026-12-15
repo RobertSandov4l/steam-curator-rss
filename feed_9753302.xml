@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] MOONWRIGHT</title>
+      <link>https://store.steampowered.com/app/5578770/MOONWRIGHT/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5578770-MOONWRIGHT--87cd2b84b9</guid>
+      <pubDate>Tue, 15 Dec 2026 20:05:29 GMT</pubDate>
+      <description>Simulador de minería lunar donde manejas un rover desde la tierra. Ofrece buena atmósfera, exploración y mejoras, pero tiene un ritmo muy pausado y exige precisión al conducir por el retraso de señal.</description>
+    </item>
+    <item>
       <title>[Recomendado] PUKEY GODDESS SHOT TRICK</title>
       <link>https://store.steampowered.com/app/4150720/PUKEY_GODDESS_SHOT_TRICK/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4150720-PUKEY_GODDESS_SHOT_TRICK--716c90a8e1</guid>
@@ -222,14 +229,6 @@
       <pubDate>Mon, 07 Dec 2026 23:00:25 GMT</pubDate>
       <description>Clásico de estrategia táctica por turnos ambientado en la Segunda Guerra Mundial. Su gestión de pelotón y rejugabilidad compensan una interfaz tosca y gráficos anticuados. Muy recomendable.</description>
       <comments>https://juegohispano.com/mensaje/resena-soldiers-at-war</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Theocracy</title>
-      <link>https://store.steampowered.com/app/4834790/Theocracy/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834790-Theocracy--726daff63a</guid>
-      <pubDate>Mon, 07 Dec 2026 22:40:20 GMT</pubDate>
-      <description>Un clásico de estrategia en tiempo real y gestión que propone una ucronía mexica frente a la llegada de Cortés. Exigente y fiel a su época, es una joya imprescindible para fans del género.</description>
-      <comments>https://juegohispano.com/mensaje/resena-theocracy</comments>
     </item>
   </channel>
 </rss>

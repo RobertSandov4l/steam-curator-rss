@@ -2728,5 +2728,19 @@
     "first_seen": "Tue, 15 Dec 2026 19:50:18 GMT",
     "last_updated": "Tue, 15 Dec 2026 19:50:18 GMT",
     "pub_date": "Tue, 15 Dec 2026 19:50:18 GMT"
+  },
+  "https://store.steampowered.com/app/5578770/MOONWRIGHT/": {
+    "curator_id": "9753302",
+    "game_title": "MOONWRIGHT",
+    "title": "[Recomendado] MOONWRIGHT",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5578770/MOONWRIGHT/",
+    "description": "Simulador de minería lunar donde manejas un rover desde la tierra. Ofrece buena atmósfera, exploración y mejoras, pero tiene un ritmo muy pausado y exige precisión al conducir por el retraso de señal.",
+    "comments": "",
+    "content_hash": "87cd2b84b9",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5578770-MOONWRIGHT--87cd2b84b9",
+    "first_seen": "Tue, 15 Dec 2026 20:05:29 GMT",
+    "last_updated": "Tue, 15 Dec 2026 20:05:29 GMT",
+    "pub_date": "Tue, 15 Dec 2026 20:05:29 GMT"
   }
 }
