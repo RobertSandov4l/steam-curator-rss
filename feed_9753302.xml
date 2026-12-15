@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Writelings</title>
+      <link>https://store.steampowered.com/app/5425310/Writelings/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5425310-Writelings--09d90e1873</guid>
+      <pubDate>Tue, 15 Dec 2026 23:50:19 GMT</pubDate>
+      <description>Compañero de escritorio que acompaña tus sesiones de escritura y cuenta el número de tus palabras escritas. Bien optimizado, con muchos aspectos y logros, aunque no cuenta con traducción al español.</description>
+    </item>
+    <item>
       <title>[Recomendado] GymShot</title>
       <link>https://store.steampowered.com/app/5539360/GymShot/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5539360-GymShot--148a47f3a0</guid>
@@ -219,14 +226,6 @@
       <pubDate>Mon, 07 Dec 2026 23:40:20 GMT</pubDate>
       <description>Un divertido juego de fútbol de mesa con gran física, modo manager y torre sorpresa. Ideal para partidas casuales, aunque se extrañan licencias oficiales y elegir camisetas.</description>
       <comments>https://juegohispano.com/mensaje/preview-football-inc</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Rooftops Alleys The Parkour Game</title>
-      <link>https://store.steampowered.com/app/2703850/Rooftops_Alleys_The_Parkour_Game/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2703850-Rooftops_Alleys_The_Parkour_Game--c34c77a30d</guid>
-      <pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
-      <description>Un simulador de parkour con animaciones fluidas, gran libertad de movimiento y un completo editor de niveles. Su curva de aprendizaje es exigente, pero resulta muy recomendable si buscas acrobacias.</description>
-      <comments>https://juegohispano.com/mensaje/resena-rooftops-alleys-the-parkour-game</comments>
     </item>
   </channel>
 </rss>

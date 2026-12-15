@@ -2770,5 +2770,19 @@
     "first_seen": "Tue, 15 Dec 2026 22:20:19 GMT",
     "last_updated": "Tue, 15 Dec 2026 22:20:19 GMT",
     "pub_date": "Tue, 15 Dec 2026 22:20:19 GMT"
+  },
+  "https://store.steampowered.com/app/5425310/Writelings/": {
+    "curator_id": "9753302",
+    "game_title": "Writelings",
+    "title": "[Informativo] Writelings",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5425310/Writelings/",
+    "description": "Compañero de escritorio que acompaña tus sesiones de escritura y cuenta el número de tus palabras escritas. Bien optimizado, con muchos aspectos y logros, aunque no cuenta con traducción al español.",
+    "comments": "",
+    "content_hash": "09d90e1873",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5425310-Writelings--09d90e1873",
+    "first_seen": "Tue, 15 Dec 2026 23:50:19 GMT",
+    "last_updated": "Tue, 15 Dec 2026 23:50:19 GMT",
+    "pub_date": "Tue, 15 Dec 2026 23:50:19 GMT"
   }
 }
