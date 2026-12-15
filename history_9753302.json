@@ -2686,5 +2686,19 @@
     "first_seen": "Tue, 15 Dec 2026 18:20:31 GMT",
     "last_updated": "Tue, 15 Dec 2026 18:20:31 GMT",
     "pub_date": "Tue, 15 Dec 2026 18:20:31 GMT"
+  },
+  "https://store.steampowered.com/app/5682190/Touhou_Xiangqi_Chinese_Chess/": {
+    "curator_id": "9753302",
+    "game_title": "Touhou Xiangqi Chinese Chess",
+    "title": "[Recomendado] Touhou Xiangqi Chinese Chess",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5682190/Touhou_Xiangqi_Chinese_Chess/",
+    "description": "Entretenida adaptación del ajedrez chino al universo Touhou. El juego es agradable, intuitivo y fácil de aprender; además incluye cartas de hechizo y las chicas poseen mucha personalidad.",
+    "comments": "",
+    "content_hash": "3ccd3d9e9a",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5682190-Touhou_Xiangqi_Chinese_Chess--3ccd3d9e9a",
+    "first_seen": "Tue, 15 Dec 2026 19:00:26 GMT",
+    "last_updated": "Tue, 15 Dec 2026 19:00:26 GMT",
+    "pub_date": "Tue, 15 Dec 2026 19:00:26 GMT"
   }
 }
