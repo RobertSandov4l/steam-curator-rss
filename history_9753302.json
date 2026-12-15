@@ -2658,5 +2658,19 @@
     "first_seen": "Tue, 15 Dec 2026 00:50:18 GMT",
     "last_updated": "Tue, 15 Dec 2026 00:50:18 GMT",
     "pub_date": "Tue, 15 Dec 2026 00:50:18 GMT"
+  },
+  "https://store.steampowered.com/app/5607220/Touhou_Alkkagi/": {
+    "curator_id": "9753302",
+    "game_title": "Touhou Alkkagi",
+    "title": "[Recomendado] Touhou Alkkagi",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5607220/Touhou_Alkkagi/",
+    "description": "Divertida adaptación del clásico Alkkagi al universo Touhou. Mezcla el juego de mesa por turnos con personajes icónicos, cartas mágicas y tableros variados. Muy entretenido y fácil de aprender.",
+    "comments": "",
+    "content_hash": "40e6d187d3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5607220-Touhou_Alkkagi--40e6d187d3",
+    "first_seen": "Tue, 15 Dec 2026 17:10:20 GMT",
+    "last_updated": "Tue, 15 Dec 2026 17:10:20 GMT",
+    "pub_date": "Tue, 15 Dec 2026 17:10:20 GMT"
   }
 }
