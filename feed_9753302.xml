@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] GymShot</title>
+      <link>https://store.steampowered.com/app/5539360/GymShot/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5539360-GymShot--148a47f3a0</guid>
+      <pubDate>Tue, 15 Dec 2026 22:20:19 GMT</pubDate>
+      <description>Divertido party shooter de hasta 4 jugadores donde luchas en diferentes gimnasios. Combina disparos, mejoras por nivel, entrenamiento en máquinas y jefes sorpresa. Ideal para jugar con amigos.</description>
+    </item>
+    <item>
       <title>[Recomendado] Token Defenders</title>
       <link>https://store.steampowered.com/app/5630540/Token_Defenders/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5630540-Token_Defenders--b99f0d461c</guid>
@@ -220,14 +227,6 @@
       <pubDate>Mon, 07 Dec 2026 23:20:30 GMT</pubDate>
       <description>Un simulador de parkour con animaciones fluidas, gran libertad de movimiento y un completo editor de niveles. Su curva de aprendizaje es exigente, pero resulta muy recomendable si buscas acrobacias.</description>
       <comments>https://juegohispano.com/mensaje/resena-rooftops-alleys-the-parkour-game</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Quadrillion Carrots</title>
-      <link>https://store.steampowered.com/app/5152560/Quadrillion_Carrots/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5152560-Quadrillion_Carrots--e0770ef669</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:25 GMT</pubDate>
-      <description>Un simulador incremental relajante y adictivo donde pasas de arrancar zanahorias a mano a automatizar campos enteros con robots y herramientas explosivas. Algo repetitivo, pero muy satisfactorio.</description>
-      <comments>https://juegohispano.com/mensaje/resena-quadrillion-carrots</comments>
     </item>
   </channel>
 </rss>

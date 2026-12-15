@@ -2756,5 +2756,19 @@
     "first_seen": "Tue, 15 Dec 2026 21:30:25 GMT",
     "last_updated": "Tue, 15 Dec 2026 21:30:25 GMT",
     "pub_date": "Tue, 15 Dec 2026 21:30:25 GMT"
+  },
+  "https://store.steampowered.com/app/5539360/GymShot/": {
+    "curator_id": "9753302",
+    "game_title": "GymShot",
+    "title": "[Recomendado] GymShot",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5539360/GymShot/",
+    "description": "Divertido party shooter de hasta 4 jugadores donde luchas en diferentes gimnasios. Combina disparos, mejoras por nivel, entrenamiento en máquinas y jefes sorpresa. Ideal para jugar con amigos.",
+    "comments": "",
+    "content_hash": "148a47f3a0",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5539360-GymShot--148a47f3a0",
+    "first_seen": "Tue, 15 Dec 2026 22:20:19 GMT",
+    "last_updated": "Tue, 15 Dec 2026 22:20:19 GMT",
+    "pub_date": "Tue, 15 Dec 2026 22:20:19 GMT"
   }
 }
