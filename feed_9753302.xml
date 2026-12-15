@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Token Defenders</title>
+      <link>https://store.steampowered.com/app/5630540/Token_Defenders/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5630540-Token_Defenders--b99f0d461c</guid>
+      <pubDate>Tue, 15 Dec 2026 21:30:25 GMT</pubDate>
+      <description>Divertido survivor-like en pixel art donde proteges a la IA de una oficina con enemigos corporativos. Disfruta varios personajes, fusiones de armas, mejoras únicas y sobrevive hasta el turno nocturno.</description>
+    </item>
+    <item>
       <title>[Recomendado] MOONWRIGHT</title>
       <link>https://store.steampowered.com/app/5578770/MOONWRIGHT/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5578770-MOONWRIGHT--87cd2b84b9</guid>
@@ -221,14 +228,6 @@
       <pubDate>Mon, 07 Dec 2026 23:00:25 GMT</pubDate>
       <description>Un simulador incremental relajante y adictivo donde pasas de arrancar zanahorias a mano a automatizar campos enteros con robots y herramientas explosivas. Algo repetitivo, pero muy satisfactorio.</description>
       <comments>https://juegohispano.com/mensaje/resena-quadrillion-carrots</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Soldiers at War</title>
-      <link>https://store.steampowered.com/app/4834810/Soldiers_at_War/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834810-Soldiers_at_War--25b33da0a4</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:25 GMT</pubDate>
-      <description>Clásico de estrategia táctica por turnos ambientado en la Segunda Guerra Mundial. Su gestión de pelotón y rejugabilidad compensan una interfaz tosca y gráficos anticuados. Muy recomendable.</description>
-      <comments>https://juegohispano.com/mensaje/resena-soldiers-at-war</comments>
     </item>
   </channel>
 </rss>
