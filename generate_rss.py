@@ -3,6 +3,9 @@ import hashlib
 import json
 import os
 import re
+import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from xml.sax.saxutils import escape
@@ -25,9 +28,31 @@ def fetch_curator_html(curator_id: str, count: int = 30) -> str:
             "Accept-Language": "es-419,es;q=0.9,en;q=0.8",
         },
     )
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
-    return payload.get("results_html", "")
+    last_error: Exception | None = None
+    for attempt, delay in enumerate((0, 2, 5), start=1):
+        if delay:
+            time.sleep(delay)
+        try:
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            html_fragment = payload.get("results_html", "")
+            if not html_fragment:
+                raise ValueError("Steam devolvió results_html vacío")
+            return html_fragment
+        except urllib.error.HTTPError as exc:
+            last_error = exc
+            if exc.code != 429 and exc.code < 500:
+                raise
+        except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+            # ValueError cubre JSON inválido y results_html vacío.
+            last_error = exc
+        print(
+            f"Intento {attempt}/3 falló para curator {curator_id}: {last_error}",
+            file=sys.stderr,
+        )
+    raise RuntimeError(
+        f"No se pudo obtener el curator {curator_id} tras 3 intentos"
+    ) from last_error
 
 
 def title_from_url(url: str) -> str:
@@ -342,20 +367,36 @@ def main() -> None:
     if not curator_ids:
         raise RuntimeError("La variable de entorno CURATOR_IDS está vacía.")
 
+    failures: list[str] = []
     for cid in curator_ids:
-        history = load_history(cid)
-        html_fragment = fetch_curator_html(cid, count=30)
-        items = parse_recommendations(cid, html_fragment, history)
-        save_history(cid, history)
+        try:
+            history = load_history(cid)
+            html_fragment = fetch_curator_html(cid, count=30)
+            items = parse_recommendations(cid, html_fragment, history)
+            save_history(cid, history)
 
-        single_xml = build_rss_xml(
-            channel_title=f"Steam Curator {cid}",
-            channel_link=f"https://store.steampowered.com/curator/{cid}/",
-            channel_desc=f"Feed RSS individual para el mentor de Steam {cid}.",
-            items=items,
+            single_xml = build_rss_xml(
+                channel_title=f"Steam Curator {cid}",
+                channel_link=f"https://store.steampowered.com/curator/{cid}/",
+                channel_desc=f"Feed RSS individual para el mentor de Steam {cid}.",
+                items=items,
+            )
+            with open(f"feed_{cid}.xml", "w", encoding="utf-8") as f:
+                f.write(single_xml)
+        except Exception as exc:
+            failures.append(cid)
+            print(f"Curator {cid} omitido en esta corrida: {exc}", file=sys.stderr)
+
+    if len(failures) == len(curator_ids):
+        raise RuntimeError(
+            "Fallaron todos los curators: " + ", ".join(failures)
         )
-        with open(f"feed_{cid}.xml", "w", encoding="utf-8") as f:
-            f.write(single_xml)
+    if failures:
+        print(
+            "Aviso: se actualizaron los demás feeds; fallaron: "
+            + ", ".join(failures),
+            file=sys.stderr,
+        )
 
 
 if __name__ == "__main__":
