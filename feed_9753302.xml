@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] TASKBARRICADE ZOMBIE DEFENSE</title>
+      <link>https://store.steampowered.com/app/5809670/TASKBARRICADE_ZOMBIE_DEFENSE/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5809670-TASKBARRICADE_ZOMBIE_DEFENSE--e9d0130f64</guid>
+      <pubDate>Wed, 16 Dec 2026 00:30:25 GMT</pubDate>
+      <description>Entretenido juego de supervivencia zombi con estética pixel art. Equipa a tus supervivientes, consigue nuevas armas y deja que combatan desde tu escritorio mientras realizas otras tareas.</description>
+    </item>
+    <item>
       <title>[Recomendado] Tabletop Classics</title>
       <link>https://store.steampowered.com/app/5589750/Tabletop_Classics/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5589750-Tabletop_Classics--8623a7bcea</guid>
@@ -217,14 +224,6 @@
       <pubDate>Tue, 08 Dec 2026 01:00:40 GMT</pubDate>
       <description>Un terror psicológico crudo donde sobrevivir en silla de ruedas exige sigilo e ingenio. Pese a un combate algo injusto, su atmósfera y trasfondo bélico lo hacen muy recomendable.</description>
       <comments>https://juegohispano.com/mensaje/resena-shock</comments>
-    </item>
-    <item>
-      <title>[Recomendado] SAGWI</title>
-      <link>https://store.steampowered.com/app/5495540/SAGWI/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5495540-SAGWI--d4bd76bb2c</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:25 GMT</pubDate>
-      <description>Un roguelite de acción en pixel art inspirado en el folclore coreano. Ofrece buena variedad de clases, habilidades y progresión sólida, aunque su inicio resulta algo familiar.</description>
-      <comments>https://juegohispano.com/mensaje/resena-sagwi</comments>
     </item>
   </channel>
 </rss>

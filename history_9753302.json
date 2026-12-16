@@ -2798,5 +2798,19 @@
     "first_seen": "Wed, 16 Dec 2026 00:00:24 GMT",
     "last_updated": "Wed, 16 Dec 2026 00:00:24 GMT",
     "pub_date": "Wed, 16 Dec 2026 00:00:24 GMT"
+  },
+  "https://store.steampowered.com/app/5809670/TASKBARRICADE_ZOMBIE_DEFENSE/": {
+    "curator_id": "9753302",
+    "game_title": "TASKBARRICADE ZOMBIE DEFENSE",
+    "title": "[Recomendado] TASKBARRICADE ZOMBIE DEFENSE",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5809670/TASKBARRICADE_ZOMBIE_DEFENSE/",
+    "description": "Entretenido juego de supervivencia zombi con estética pixel art. Equipa a tus supervivientes, consigue nuevas armas y deja que combatan desde tu escritorio mientras realizas otras tareas.",
+    "comments": "",
+    "content_hash": "e9d0130f64",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5809670-TASKBARRICADE_ZOMBIE_DEFENSE--e9d0130f64",
+    "first_seen": "Wed, 16 Dec 2026 00:30:25 GMT",
+    "last_updated": "Wed, 16 Dec 2026 00:30:25 GMT",
+    "pub_date": "Wed, 16 Dec 2026 00:30:25 GMT"
   }
 }
