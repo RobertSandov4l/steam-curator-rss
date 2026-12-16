@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Tabletop Classics</title>
+      <link>https://store.steampowered.com/app/5589750/Tabletop_Classics/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5589750-Tabletop_Classics--8623a7bcea</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:24 GMT</pubDate>
+      <description>Buena colección de doce diversos juegos de mesa y cartas. Ofrece modo contra la computadora y salas online públicas o privadas. Muy accesible e ideal para partidas rápidas con amigos.</description>
+    </item>
+    <item>
       <title>[Informativo] Writelings</title>
       <link>https://store.steampowered.com/app/5425310/Writelings/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5425310-Writelings--09d90e1873</guid>
@@ -218,14 +225,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:25 GMT</pubDate>
       <description>Un roguelite de acción en pixel art inspirado en el folclore coreano. Ofrece buena variedad de clases, habilidades y progresión sólida, aunque su inicio resulta algo familiar.</description>
       <comments>https://juegohispano.com/mensaje/resena-sagwi</comments>
-    </item>
-    <item>
-      <title>[Informativo] FootBall Inc</title>
-      <link>https://store.steampowered.com/app/5563500/FootBall_Inc/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5563500-FootBall_Inc--4690e39163</guid>
-      <pubDate>Mon, 07 Dec 2026 23:40:20 GMT</pubDate>
-      <description>Un divertido juego de fútbol de mesa con gran física, modo manager y torre sorpresa. Ideal para partidas casuales, aunque se extrañan licencias oficiales y elegir camisetas.</description>
-      <comments>https://juegohispano.com/mensaje/preview-football-inc</comments>
     </item>
   </channel>
 </rss>

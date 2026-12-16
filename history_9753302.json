@@ -2784,5 +2784,19 @@
     "first_seen": "Tue, 15 Dec 2026 23:50:19 GMT",
     "last_updated": "Tue, 15 Dec 2026 23:50:19 GMT",
     "pub_date": "Tue, 15 Dec 2026 23:50:19 GMT"
+  },
+  "https://store.steampowered.com/app/5589750/Tabletop_Classics/": {
+    "curator_id": "9753302",
+    "game_title": "Tabletop Classics",
+    "title": "[Recomendado] Tabletop Classics",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5589750/Tabletop_Classics/",
+    "description": "Buena colección de doce diversos juegos de mesa y cartas. Ofrece modo contra la computadora y salas online públicas o privadas. Muy accesible e ideal para partidas rápidas con amigos.",
+    "comments": "",
+    "content_hash": "8623a7bcea",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5589750-Tabletop_Classics--8623a7bcea",
+    "first_seen": "Wed, 16 Dec 2026 00:00:24 GMT",
+    "last_updated": "Wed, 16 Dec 2026 00:00:24 GMT",
+    "pub_date": "Wed, 16 Dec 2026 00:00:24 GMT"
   }
 }
