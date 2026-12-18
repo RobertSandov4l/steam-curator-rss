@@ -2854,5 +2854,19 @@
     "first_seen": "Fri, 18 Dec 2026 04:00:30 GMT",
     "last_updated": "Fri, 18 Dec 2026 04:00:30 GMT",
     "pub_date": "Fri, 18 Dec 2026 04:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/5787640/Meccha_Cat_Sushi/": {
+    "curator_id": "9753302",
+    "game_title": "Meccha Cat Sushi",
+    "title": "[Recomendado] Meccha Cat Sushi",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5787640/Meccha_Cat_Sushi/",
+    "description": "Prometedor idle de un gato que atiende una barra de sushi. Cuenta con música relajante, mejoras para el local, un apartado de pesca, platos variados e incluso venta de peces en el mercado de Steam.",
+    "comments": "",
+    "content_hash": "e52aea690d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5787640-Meccha_Cat_Sushi--e52aea690d",
+    "first_seen": "Fri, 18 Dec 2026 04:30:39 GMT",
+    "last_updated": "Fri, 18 Dec 2026 04:30:39 GMT",
+    "pub_date": "Fri, 18 Dec 2026 04:30:39 GMT"
   }
 }
