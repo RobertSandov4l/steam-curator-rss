@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Tanks 2026</title>
+      <link>https://store.steampowered.com/app/5584940/Tanks_2026/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5584940-Tanks_2026--0e70726a8d</guid>
+      <pubDate>Fri, 18 Dec 2026 22:50:24 GMT</pubDate>
+      <description>Arcade de tanques clásico estilo pixel art con 35 niveles, cartas de mejoras, modo aleatorio y cooperativo local. Entretenido y rejugable, aunque algo repetitivo si juegas en solitario sin un amigo.</description>
+    </item>
+    <item>
       <title>[Recomendado] Orbivore</title>
       <link>https://store.steampowered.com/app/5574570/Orbivore/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5574570-Orbivore--a5279aee74</guid>
@@ -211,14 +218,6 @@
       <pubDate>Thu, 10 Dec 2026 02:50:18 GMT</pubDate>
       <description>RPG medieval de mundo abierto donde levantas tu aldea y lideras tropas en solitario o cooperativo. Con margen de mejora en su acceso anticipado, ya ofrece decenas de horas muy sólidas.</description>
       <comments>https://juegohispano.com/mensaje/resena-bellwright</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Ludus Magnatus Gladiator Manager Simulator</title>
-      <link>https://store.steampowered.com/app/4088670/Ludus_Magnatus_Gladiator_Manager_Simulator/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4088670-Ludus_Magnatus_Gladiator_Manager_Simulator--83fbae0270</guid>
-      <pubDate>Thu, 10 Dec 2026 02:30:22 GMT</pubDate>
-      <description>Divertido simulador de gestión y combate automático de gladiadores con gran personalización y soporte de Workshop. Su curva de dificultad es exigente y la IA en arena aún tiene margen de mejora.</description>
-      <comments>https://juegohispano.com/mensaje/resena-ludus-magnatus-gladiator-manager-simulator</comments>
     </item>
   </channel>
 </rss>

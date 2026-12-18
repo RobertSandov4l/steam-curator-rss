@@ -2882,5 +2882,19 @@
     "first_seen": "Fri, 18 Dec 2026 18:50:28 GMT",
     "last_updated": "Fri, 18 Dec 2026 18:50:28 GMT",
     "pub_date": "Fri, 18 Dec 2026 18:50:28 GMT"
+  },
+  "https://store.steampowered.com/app/5584940/Tanks_2026/": {
+    "curator_id": "9753302",
+    "game_title": "Tanks 2026",
+    "title": "[Recomendado] Tanks 2026",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5584940/Tanks_2026/",
+    "description": "Arcade de tanques clásico estilo pixel art con 35 niveles, cartas de mejoras, modo aleatorio y cooperativo local. Entretenido y rejugable, aunque algo repetitivo si juegas en solitario sin un amigo.",
+    "comments": "",
+    "content_hash": "0e70726a8d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5584940-Tanks_2026--0e70726a8d",
+    "first_seen": "Fri, 18 Dec 2026 22:50:24 GMT",
+    "last_updated": "Fri, 18 Dec 2026 22:50:24 GMT",
+    "pub_date": "Fri, 18 Dec 2026 22:50:24 GMT"
   }
 }
