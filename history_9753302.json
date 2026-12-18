@@ -2868,5 +2868,19 @@
     "first_seen": "Fri, 18 Dec 2026 04:30:39 GMT",
     "last_updated": "Fri, 18 Dec 2026 04:30:39 GMT",
     "pub_date": "Fri, 18 Dec 2026 04:30:39 GMT"
+  },
+  "https://store.steampowered.com/app/5574570/Orbivore/": {
+    "curator_id": "9753302",
+    "game_title": "Orbivore",
+    "title": "[Recomendado] Orbivore",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5574570/Orbivore/",
+    "description": "Simulador espacial con física orbital donde te impulsas expulsando masa y creces hasta devorar estrellas. Muy original y con buenas mecánicas, aunque algo poco intuitivo al inicio.",
+    "comments": "",
+    "content_hash": "a5279aee74",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5574570-Orbivore--a5279aee74",
+    "first_seen": "Fri, 18 Dec 2026 18:50:28 GMT",
+    "last_updated": "Fri, 18 Dec 2026 18:50:28 GMT",
+    "pub_date": "Fri, 18 Dec 2026 18:50:28 GMT"
   }
 }
