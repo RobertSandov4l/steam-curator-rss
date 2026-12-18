@@ -5,6 +5,20 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] ExcessiveFirepower</title>
+      <link>https://store.steampowered.com/app/5553910/ExcessiveFirepower/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5553910-ExcessiveFirepower--5e1bcfcd12</guid>
+      <pubDate>Fri, 18 Dec 2026 04:00:30 GMT</pubDate>
+      <description>Juego incremental muy adictivo y dependiente de él. La primera partida que jugué, estuve una hora y media observando que mejorar. Lo interesante es que tienes que mejorar al enemigo también.</description>
+    </item>
+    <item>
+      <title>[Informativo] NodeFeat</title>
+      <link>https://store.steampowered.com/app/5169290/NodeFeat/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5169290-NodeFeat--a4c215ac1c</guid>
+      <pubDate>Fri, 18 Dec 2026 04:00:30 GMT</pubDate>
+      <description>Original FPS de hordas con una propuesta interesante y gran potencial en su editor de mapas. Aún necesita arreglos en optimización, físicas, niebla e iluminación, pero tiene una base prometedora.</description>
+    </item>
+    <item>
       <title>[Recomendado] Ember Tide</title>
       <link>https://store.steampowered.com/app/5632120/Ember_Tide/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5632120-Ember_Tide--64e18f17ca</guid>
@@ -207,22 +221,6 @@
       <pubDate>Tue, 08 Dec 2026 01:30:23 GMT</pubDate>
       <description>Atmosférica aventura en primera persona donde debes servir té, detectar entidades ocultas y alimentar un tren insaciable. Corta, inquietante y muy recomendable pese a ciertos diálogos ambiguos.</description>
       <comments>https://juegohispano.com/mensaje/resena-going-my-way</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Night of the Living Toys</title>
-      <link>https://store.steampowered.com/app/3122680/Night_of_the_Living_Toys/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3122680-Night_of_the_Living_Toys--9580f2fb53</guid>
-      <pubDate>Tue, 08 Dec 2026 01:30:23 GMT</pubDate>
-      <description>Ordena más de 3000 figuras en tu tienda de juguetes en solitario o con amigos mientras evitas travesuras paranormales. Una propuesta relajante y divertida para pasar varias horas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-night-of-the-living-toys</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Quiet Bloom</title>
-      <link>https://store.steampowered.com/app/5282710/Quiet_Bloom/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5282710-Quiet_Bloom--d7f2bc4598</guid>
-      <pubDate>Tue, 08 Dec 2026 01:10:18 GMT</pubDate>
-      <description>Un incremental tranquilo donde transformas un desierto en un oasis con más de 140 mejoras y progresión pasiva. Ideal para relajarse sin prisas, aunque puede volverse repetitivo.</description>
-      <comments>https://juegohispano.com/mensaje/resena-quiet-bloom</comments>
     </item>
   </channel>
 </rss>

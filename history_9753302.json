@@ -2826,5 +2826,33 @@
     "first_seen": "Fri, 18 Dec 2026 02:10:20 GMT",
     "last_updated": "Fri, 18 Dec 2026 02:10:20 GMT",
     "pub_date": "Fri, 18 Dec 2026 02:10:20 GMT"
+  },
+  "https://store.steampowered.com/app/5553910/ExcessiveFirepower/": {
+    "curator_id": "9753302",
+    "game_title": "ExcessiveFirepower",
+    "title": "[Recomendado] ExcessiveFirepower",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5553910/ExcessiveFirepower/",
+    "description": "Juego incremental muy adictivo y dependiente de él. La primera partida que jugué, estuve una hora y media observando que mejorar. Lo interesante es que tienes que mejorar al enemigo también.",
+    "comments": "",
+    "content_hash": "5e1bcfcd12",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5553910-ExcessiveFirepower--5e1bcfcd12",
+    "first_seen": "Fri, 18 Dec 2026 04:00:30 GMT",
+    "last_updated": "Fri, 18 Dec 2026 04:00:30 GMT",
+    "pub_date": "Fri, 18 Dec 2026 04:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/5169290/NodeFeat/": {
+    "curator_id": "9753302",
+    "game_title": "NodeFeat",
+    "title": "[Informativo] NodeFeat",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5169290/NodeFeat/",
+    "description": "Original FPS de hordas con una propuesta interesante y gran potencial en su editor de mapas. Aún necesita arreglos en optimización, físicas, niebla e iluminación, pero tiene una base prometedora.",
+    "comments": "",
+    "content_hash": "a4c215ac1c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5169290-NodeFeat--a4c215ac1c",
+    "first_seen": "Fri, 18 Dec 2026 04:00:30 GMT",
+    "last_updated": "Fri, 18 Dec 2026 04:00:30 GMT",
+    "pub_date": "Fri, 18 Dec 2026 04:00:30 GMT"
   }
 }
