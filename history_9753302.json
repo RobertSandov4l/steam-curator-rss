@@ -2812,5 +2812,19 @@
     "first_seen": "Wed, 16 Dec 2026 00:30:25 GMT",
     "last_updated": "Wed, 16 Dec 2026 00:30:25 GMT",
     "pub_date": "Wed, 16 Dec 2026 00:30:25 GMT"
+  },
+  "https://store.steampowered.com/app/5632120/Ember_Tide/": {
+    "curator_id": "9753302",
+    "game_title": "Ember Tide",
+    "title": "[Recomendado] Ember Tide",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5632120/Ember_Tide/",
+    "description": "Juego muy entretenido y con puzles bien creados. Ideal para jugar con un amigo y resolver cada escenario en conjunto. Además se puede finalizar en modo solitario.",
+    "comments": "",
+    "content_hash": "64e18f17ca",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5632120-Ember_Tide--64e18f17ca",
+    "first_seen": "Fri, 18 Dec 2026 02:10:20 GMT",
+    "last_updated": "Fri, 18 Dec 2026 02:10:20 GMT",
+    "pub_date": "Fri, 18 Dec 2026 02:10:20 GMT"
   }
 }

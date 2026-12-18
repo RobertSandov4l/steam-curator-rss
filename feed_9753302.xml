@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Ember Tide</title>
+      <link>https://store.steampowered.com/app/5632120/Ember_Tide/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5632120-Ember_Tide--64e18f17ca</guid>
+      <pubDate>Fri, 18 Dec 2026 02:10:20 GMT</pubDate>
+      <description>Juego muy entretenido y con puzles bien creados. Ideal para jugar con un amigo y resolver cada escenario en conjunto. Además se puede finalizar en modo solitario.</description>
+    </item>
+    <item>
       <title>[Recomendado] TASKBARRICADE ZOMBIE DEFENSE</title>
       <link>https://store.steampowered.com/app/5809670/TASKBARRICADE_ZOMBIE_DEFENSE/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5809670-TASKBARRICADE_ZOMBIE_DEFENSE--e9d0130f64</guid>
@@ -216,14 +223,6 @@
       <pubDate>Tue, 08 Dec 2026 01:10:18 GMT</pubDate>
       <description>Un incremental tranquilo donde transformas un desierto en un oasis con más de 140 mejoras y progresión pasiva. Ideal para relajarse sin prisas, aunque puede volverse repetitivo.</description>
       <comments>https://juegohispano.com/mensaje/resena-quiet-bloom</comments>
-    </item>
-    <item>
-      <title>[Recomendado] SHOCK</title>
-      <link>https://store.steampowered.com/app/3391130/SHOCK/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3391130-SHOCK--dead368124</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:40 GMT</pubDate>
-      <description>Un terror psicológico crudo donde sobrevivir en silla de ruedas exige sigilo e ingenio. Pese a un combate algo injusto, su atmósfera y trasfondo bélico lo hacen muy recomendable.</description>
-      <comments>https://juegohispano.com/mensaje/resena-shock</comments>
     </item>
   </channel>
 </rss>
