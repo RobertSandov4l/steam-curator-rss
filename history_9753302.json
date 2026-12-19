@@ -2896,5 +2896,19 @@
     "first_seen": "Fri, 18 Dec 2026 22:50:24 GMT",
     "last_updated": "Fri, 18 Dec 2026 22:50:24 GMT",
     "pub_date": "Fri, 18 Dec 2026 22:50:24 GMT"
+  },
+  "https://store.steampowered.com/app/4411250/ESDE/": {
+    "curator_id": "9753302",
+    "game_title": "ESDE",
+    "title": "[Recomendado] ESDE",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4411250/ESDE/",
+    "description": "Terror en primera persona que mezcla saqueo, gestión e investigación de 7 anomalías en 6 zonas. Idea original y tensa, aunque sus pocos escenarios y detalles técnicos aún piden cautela.",
+    "comments": "https://juegohispano.com/mensaje/resena-esde",
+    "content_hash": "a316bd8e6c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4411250-ESDE--a316bd8e6c",
+    "first_seen": "Sat, 19 Dec 2026 00:10:42 GMT",
+    "last_updated": "Sat, 19 Dec 2026 00:10:42 GMT",
+    "pub_date": "Sat, 19 Dec 2026 00:10:42 GMT"
   }
 }
