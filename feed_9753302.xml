@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Climb to the King</title>
+      <link>https://store.steampowered.com/app/5808900/Climb_to_the_King/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5808900-Climb_to_the_King--de489d1444</guid>
+      <pubDate>Sat, 19 Dec 2026 02:30:25 GMT</pubDate>
+      <description>Juego survivorslike muy entretenido y con una historia interesante. Tiene muy buena jugabilidad y la mecánica de ir hacia subiendo para combatir a jefes le da una nueva frescura a este tipo de géneros</description>
+    </item>
+    <item>
       <title>[Recomendado] That Damn Grass</title>
       <link>https://store.steampowered.com/app/5355460/That_Damn_Grass/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5355460-That_Damn_Grass--73c06fe901</guid>
@@ -210,13 +217,6 @@
       <pubDate>Thu, 10 Dec 2026 20:10:28 GMT</pubDate>
       <description>Once pisos de un hospital postsoviético en bucle. Buen ambiente y un final oculto que asusta, aunque faltan anomalías y su personaje se desaprovecha. Ideal para una sesión corta.</description>
       <comments>https://juegohispano.com/mensaje/resena-no-visitors-allowed</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Secret Shelf Collectible Shop Simulator</title>
-      <link>https://store.steampowered.com/app/5127890/Secret_Shelf_Collectible_Shop_Simulator/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5127890-Secret_Shelf_Collectible_Shop_Simulator--3f34f27d4d</guid>
-      <pubDate>Thu, 10 Dec 2026 18:00:25 GMT</pubDate>
-      <description>Una propuesta que encuentra su encanto en combinar la gestión de una pequeña tienda con el coleccionismo. Su progresión y la búsqueda de nuevas figuras hacen que resulte entretenido y adictivo.</description>
     </item>
   </channel>
 </rss>
