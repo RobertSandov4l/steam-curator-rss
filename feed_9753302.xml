@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] That Damn Grass</title>
+      <link>https://store.steampowered.com/app/5355460/That_Damn_Grass/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5355460-That_Damn_Grass--73c06fe901</guid>
+      <pubDate>Sat, 19 Dec 2026 02:00:29 GMT</pubDate>
+      <description>Simulador cooperativo de jardinería que arranca con un cortaúñas y crece hacia máquinas más grandes. Es relajante y divertido con amigos, aunque pide pulir baterías, mejoras y rendimiento.</description>
+      <comments>https://juegohispano.com/mensaje/resena-that-damn-grass</comments>
+    </item>
+    <item>
       <title>[Recomendado] Elf Raid</title>
       <link>https://store.steampowered.com/app/5586190/Elf_Raid/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5586190-Elf_Raid--3a55bee874</guid>
@@ -209,14 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5127890-Secret_Shelf_Collectible_Shop_Simulator--3f34f27d4d</guid>
       <pubDate>Thu, 10 Dec 2026 18:00:25 GMT</pubDate>
       <description>Una propuesta que encuentra su encanto en combinar la gestión de una pequeña tienda con el coleccionismo. Su progresión y la búsqueda de nuevas figuras hacen que resulte entretenido y adictivo.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Spaceborn Awakening</title>
-      <link>https://store.steampowered.com/app/3049240/Spaceborn_Awakening/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3049240-Spaceborn_Awakening--fdb5d69c69</guid>
-      <pubDate>Thu, 10 Dec 2026 03:10:18 GMT</pubDate>
-      <description>Entretenido roguelite espacial de oleadas con 4 clases, anomalías de riesgo y buena base jugable, aunque sus escenarios necesitan más dinamismo y variedad.</description>
-      <comments>https://juegohispano.com/mensaje/resena-spaceborn-awakening</comments>
     </item>
   </channel>
 </rss>
