@@ -2966,5 +2966,19 @@
     "first_seen": "Sat, 19 Dec 2026 03:50:23 GMT",
     "last_updated": "Sat, 19 Dec 2026 03:50:23 GMT",
     "pub_date": "Sat, 19 Dec 2026 03:50:23 GMT"
+  },
+  "https://store.steampowered.com/app/2390130/Design_and_Conjure/": {
+    "curator_id": "9753302",
+    "game_title": "Design and Conjure",
+    "title": "[Informativo] Design and Conjure",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/2390130/Design_and_Conjure/",
+    "description": "Simulación relajante de limpieza y decoración mágica con 7 niveles, más de 1000 objetos, música lo-fi y modo creativo. Llega en abril de 2027 y aún no tiene precio, pero promete.",
+    "comments": "https://juegohispano.com/mensaje/resena-design-and-conjure",
+    "content_hash": "2a4d6a296c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2390130-Design_and_Conjure--2a4d6a296c",
+    "first_seen": "Sat, 19 Dec 2026 20:30:26 GMT",
+    "last_updated": "Sat, 19 Dec 2026 20:30:26 GMT",
+    "pub_date": "Sat, 19 Dec 2026 20:30:26 GMT"
   }
 }

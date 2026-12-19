@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Design and Conjure</title>
+      <link>https://store.steampowered.com/app/2390130/Design_and_Conjure/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2390130-Design_and_Conjure--2a4d6a296c</guid>
+      <pubDate>Sat, 19 Dec 2026 20:30:26 GMT</pubDate>
+      <description>Simulación relajante de limpieza y decoración mágica con 7 niveles, más de 1000 objetos, música lo-fi y modo creativo. Llega en abril de 2027 y aún no tiene precio, pero promete.</description>
+      <comments>https://juegohispano.com/mensaje/resena-design-and-conjure</comments>
+    </item>
+    <item>
       <title>[Informativo] Amanita</title>
       <link>https://store.steampowered.com/app/3880050/Amanita/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3880050-Amanita--eb9f0e8521</guid>
@@ -209,13 +217,6 @@
       <pubDate>Sat, 12 Dec 2026 05:10:27 GMT</pubDate>
       <description>Una aventura de snowboarding y exploración en una montaña nevada. Destaca por su atmósfera relajante, físicas realistas y narrativa entre risueña y cálida en la que un ratón ayudará a los pobladores.</description>
       <comments>https://juegohispano.com/mensaje/resena-the-vast-white</comments>
-    </item>
-    <item>
-      <title>[Recomendado] RIGGED2EXPLODE</title>
-      <link>https://store.steampowered.com/app/5098280/RIGGED2EXPLODE/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5098280-RIGGED2EXPLODE--bdb2999045</guid>
-      <pubDate>Fri, 11 Dec 2026 21:40:21 GMT</pubDate>
-      <description>Roguelite FPS con estética retro donde quedarte sin balas detona la bomba que llevas. Mantente alerta y dispara a tus enemigos antes de explotar. Aquí los errores se castigan con la muerte.</description>
     </item>
   </channel>
 </rss>
