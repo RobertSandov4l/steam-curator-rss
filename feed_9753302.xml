@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Elf Raid</title>
+      <link>https://store.steampowered.com/app/5586190/Elf_Raid/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5586190-Elf_Raid--3a55bee874</guid>
+      <pubDate>Sat, 19 Dec 2026 01:40:22 GMT</pubDate>
+      <description>Juego de plataforma con etapas diversas y puzles que resolver para finalizar la zona. Es un juego divertido y se puede jugar en solitario o cooperativo con amigos.</description>
+    </item>
+    <item>
       <title>[Recomendado] ESDE</title>
       <link>https://store.steampowered.com/app/4411250/ESDE/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4411250-ESDE--a316bd8e6c</guid>
@@ -210,14 +217,6 @@
       <pubDate>Thu, 10 Dec 2026 03:10:18 GMT</pubDate>
       <description>Entretenido roguelite espacial de oleadas con 4 clases, anomalías de riesgo y buena base jugable, aunque sus escenarios necesitan más dinamismo y variedad.</description>
       <comments>https://juegohispano.com/mensaje/resena-spaceborn-awakening</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Barnburners</title>
-      <link>https://store.steampowered.com/app/4842990/Barnburners/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4842990-Barnburners--d04741f86e</guid>
-      <pubDate>Thu, 10 Dec 2026 03:00:36 GMT</pubDate>
-      <description>Divertido hockey arcade con estética de 32 bits, controles muy responsivos y modos franquicia y leyenda llenos de personalización. Lástima que solo llegue en inglés.</description>
-      <comments>https://juegohispano.com/mensaje/resena-barnburners</comments>
     </item>
   </channel>
 </rss>
