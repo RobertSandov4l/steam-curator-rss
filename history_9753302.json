@@ -2952,5 +2952,19 @@
     "first_seen": "Sat, 19 Dec 2026 02:30:25 GMT",
     "last_updated": "Sat, 19 Dec 2026 02:50:26 GMT",
     "pub_date": "Sat, 19 Dec 2026 02:50:26 GMT"
+  },
+  "https://store.steampowered.com/app/3880050/Amanita/": {
+    "curator_id": "9753302",
+    "game_title": "Amanita",
+    "title": "[Informativo] Amanita",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/3880050/Amanita/",
+    "description": "Simulador de caminar. Falta pulir los controles de la cámara jugando con el mando, ya que cuando se mueve, se mueve para todos lados, es un juego que le falta desarrollo para que sea jugable.",
+    "comments": "",
+    "content_hash": "eb9f0e8521",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3880050-Amanita--eb9f0e8521",
+    "first_seen": "Sat, 19 Dec 2026 03:50:23 GMT",
+    "last_updated": "Sat, 19 Dec 2026 03:50:23 GMT",
+    "pub_date": "Sat, 19 Dec 2026 03:50:23 GMT"
   }
 }

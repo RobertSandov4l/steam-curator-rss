@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Amanita</title>
+      <link>https://store.steampowered.com/app/3880050/Amanita/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3880050-Amanita--eb9f0e8521</guid>
+      <pubDate>Sat, 19 Dec 2026 03:50:23 GMT</pubDate>
+      <description>Simulador de caminar. Falta pulir los controles de la cámara jugando con el mando, ya que cuando se mueve, se mueve para todos lados, es un juego que le falta desarrollo para que sea jugable.</description>
+    </item>
+    <item>
       <title>[Recomendado] Climb to the King</title>
       <link>https://store.steampowered.com/app/5808900/Climb_to_the_King/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5808900-Climb_to_the_King--6d2c14e50f</guid>
@@ -209,14 +216,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5098280-RIGGED2EXPLODE--bdb2999045</guid>
       <pubDate>Fri, 11 Dec 2026 21:40:21 GMT</pubDate>
       <description>Roguelite FPS con estética retro donde quedarte sin balas detona la bomba que llevas. Mantente alerta y dispara a tus enemigos antes de explotar. Aquí los errores se castigan con la muerte.</description>
-    </item>
-    <item>
-      <title>[Recomendado] No Visitors Allowed</title>
-      <link>https://store.steampowered.com/app/4811080/No_Visitors_Allowed/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4811080-No_Visitors_Allowed--2acc5166fd</guid>
-      <pubDate>Thu, 10 Dec 2026 20:10:28 GMT</pubDate>
-      <description>Once pisos de un hospital postsoviético en bucle. Buen ambiente y un final oculto que asusta, aunque faltan anomalías y su personaje se desaprovecha. Ideal para una sesión corta.</description>
-      <comments>https://juegohispano.com/mensaje/resena-no-visitors-allowed</comments>
     </item>
   </channel>
 </rss>
