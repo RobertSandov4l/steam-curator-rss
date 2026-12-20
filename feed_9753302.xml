@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[No recomendado] Fantasy Idle RPG</title>
+      <link>https://store.steampowered.com/app/4964120/Fantasy_Idle_RPG/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4964120-Fantasy_Idle_RPG--eb55b65e33</guid>
+      <pubDate>Sun, 20 Dec 2026 01:47:42 GMT</pubDate>
+      <description>Le falta ordenar más las cosas que puedes hacer, lo probé un tiempo y lo único que podía hacer es clickear para que me dieran oro o experiencia. Un juego aburrido y tedioso.</description>
+    </item>
+    <item>
       <title>[Informativo] Design and Conjure</title>
       <link>https://store.steampowered.com/app/2390130/Design_and_Conjure/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2390130-Design_and_Conjure--2a4d6a296c</guid>
@@ -209,14 +216,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5302410-Crossing_Space_Zen--981bd48e34</guid>
       <pubDate>Sat, 12 Dec 2026 05:50:28 GMT</pubDate>
       <description>Experiencia relajante de vuelo espacial en 2D con físicas gravitacionales realistas. Pilota tu nave entre planetas y agujeros negros, explora niveles tranquilos o pon a prueba tus reflejos en modos in</description>
-    </item>
-    <item>
-      <title>[Recomendado] The Vast White</title>
-      <link>https://store.steampowered.com/app/3301000/The_Vast_White/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3301000-The_Vast_White--a7ce1db295</guid>
-      <pubDate>Sat, 12 Dec 2026 05:10:27 GMT</pubDate>
-      <description>Una aventura de snowboarding y exploración en una montaña nevada. Destaca por su atmósfera relajante, físicas realistas y narrativa entre risueña y cálida en la que un ratón ayudará a los pobladores.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-vast-white</comments>
     </item>
   </channel>
 </rss>

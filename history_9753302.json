@@ -2980,5 +2980,19 @@
     "first_seen": "Sat, 19 Dec 2026 20:30:26 GMT",
     "last_updated": "Sat, 19 Dec 2026 20:30:26 GMT",
     "pub_date": "Sat, 19 Dec 2026 20:30:26 GMT"
+  },
+  "https://store.steampowered.com/app/4964120/Fantasy_Idle_RPG/": {
+    "curator_id": "9753302",
+    "game_title": "Fantasy Idle RPG",
+    "title": "[No recomendado] Fantasy Idle RPG",
+    "verdict": "No recomendado",
+    "link": "https://store.steampowered.com/app/4964120/Fantasy_Idle_RPG/",
+    "description": "Le falta ordenar más las cosas que puedes hacer, lo probé un tiempo y lo único que podía hacer es clickear para que me dieran oro o experiencia. Un juego aburrido y tedioso.",
+    "comments": "",
+    "content_hash": "eb55b65e33",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4964120-Fantasy_Idle_RPG--eb55b65e33",
+    "first_seen": "Sun, 20 Dec 2026 01:47:42 GMT",
+    "last_updated": "Sun, 20 Dec 2026 01:47:42 GMT",
+    "pub_date": "Sun, 20 Dec 2026 01:47:42 GMT"
   }
 }
