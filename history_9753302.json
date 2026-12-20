@@ -3008,5 +3008,19 @@
     "first_seen": "Sun, 20 Dec 2026 02:20:23 GMT",
     "last_updated": "Sun, 20 Dec 2026 02:20:23 GMT",
     "pub_date": "Sun, 20 Dec 2026 02:20:23 GMT"
+  },
+  "https://store.steampowered.com/app/5335630/Champion_Tennis/": {
+    "curator_id": "9753302",
+    "game_title": "Champion Tennis",
+    "title": "[Informativo] Champion Tennis",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5335630/Champion_Tennis/",
+    "description": "Juego de deportes con personajes chibis y mecánica de cartas para lanzar para jugar. Mejoraría la calidad de los controles para tener una mejor experiencia al momento de entrar al partido.",
+    "comments": "",
+    "content_hash": "c8f4141ecd",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5335630-Champion_Tennis--c8f4141ecd",
+    "first_seen": "Sun, 20 Dec 2026 02:30:26 GMT",
+    "last_updated": "Sun, 20 Dec 2026 02:30:26 GMT",
+    "pub_date": "Sun, 20 Dec 2026 02:30:26 GMT"
   }
 }
