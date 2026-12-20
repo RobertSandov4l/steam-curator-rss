@@ -2994,5 +2994,19 @@
     "first_seen": "Sun, 20 Dec 2026 01:47:42 GMT",
     "last_updated": "Sun, 20 Dec 2026 01:47:42 GMT",
     "pub_date": "Sun, 20 Dec 2026 01:47:42 GMT"
+  },
+  "https://store.steampowered.com/app/5013740/Aviator_Airline_Empire/": {
+    "curator_id": "9753302",
+    "game_title": "Aviator Airline Empire",
+    "title": "[Recomendado] Aviator Airline Empire",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5013740/Aviator_Airline_Empire/",
+    "description": "Juego de gestión muy interactivo y con muchas tareas que planear para alcanzar tus objetivos. Es muy entretenido interactuar con las líneas para saber cual es tu mejor opción de vuelo.",
+    "comments": "",
+    "content_hash": "c457f4d33f",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5013740-Aviator_Airline_Empire--c457f4d33f",
+    "first_seen": "Sun, 20 Dec 2026 02:20:23 GMT",
+    "last_updated": "Sun, 20 Dec 2026 02:20:23 GMT",
+    "pub_date": "Sun, 20 Dec 2026 02:20:23 GMT"
   }
 }
