@@ -3036,5 +3036,19 @@
     "first_seen": "Mon, 21 Dec 2026 01:20:23 GMT",
     "last_updated": "Mon, 21 Dec 2026 01:20:23 GMT",
     "pub_date": "Mon, 21 Dec 2026 01:20:23 GMT"
+  },
+  "https://store.steampowered.com/app/4869280/Defender_of_Darkness/": {
+    "curator_id": "9753302",
+    "game_title": "Defender of Darkness",
+    "title": "[Recomendado] Defender of Darkness",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4869280/Defender_of_Darkness/",
+    "description": "Entretenida mezcla de defensa de torres y cartas donde eliges qué aliados rescatar para la batalla final. Su mazo aporta dinamismo, aunque Kraken y la gestión en oleadas tienen margen de mejora.",
+    "comments": "https://juegohispano.com/mensaje/resena-defender-of-darkness",
+    "content_hash": "8d8d3c06ee",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4869280-Defender_of_Darkness--8d8d3c06ee",
+    "first_seen": "Mon, 21 Dec 2026 01:30:24 GMT",
+    "last_updated": "Mon, 21 Dec 2026 01:30:24 GMT",
+    "pub_date": "Mon, 21 Dec 2026 01:30:24 GMT"
   }
 }

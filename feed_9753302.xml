@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Defender of Darkness</title>
+      <link>https://store.steampowered.com/app/4869280/Defender_of_Darkness/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4869280-Defender_of_Darkness--8d8d3c06ee</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:24 GMT</pubDate>
+      <description>Entretenida mezcla de defensa de torres y cartas donde eliges qué aliados rescatar para la batalla final. Su mazo aporta dinamismo, aunque Kraken y la gestión en oleadas tienen margen de mejora.</description>
+      <comments>https://juegohispano.com/mensaje/resena-defender-of-darkness</comments>
+    </item>
+    <item>
       <title>[Recomendado] Arcana</title>
       <link>https://store.steampowered.com/app/5367960/Arcana/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5367960-Arcana--e80fecae11</guid>
@@ -209,13 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2951600-Chefs_Arena--5890fd9943</guid>
       <pubDate>Tue, 15 Dec 2026 00:40:20 GMT</pubDate>
       <description>Una batalla de comida muy entretenida y frenética. Tiene diferentes mecánicas que otorga una jugabilidad a cada batalla, como cazar los ingredientes o robar los platos preparados de los enemigos.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Retro Empire</title>
-      <link>https://store.steampowered.com/app/5295010/Retro_Empire/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5295010-Retro_Empire--a0fb4cc554</guid>
-      <pubDate>Sun, 13 Dec 2026 00:20:27 GMT</pubDate>
-      <description>Un juego tranquilo que se nota que se ha realizado desde el más puro respeto a nuestra afición. Muchas opciones de reparación y limpieza de consolas y juegos, además de un completo sistema de gestión.</description>
     </item>
   </channel>
 </rss>
