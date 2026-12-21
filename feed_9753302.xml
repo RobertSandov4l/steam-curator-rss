@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Wild Crazy 8s</title>
+      <link>https://store.steampowered.com/app/4878180/Wild_Crazy_8s/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4878180-Wild_Crazy_8s--0799bf91b2</guid>
+      <pubDate>Mon, 21 Dec 2026 02:30:47 GMT</pubDate>
+      <description>Sigue la pinta y acumula puntos. Juego de cartas entretenido y te hace pensar en tu jugada que tienes en la mano. Además combina reglas del roguelike que modifica el juego. Eso es muy bueno</description>
+    </item>
+    <item>
       <title>[Recomendado] DETONUMBER</title>
       <link>https://store.steampowered.com/app/5555520/DETONUMBER/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5555520-DETONUMBER--33bd8760e3</guid>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5607220-Touhou_Alkkagi--40e6d187d3</guid>
       <pubDate>Tue, 15 Dec 2026 17:10:20 GMT</pubDate>
       <description>Divertida adaptación del clásico Alkkagi al universo Touhou. Mezcla el juego de mesa por turnos con personajes icónicos, cartas mágicas y tableros variados. Muy entretenido y fácil de aprender.</description>
-    </item>
-    <item>
-      <title>[Informativo] Spacetime Chronicles</title>
-      <link>https://store.steampowered.com/app/5020490/Spacetime_Chronicles/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5020490-Spacetime_Chronicles--6bf7124487</guid>
-      <pubDate>Tue, 15 Dec 2026 00:50:18 GMT</pubDate>
-      <description>Un juego un poco extraño, no te cuenta una historia, solo tienes que resolver puzles. Es entretenido al momento de ir resolviendo los acertijos y darte cuenta como se solucionaba.</description>
     </item>
   </channel>
 </rss>

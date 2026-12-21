@@ -3064,5 +3064,19 @@
     "first_seen": "Mon, 21 Dec 2026 02:10:23 GMT",
     "last_updated": "Mon, 21 Dec 2026 02:10:23 GMT",
     "pub_date": "Mon, 21 Dec 2026 02:10:23 GMT"
+  },
+  "https://store.steampowered.com/app/4878180/Wild_Crazy_8s/": {
+    "curator_id": "9753302",
+    "game_title": "Wild Crazy 8s",
+    "title": "[Recomendado] Wild Crazy 8s",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4878180/Wild_Crazy_8s/",
+    "description": "Sigue la pinta y acumula puntos. Juego de cartas entretenido y te hace pensar en tu jugada que tienes en la mano. Además combina reglas del roguelike que modifica el juego. Eso es muy bueno",
+    "comments": "",
+    "content_hash": "0799bf91b2",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4878180-Wild_Crazy_8s--0799bf91b2",
+    "first_seen": "Mon, 21 Dec 2026 02:30:47 GMT",
+    "last_updated": "Mon, 21 Dec 2026 02:30:47 GMT",
+    "pub_date": "Mon, 21 Dec 2026 02:30:47 GMT"
   }
 }
