@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] DETONUMBER</title>
+      <link>https://store.steampowered.com/app/5555520/DETONUMBER/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5555520-DETONUMBER--33bd8760e3</guid>
+      <pubDate>Mon, 21 Dec 2026 02:10:23 GMT</pubDate>
+      <description>Un roguelike que involucra las matemáticas. Muy frenetico y divertido, ya que tienes que pensar que cartas ocupar para hacer el mejor combo y ademas tienes que tener cuidado de que no te mates.</description>
+    </item>
+    <item>
       <title>[Recomendado] Defender of Darkness</title>
       <link>https://store.steampowered.com/app/4869280/Defender_of_Darkness/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4869280-Defender_of_Darkness--8d8d3c06ee</guid>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5020490-Spacetime_Chronicles--6bf7124487</guid>
       <pubDate>Tue, 15 Dec 2026 00:50:18 GMT</pubDate>
       <description>Un juego un poco extraño, no te cuenta una historia, solo tienes que resolver puzles. Es entretenido al momento de ir resolviendo los acertijos y darte cuenta como se solucionaba.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Chefs Arena</title>
-      <link>https://store.steampowered.com/app/2951600/Chefs_Arena/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2951600-Chefs_Arena--5890fd9943</guid>
-      <pubDate>Tue, 15 Dec 2026 00:40:20 GMT</pubDate>
-      <description>Una batalla de comida muy entretenida y frenética. Tiene diferentes mecánicas que otorga una jugabilidad a cada batalla, como cazar los ingredientes o robar los platos preparados de los enemigos.</description>
     </item>
   </channel>
 </rss>

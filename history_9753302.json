@@ -3050,5 +3050,19 @@
     "first_seen": "Mon, 21 Dec 2026 01:30:24 GMT",
     "last_updated": "Mon, 21 Dec 2026 01:30:24 GMT",
     "pub_date": "Mon, 21 Dec 2026 01:30:24 GMT"
+  },
+  "https://store.steampowered.com/app/5555520/DETONUMBER/": {
+    "curator_id": "9753302",
+    "game_title": "DETONUMBER",
+    "title": "[Recomendado] DETONUMBER",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5555520/DETONUMBER/",
+    "description": "Un roguelike que involucra las matemáticas. Muy frenetico y divertido, ya que tienes que pensar que cartas ocupar para hacer el mejor combo y ademas tienes que tener cuidado de que no te mates.",
+    "comments": "",
+    "content_hash": "33bd8760e3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5555520-DETONUMBER--33bd8760e3",
+    "first_seen": "Mon, 21 Dec 2026 02:10:23 GMT",
+    "last_updated": "Mon, 21 Dec 2026 02:10:23 GMT",
+    "pub_date": "Mon, 21 Dec 2026 02:10:23 GMT"
   }
 }
