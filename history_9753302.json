@@ -3078,5 +3078,19 @@
     "first_seen": "Mon, 21 Dec 2026 02:30:47 GMT",
     "last_updated": "Mon, 21 Dec 2026 02:30:47 GMT",
     "pub_date": "Mon, 21 Dec 2026 02:30:47 GMT"
+  },
+  "https://store.steampowered.com/app/4979030/Kaerun/": {
+    "curator_id": "9753302",
+    "game_title": "Kaerun",
+    "title": "[Recomendado] Kaerun",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4979030/Kaerun/",
+    "description": "Explora una isla olvidada, descifra runas y resuelve puzles en primera persona. Buena atmósfera, gráficos destacables y jugabilidad prometedora; con contenido inicial limitado, pero lleno de misterio.",
+    "comments": "",
+    "content_hash": "3748f0f1e3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4979030-Kaerun--3748f0f1e3",
+    "first_seen": "Mon, 21 Dec 2026 19:20:23 GMT",
+    "last_updated": "Mon, 21 Dec 2026 19:20:23 GMT",
+    "pub_date": "Mon, 21 Dec 2026 19:20:23 GMT"
   }
 }

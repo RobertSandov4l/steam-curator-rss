@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Kaerun</title>
+      <link>https://store.steampowered.com/app/4979030/Kaerun/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4979030-Kaerun--3748f0f1e3</guid>
+      <pubDate>Mon, 21 Dec 2026 19:20:23 GMT</pubDate>
+      <description>Explora una isla olvidada, descifra runas y resuelve puzles en primera persona. Buena atmósfera, gráficos destacables y jugabilidad prometedora; con contenido inicial limitado, pero lleno de misterio.</description>
+    </item>
+    <item>
       <title>[Recomendado] Wild Crazy 8s</title>
       <link>https://store.steampowered.com/app/4878180/Wild_Crazy_8s/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4878180-Wild_Crazy_8s--0799bf91b2</guid>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5554860-Seoul_Zombie_City--066620f691</guid>
       <pubDate>Tue, 15 Dec 2026 18:20:31 GMT</pubDate>
       <description>Un curioso roguelite de supervivencia zombi con estética pixel art, combates automáticos y gestión de recursos. Sus bucles temporales y diferentes finales invitan a rejugarlo.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Touhou Alkkagi</title>
-      <link>https://store.steampowered.com/app/5607220/Touhou_Alkkagi/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5607220-Touhou_Alkkagi--40e6d187d3</guid>
-      <pubDate>Tue, 15 Dec 2026 17:10:20 GMT</pubDate>
-      <description>Divertida adaptación del clásico Alkkagi al universo Touhou. Mezcla el juego de mesa por turnos con personajes icónicos, cartas mágicas y tableros variados. Muy entretenido y fácil de aprender.</description>
     </item>
   </channel>
 </rss>
