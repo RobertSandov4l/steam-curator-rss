@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Arcana</title>
+      <link>https://store.steampowered.com/app/5367960/Arcana/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5367960-Arcana--e80fecae11</guid>
+      <pubDate>Mon, 21 Dec 2026 01:20:23 GMT</pubDate>
+      <description>Juego entretenido e interesante. Debes saber como jugar un poco al poker para entender mejor su mecánica. Después de unas partidas te acostumbras al estilo de juego y se hace disfrutable.</description>
+    </item>
+    <item>
       <title>[Informativo] Champion Tennis</title>
       <link>https://store.steampowered.com/app/5335630/Champion_Tennis/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5335630-Champion_Tennis--c8f4141ecd</guid>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5295010-Retro_Empire--a0fb4cc554</guid>
       <pubDate>Sun, 13 Dec 2026 00:20:27 GMT</pubDate>
       <description>Un juego tranquilo que se nota que se ha realizado desde el más puro respeto a nuestra afición. Muchas opciones de reparación y limpieza de consolas y juegos, además de un completo sistema de gestión.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Dew Dink</title>
-      <link>https://store.steampowered.com/app/5515190/Dew_Dink/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5515190-Dew_Dink--0bbbe153b3</guid>
-      <pubDate>Sat, 12 Dec 2026 05:50:28 GMT</pubDate>
-      <description>Simulador acogedor de granja y vida isleña. Cultiva, cría animales, pesca y explora minas mientras decoras tu hogar y forjas amistades a tu propio ritmo en una isla llena de vida.</description>
     </item>
   </channel>
 </rss>

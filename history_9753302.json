@@ -3022,5 +3022,19 @@
     "first_seen": "Sun, 20 Dec 2026 02:30:26 GMT",
     "last_updated": "Sun, 20 Dec 2026 02:30:26 GMT",
     "pub_date": "Sun, 20 Dec 2026 02:30:26 GMT"
+  },
+  "https://store.steampowered.com/app/5367960/Arcana/": {
+    "curator_id": "9753302",
+    "game_title": "Arcana",
+    "title": "[Recomendado] Arcana",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5367960/Arcana/",
+    "description": "Juego entretenido e interesante. Debes saber como jugar un poco al poker para entender mejor su mecánica. Después de unas partidas te acostumbras al estilo de juego y se hace disfrutable.",
+    "comments": "",
+    "content_hash": "e80fecae11",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5367960-Arcana--e80fecae11",
+    "first_seen": "Mon, 21 Dec 2026 01:20:23 GMT",
+    "last_updated": "Mon, 21 Dec 2026 01:20:23 GMT",
+    "pub_date": "Mon, 21 Dec 2026 01:20:23 GMT"
   }
 }
