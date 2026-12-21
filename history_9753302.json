@@ -3092,5 +3092,19 @@
     "first_seen": "Mon, 21 Dec 2026 19:20:23 GMT",
     "last_updated": "Mon, 21 Dec 2026 19:20:23 GMT",
     "pub_date": "Mon, 21 Dec 2026 19:20:23 GMT"
+  },
+  "https://store.steampowered.com/app/5837280/El_Camino_de_la_Palabra_Aventura_Bíblica/": {
+    "curator_id": "9753302",
+    "game_title": "El Camino de la Palabra Aventura Bíblica",
+    "title": "[Informativo] El Camino de la Palabra Aventura Bíblica",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5837280/El_Camino_de_la_Palabra_Aventura_Bíblica/",
+    "description": "Aventura educativa en 3D que adapta 12 relatos bíblicos con minijuegos. Ofrece bastante contenido y voces en español, pero con un apartado visual sencillo y apoyado en IA.",
+    "comments": "",
+    "content_hash": "8de301488e",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5837280-El_Camino_de_la_Palabra_Aventura_B-blica--8de301488e",
+    "first_seen": "Mon, 21 Dec 2026 20:10:23 GMT",
+    "last_updated": "Mon, 21 Dec 2026 20:10:23 GMT",
+    "pub_date": "Mon, 21 Dec 2026 20:10:23 GMT"
   }
 }
