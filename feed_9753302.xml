@@ -5,6 +5,20 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Lunar Drifter</title>
+      <link>https://store.steampowered.com/app/3115490/Lunar_Drifter/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3115490-Lunar_Drifter--cb0ad351e5</guid>
+      <pubDate>Tue, 22 Dec 2026 19:30:29 GMT</pubDate>
+      <description>FPS arcade frenético contrarreloj con estética estilizada. Destaca por sus 4 personajes con arsenales únicos, más de 15 niveles variados y modos cooperativo y competitivo para hasta 8 jugadores.</description>
+    </item>
+    <item>
+      <title>[Recomendado] Prelude Dark Pain</title>
+      <link>https://store.steampowered.com/app/2479090/Prelude_Dark_Pain/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--b3a4fdb7d5</guid>
+      <pubDate>Tue, 22 Dec 2026 19:30:29 GMT</pubDate>
+      <description>Survival horror táctico por turnos con estética retro de PS1. Destaca por su atmósfera opresiva, combates estratégicos en cuadrícula con dos agentes y una gestión de recursos muy exigente.</description>
+    </item>
+    <item>
       <title>[Informativo] County Hospital Outbreak</title>
       <link>https://store.steampowered.com/app/4644190/County_Hospital_Outbreak/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4644190-County_Hospital_Outbreak--a0c2e484b5</guid>
@@ -203,20 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5539360-GymShot--148a47f3a0</guid>
       <pubDate>Tue, 15 Dec 2026 22:20:19 GMT</pubDate>
       <description>Divertido party shooter de hasta 4 jugadores donde luchas en diferentes gimnasios. Combina disparos, mejoras por nivel, entrenamiento en máquinas y jefes sorpresa. Ideal para jugar con amigos.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Token Defenders</title>
-      <link>https://store.steampowered.com/app/5630540/Token_Defenders/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5630540-Token_Defenders--b99f0d461c</guid>
-      <pubDate>Tue, 15 Dec 2026 21:30:25 GMT</pubDate>
-      <description>Divertido survivor-like en pixel art donde proteges a la IA de una oficina con enemigos corporativos. Disfruta varios personajes, fusiones de armas, mejoras únicas y sobrevive hasta el turno nocturno.</description>
-    </item>
-    <item>
-      <title>[Recomendado] MOONWRIGHT</title>
-      <link>https://store.steampowered.com/app/5578770/MOONWRIGHT/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5578770-MOONWRIGHT--87cd2b84b9</guid>
-      <pubDate>Tue, 15 Dec 2026 20:05:29 GMT</pubDate>
-      <description>Simulador de minería lunar donde manejas un rover desde la tierra. Ofrece buena atmósfera, exploración y mejoras, pero tiene un ritmo muy pausado y exige precisión al conducir por el retraso de señal.</description>
     </item>
   </channel>
 </rss>

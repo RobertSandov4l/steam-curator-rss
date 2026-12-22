@@ -3148,5 +3148,33 @@
     "first_seen": "Tue, 22 Dec 2026 19:10:25 GMT",
     "last_updated": "Tue, 22 Dec 2026 19:10:25 GMT",
     "pub_date": "Tue, 22 Dec 2026 19:10:25 GMT"
+  },
+  "https://store.steampowered.com/app/3115490/Lunar_Drifter/": {
+    "curator_id": "9753302",
+    "game_title": "Lunar Drifter",
+    "title": "[Recomendado] Lunar Drifter",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3115490/Lunar_Drifter/",
+    "description": "FPS arcade frenético contrarreloj con estética estilizada. Destaca por sus 4 personajes con arsenales únicos, más de 15 niveles variados y modos cooperativo y competitivo para hasta 8 jugadores.",
+    "comments": "",
+    "content_hash": "cb0ad351e5",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3115490-Lunar_Drifter--cb0ad351e5",
+    "first_seen": "Tue, 22 Dec 2026 19:30:29 GMT",
+    "last_updated": "Tue, 22 Dec 2026 19:30:29 GMT",
+    "pub_date": "Tue, 22 Dec 2026 19:30:29 GMT"
+  },
+  "https://store.steampowered.com/app/2479090/Prelude_Dark_Pain/": {
+    "curator_id": "9753302",
+    "game_title": "Prelude Dark Pain",
+    "title": "[Recomendado] Prelude Dark Pain",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2479090/Prelude_Dark_Pain/",
+    "description": "Survival horror táctico por turnos con estética retro de PS1. Destaca por su atmósfera opresiva, combates estratégicos en cuadrícula con dos agentes y una gestión de recursos muy exigente.",
+    "comments": "",
+    "content_hash": "b3a4fdb7d5",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--b3a4fdb7d5",
+    "first_seen": "Tue, 22 Dec 2026 19:30:29 GMT",
+    "last_updated": "Tue, 22 Dec 2026 19:30:29 GMT",
+    "pub_date": "Tue, 22 Dec 2026 19:30:29 GMT"
   }
 }
