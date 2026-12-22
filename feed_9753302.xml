@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Touhou Dont Spill It</title>
+      <link>https://store.steampowered.com/app/5548570/Touhou_Dont_Spill_It/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5548570-Touhou_Dont_Spill_It--43ff28dc11</guid>
+      <pubDate>Tue, 22 Dec 2026 23:30:29 GMT</pubDate>
+      <description>Divertido cooperativo donde personajes de Touhou llevan una tinaja de agua por Gensokyo. Tiene buenos gráficos y físicas algo cuestionables, pero entretiene mucho por la cantidad de obstáculos.</description>
+    </item>
+    <item>
       <title>[Recomendado] ZONE LOST</title>
       <link>https://store.steampowered.com/app/4420660/ZONE_LOST/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4420660-ZONE_LOST--7056ff1af3</guid>
@@ -226,13 +233,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4878180-Wild_Crazy_8s--0799bf91b2</guid>
       <pubDate>Mon, 21 Dec 2026 02:30:47 GMT</pubDate>
       <description>Sigue la pinta y acumula puntos. Juego de cartas entretenido y te hace pensar en tu jugada que tienes en la mano. Además combina reglas del roguelike que modifica el juego. Eso es muy bueno</description>
-    </item>
-    <item>
-      <title>[Recomendado] DETONUMBER</title>
-      <link>https://store.steampowered.com/app/5555520/DETONUMBER/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5555520-DETONUMBER--33bd8760e3</guid>
-      <pubDate>Mon, 21 Dec 2026 02:10:23 GMT</pubDate>
-      <description>Un roguelike que involucra las matemáticas. Muy frenetico y divertido, ya que tienes que pensar que cartas ocupar para hacer el mejor combo y ademas tienes que tener cuidado de que no te mates.</description>
     </item>
   </channel>
 </rss>

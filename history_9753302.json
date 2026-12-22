@@ -3470,5 +3470,19 @@
     "first_seen": "Tue, 22 Dec 2026 21:30:40 GMT",
     "last_updated": "Tue, 22 Dec 2026 21:30:40 GMT",
     "pub_date": "Tue, 22 Dec 2026 21:30:40 GMT"
+  },
+  "https://store.steampowered.com/app/5548570/Touhou_Dont_Spill_It/": {
+    "curator_id": "9753302",
+    "game_title": "Touhou Dont Spill It",
+    "title": "[Recomendado] Touhou Dont Spill It",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5548570/Touhou_Dont_Spill_It/",
+    "description": "Divertido cooperativo donde personajes de Touhou llevan una tinaja de agua por Gensokyo. Tiene buenos gráficos y físicas algo cuestionables, pero entretiene mucho por la cantidad de obstáculos.",
+    "comments": "",
+    "content_hash": "43ff28dc11",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5548570-Touhou_Dont_Spill_It--43ff28dc11",
+    "first_seen": "Tue, 22 Dec 2026 23:30:29 GMT",
+    "last_updated": "Tue, 22 Dec 2026 23:30:29 GMT",
+    "pub_date": "Tue, 22 Dec 2026 23:30:29 GMT"
   }
 }
