@@ -3190,5 +3190,19 @@
     "first_seen": "Tue, 22 Dec 2026 20:30:30 GMT",
     "last_updated": "Tue, 22 Dec 2026 20:30:30 GMT",
     "pub_date": "Tue, 22 Dec 2026 20:30:30 GMT"
+  },
+  "https://store.steampowered.com/app/5362060/The_Third_Seal/": {
+    "curator_id": "9753302",
+    "game_title": "The Third Seal",
+    "title": "[Recomendado] The Third Seal",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5362060/The_Third_Seal/",
+    "description": "Terror y engaño en una mesa victoriana. Elige objetos malditos a ciegas y reúne 3 sellos bajo las reglas de un ente para escapar. Estética oscura, buen rendimiento y tensión ideal solo o con amigos.",
+    "comments": "https://juegohispano.com/mensaje/resena-the-third-seal",
+    "content_hash": "9fe0864830",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5362060-The_Third_Seal--9fe0864830",
+    "first_seen": "Tue, 22 Dec 2026 20:40:24 GMT",
+    "last_updated": "Tue, 22 Dec 2026 20:40:24 GMT",
+    "pub_date": "Tue, 22 Dec 2026 20:40:24 GMT"
   }
 }

@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] The Third Seal</title>
+      <link>https://store.steampowered.com/app/5362060/The_Third_Seal/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5362060-The_Third_Seal--9fe0864830</guid>
+      <pubDate>Tue, 22 Dec 2026 20:40:24 GMT</pubDate>
+      <description>Terror y engaño en una mesa victoriana. Elige objetos malditos a ciegas y reúne 3 sellos bajo las reglas de un ente para escapar. Estética oscura, buen rendimiento y tensión ideal solo o con amigos.</description>
+      <comments>https://juegohispano.com/mensaje/resena-the-third-seal</comments>
+    </item>
+    <item>
       <title>[Recomendado] Vultures Scavengers of Death</title>
       <link>https://store.steampowered.com/app/2537470/Vultures_Scavengers_of_Death/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2537470-Vultures_Scavengers_of_Death--96d34b94bd</guid>
@@ -210,13 +218,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5589750-Tabletop_Classics--8623a7bcea</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:24 GMT</pubDate>
       <description>Buena colección de doce diversos juegos de mesa y cartas. Ofrece modo contra la computadora y salas online públicas o privadas. Muy accesible e ideal para partidas rápidas con amigos.</description>
-    </item>
-    <item>
-      <title>[Informativo] Writelings</title>
-      <link>https://store.steampowered.com/app/5425310/Writelings/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5425310-Writelings--09d90e1873</guid>
-      <pubDate>Tue, 15 Dec 2026 23:50:19 GMT</pubDate>
-      <description>Compañero de escritorio que acompaña tus sesiones de escritura y cuenta el número de tus palabras escritas. Bien optimizado, con muchos aspectos y logros, aunque no cuenta con traducción al español.</description>
     </item>
   </channel>
 </rss>
