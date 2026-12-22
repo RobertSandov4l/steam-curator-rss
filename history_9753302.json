@@ -3120,5 +3120,33 @@
     "first_seen": "Tue, 22 Dec 2026 02:50:23 GMT",
     "last_updated": "Tue, 22 Dec 2026 02:50:23 GMT",
     "pub_date": "Tue, 22 Dec 2026 02:50:23 GMT"
+  },
+  "https://store.steampowered.com/app/4644190/County_Hospital_Outbreak/": {
+    "curator_id": "9753302",
+    "game_title": "County Hospital Outbreak",
+    "title": "[Informativo] County Hospital Outbreak",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/4644190/County_Hospital_Outbreak/",
+    "description": "Terror de ciencia ficción en solitario o cooperativo para cuatro jugadores. Investiga hospitales infestados, usa tarjetas y purga la infección con lanzallamas y granadas.",
+    "comments": "",
+    "content_hash": "a0c2e484b5",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4644190-County_Hospital_Outbreak--a0c2e484b5",
+    "first_seen": "Tue, 22 Dec 2026 19:10:25 GMT",
+    "last_updated": "Tue, 22 Dec 2026 19:10:25 GMT",
+    "pub_date": "Tue, 22 Dec 2026 19:10:25 GMT"
+  },
+  "https://store.steampowered.com/app/5058490/BoBOTs/": {
+    "curator_id": "9753302",
+    "game_title": "BoBOTs",
+    "title": "[Informativo] BoBOTs",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5058490/BoBOTs/",
+    "description": "Frenético juego de fiesta con físicas para cuatro jugadores en local o Remote Play. Un solo botón desata el caos en cuatro modos y arenas de juguetes. Llega gratis en 2027.",
+    "comments": "",
+    "content_hash": "c0c2d809bf",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5058490-BoBOTs--c0c2d809bf",
+    "first_seen": "Tue, 22 Dec 2026 19:10:25 GMT",
+    "last_updated": "Tue, 22 Dec 2026 19:10:25 GMT",
+    "pub_date": "Tue, 22 Dec 2026 19:10:25 GMT"
   }
 }

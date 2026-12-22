@@ -5,6 +5,20 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] County Hospital Outbreak</title>
+      <link>https://store.steampowered.com/app/4644190/County_Hospital_Outbreak/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4644190-County_Hospital_Outbreak--a0c2e484b5</guid>
+      <pubDate>Tue, 22 Dec 2026 19:10:25 GMT</pubDate>
+      <description>Terror de ciencia ficción en solitario o cooperativo para cuatro jugadores. Investiga hospitales infestados, usa tarjetas y purga la infección con lanzallamas y granadas.</description>
+    </item>
+    <item>
+      <title>[Informativo] BoBOTs</title>
+      <link>https://store.steampowered.com/app/5058490/BoBOTs/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5058490-BoBOTs--c0c2d809bf</guid>
+      <pubDate>Tue, 22 Dec 2026 19:10:25 GMT</pubDate>
+      <description>Frenético juego de fiesta con físicas para cuatro jugadores en local o Remote Play. Un solo botón desata el caos en cuatro modos y arenas de juguetes. Llega gratis en 2027.</description>
+    </item>
+    <item>
       <title>[Recomendado] OCTOBLUFF</title>
       <link>https://store.steampowered.com/app/5795080/OCTOBLUFF/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5795080-OCTOBLUFF--cc1096dc14</guid>
@@ -203,20 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5578770-MOONWRIGHT--87cd2b84b9</guid>
       <pubDate>Tue, 15 Dec 2026 20:05:29 GMT</pubDate>
       <description>Simulador de minería lunar donde manejas un rover desde la tierra. Ofrece buena atmósfera, exploración y mejoras, pero tiene un ritmo muy pausado y exige precisión al conducir por el retraso de señal.</description>
-    </item>
-    <item>
-      <title>[Recomendado] PUKEY GODDESS SHOT TRICK</title>
-      <link>https://store.steampowered.com/app/4150720/PUKEY_GODDESS_SHOT_TRICK/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4150720-PUKEY_GODDESS_SHOT_TRICK--716c90a8e1</guid>
-      <pubDate>Tue, 15 Dec 2026 19:50:18 GMT</pubDate>
-      <description>Adictiva ruleta rusa donde apuestas tu alma bebiendo contra una diablilla que está enamorada de ti. Tiene un buen apartado gráfico y es rejugable por sus múltiples finales. Totalmente recomendado.</description>
-    </item>
-    <item>
-      <title>[Recomendado] My Snake Likes Apples</title>
-      <link>https://store.steampowered.com/app/5026980/My_Snake_Likes_Apples/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5026980-My_Snake_Likes_Apples--07f9fa3ca1</guid>
-      <pubDate>Tue, 15 Dec 2026 19:40:29 GMT</pubDate>
-      <description>Breve juego incremental y roguelite del clásico Snake donde ayudas a una serpiente torpe. Sencillo, relajante y entretenido; ofrece un buen árbol de mejoras, aunque puede hacerse un poco repetitivo.</description>
     </item>
   </channel>
 </rss>
