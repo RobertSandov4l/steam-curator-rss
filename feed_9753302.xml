@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Vultures Scavengers of Death</title>
+      <link>https://store.steampowered.com/app/2537470/Vultures_Scavengers_of_Death/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2537470-Vultures_Scavengers_of_Death--96d34b94bd</guid>
+      <pubDate>Tue, 22 Dec 2026 20:30:30 GMT</pubDate>
+      <description>Survival horror táctico por turnos con estética de PS1 y gran tensión. Brilla por su gestión de recursos limitada, combates estratégicos en cuadrícula y sus 2 operativos con habilidades únicas.</description>
+    </item>
+    <item>
       <title>[Recomendado] Lunar Drifter</title>
       <link>https://store.steampowered.com/app/3115490/Lunar_Drifter/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3115490-Lunar_Drifter--cb0ad351e5</guid>
@@ -14,9 +21,9 @@
     <item>
       <title>[Recomendado] Prelude Dark Pain</title>
       <link>https://store.steampowered.com/app/2479090/Prelude_Dark_Pain/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--b3a4fdb7d5</guid>
-      <pubDate>Tue, 22 Dec 2026 19:30:29 GMT</pubDate>
-      <description>Survival horror táctico por turnos con estética retro de PS1. Destaca por su atmósfera opresiva, combates estratégicos en cuadrícula con dos agentes y una gestión de recursos muy exigente.</description>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--c3fd8ec110</guid>
+      <pubDate>Tue, 22 Dec 2026 20:30:30 GMT</pubDate>
+      <description>RPG táctico de fantasía oscura en acceso anticipado con arte dibujado a mano. Brilla por sus combates por turnos en cuadrícula, sinergias entre héroes y uso estratégico del terreno.</description>
     </item>
     <item>
       <title>[Informativo] County Hospital Outbreak</title>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5425310-Writelings--09d90e1873</guid>
       <pubDate>Tue, 15 Dec 2026 23:50:19 GMT</pubDate>
       <description>Compañero de escritorio que acompaña tus sesiones de escritura y cuenta el número de tus palabras escritas. Bien optimizado, con muchos aspectos y logros, aunque no cuenta con traducción al español.</description>
-    </item>
-    <item>
-      <title>[Recomendado] GymShot</title>
-      <link>https://store.steampowered.com/app/5539360/GymShot/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5539360-GymShot--148a47f3a0</guid>
-      <pubDate>Tue, 15 Dec 2026 22:20:19 GMT</pubDate>
-      <description>Divertido party shooter de hasta 4 jugadores donde luchas en diferentes gimnasios. Combina disparos, mejoras por nivel, entrenamiento en máquinas y jefes sorpresa. Ideal para jugar con amigos.</description>
     </item>
   </channel>
 </rss>

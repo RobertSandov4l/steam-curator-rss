@@ -3169,12 +3169,26 @@
     "title": "[Recomendado] Prelude Dark Pain",
     "verdict": "Recomendado",
     "link": "https://store.steampowered.com/app/2479090/Prelude_Dark_Pain/",
-    "description": "Survival horror táctico por turnos con estética retro de PS1. Destaca por su atmósfera opresiva, combates estratégicos en cuadrícula con dos agentes y una gestión de recursos muy exigente.",
+    "description": "RPG táctico de fantasía oscura en acceso anticipado con arte dibujado a mano. Brilla por sus combates por turnos en cuadrícula, sinergias entre héroes y uso estratégico del terreno.",
     "comments": "",
-    "content_hash": "b3a4fdb7d5",
-    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--b3a4fdb7d5",
+    "content_hash": "c3fd8ec110",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--c3fd8ec110",
     "first_seen": "Tue, 22 Dec 2026 19:30:29 GMT",
-    "last_updated": "Tue, 22 Dec 2026 19:30:29 GMT",
-    "pub_date": "Tue, 22 Dec 2026 19:30:29 GMT"
+    "last_updated": "Tue, 22 Dec 2026 20:30:30 GMT",
+    "pub_date": "Tue, 22 Dec 2026 20:30:30 GMT"
+  },
+  "https://store.steampowered.com/app/2537470/Vultures_Scavengers_of_Death/": {
+    "curator_id": "9753302",
+    "game_title": "Vultures Scavengers of Death",
+    "title": "[Recomendado] Vultures Scavengers of Death",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2537470/Vultures_Scavengers_of_Death/",
+    "description": "Survival horror táctico por turnos con estética de PS1 y gran tensión. Brilla por su gestión de recursos limitada, combates estratégicos en cuadrícula y sus 2 operativos con habilidades únicas.",
+    "comments": "",
+    "content_hash": "96d34b94bd",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2537470-Vultures_Scavengers_of_Death--96d34b94bd",
+    "first_seen": "Tue, 22 Dec 2026 20:30:30 GMT",
+    "last_updated": "Tue, 22 Dec 2026 20:30:30 GMT",
+    "pub_date": "Tue, 22 Dec 2026 20:30:30 GMT"
   }
 }
