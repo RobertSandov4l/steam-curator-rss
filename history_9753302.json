@@ -3428,5 +3428,47 @@
     "first_seen": "Tue, 22 Dec 2026 21:20:29 GMT",
     "last_updated": "Tue, 22 Dec 2026 21:20:29 GMT",
     "pub_date": "Tue, 22 Dec 2026 21:20:29 GMT"
+  },
+  "https://store.steampowered.com/app/4420660/ZONE_LOST/": {
+    "curator_id": "9753302",
+    "game_title": "ZONE LOST",
+    "title": "[Recomendado] ZONE LOST",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4420660/ZONE_LOST/",
+    "description": "Terror cooperativo para hasta 4 jugadores donde cada científico tiene una limitación física distinta. Usa objetos con físicas para ocultarte de criaturas y evacuar el complejo en 5 sectores.",
+    "comments": "https://juegohispano.com/mensaje/resena-zone-lost",
+    "content_hash": "7056ff1af3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4420660-ZONE_LOST--7056ff1af3",
+    "first_seen": "Tue, 22 Dec 2026 21:30:40 GMT",
+    "last_updated": "Tue, 22 Dec 2026 21:30:40 GMT",
+    "pub_date": "Tue, 22 Dec 2026 21:30:40 GMT"
+  },
+  "https://store.steampowered.com/app/2427790/Goldilock_One_The_Mists_of_Jakaira/": {
+    "curator_id": "9753302",
+    "game_title": "Goldilock One The Mists of Jakaira",
+    "title": "[Recomendado] Goldilock One The Mists of Jakaira",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2427790/Goldilock_One_The_Mists_of_Jakaira/",
+    "description": "RPG de acción y supervivencia en un planeta helado. Destaca por permitirte absorber ataques enemigos, reclutar aliados jugables, mejorar equipo con cristales y disfrutar su cooperativo loca",
+    "comments": "https://juegohispano.com/mensaje/resena-goldilock-one-the-mists-of-jakaira",
+    "content_hash": "a04f6d85c1",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2427790-Goldilock_One_The_Mists_of_Jakaira--a04f6d85c1",
+    "first_seen": "Tue, 22 Dec 2026 21:30:40 GMT",
+    "last_updated": "Tue, 22 Dec 2026 21:30:40 GMT",
+    "pub_date": "Tue, 22 Dec 2026 21:30:40 GMT"
+  },
+  "https://store.steampowered.com/app/4335460/BOXROOM/": {
+    "curator_id": "9753302",
+    "game_title": "BOXROOM",
+    "title": "[Recomendado] BOXROOM",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4335460/BOXROOM/",
+    "description": "Simulador relajante para diseñar tu cuarto gamer y organizar tu biblioteca real de Steam en cajas físicas. Permite iniciar títulos, compartir salas y sumar objetos con el Workshop.",
+    "comments": "https://juegohispano.com/mensaje/resena-boxroom",
+    "content_hash": "2a4cb54c78",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4335460-BOXROOM--2a4cb54c78",
+    "first_seen": "Tue, 22 Dec 2026 21:30:40 GMT",
+    "last_updated": "Tue, 22 Dec 2026 21:30:40 GMT",
+    "pub_date": "Tue, 22 Dec 2026 21:30:40 GMT"
   }
 }
