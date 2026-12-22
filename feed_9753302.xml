@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] OCTOBLUFF</title>
+      <link>https://store.steampowered.com/app/5795080/OCTOBLUFF/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5795080-OCTOBLUFF--cc1096dc14</guid>
+      <pubDate>Tue, 22 Dec 2026 02:50:23 GMT</pubDate>
+      <description>Un juego de poker muy particular. Es entretenido cuando entiendes cuando se juega, la mecánica de jugar a las cartas incógnitas y apostar quien tiene la mejor mano, da mucha tensión en el ambiente.</description>
+    </item>
+    <item>
       <title>[Informativo] El Camino de la Palabra Aventura Bíblica</title>
       <link>https://store.steampowered.com/app/5837280/El_Camino_de_la_Palabra_Aventura_Bíblica/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5837280-El_Camino_de_la_Palabra_Aventura_B-blica--8de301488e</guid>
@@ -210,13 +217,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5026980-My_Snake_Likes_Apples--07f9fa3ca1</guid>
       <pubDate>Tue, 15 Dec 2026 19:40:29 GMT</pubDate>
       <description>Breve juego incremental y roguelite del clásico Snake donde ayudas a una serpiente torpe. Sencillo, relajante y entretenido; ofrece un buen árbol de mejoras, aunque puede hacerse un poco repetitivo.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Touhou Xiangqi Chinese Chess</title>
-      <link>https://store.steampowered.com/app/5682190/Touhou_Xiangqi_Chinese_Chess/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5682190-Touhou_Xiangqi_Chinese_Chess--3ccd3d9e9a</guid>
-      <pubDate>Tue, 15 Dec 2026 19:00:26 GMT</pubDate>
-      <description>Entretenida adaptación del ajedrez chino al universo Touhou. El juego es agradable, intuitivo y fácil de aprender; además incluye cartas de hechizo y las chicas poseen mucha personalidad.</description>
     </item>
   </channel>
 </rss>

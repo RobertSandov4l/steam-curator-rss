@@ -3106,5 +3106,19 @@
     "first_seen": "Mon, 21 Dec 2026 20:10:23 GMT",
     "last_updated": "Mon, 21 Dec 2026 20:10:23 GMT",
     "pub_date": "Mon, 21 Dec 2026 20:10:23 GMT"
+  },
+  "https://store.steampowered.com/app/5795080/OCTOBLUFF/": {
+    "curator_id": "9753302",
+    "game_title": "OCTOBLUFF",
+    "title": "[Recomendado] OCTOBLUFF",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5795080/OCTOBLUFF/",
+    "description": "Un juego de poker muy particular. Es entretenido cuando entiendes cuando se juega, la mecánica de jugar a las cartas incógnitas y apostar quien tiene la mejor mano, da mucha tensión en el ambiente.",
+    "comments": "",
+    "content_hash": "cc1096dc14",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5795080-OCTOBLUFF--cc1096dc14",
+    "first_seen": "Tue, 22 Dec 2026 02:50:23 GMT",
+    "last_updated": "Tue, 22 Dec 2026 02:50:23 GMT",
+    "pub_date": "Tue, 22 Dec 2026 02:50:23 GMT"
   }
 }
