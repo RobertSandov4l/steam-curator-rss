@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] 灵魂甜品 Soulcake</title>
+      <link>https://store.steampowered.com/app/4792160/灵魂甜品_Soulcake/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4792160-_Soulcake--313e2bc0ef</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:47 GMT</pubDate>
+      <description>Una novela visual de fantasía y romance que convierte emociones y recuerdos en postres únicos. Con exploración 2D, puzles sencillos y buena traducción al español, su demo deja una gran impresión.</description>
+      <comments>https://juegohispano.com/mensaje/preview-soulcake</comments>
+    </item>
+    <item>
       <title>[Recomendado] Stickplosion</title>
       <link>https://store.steampowered.com/app/4834640/Stickplosion/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834640-Stickplosion--b3386ea3f3</guid>
@@ -226,13 +234,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5795080-OCTOBLUFF--cc1096dc14</guid>
       <pubDate>Tue, 22 Dec 2026 02:50:23 GMT</pubDate>
       <description>Un juego de poker muy particular. Es entretenido cuando entiendes cuando se juega, la mecánica de jugar a las cartas incógnitas y apostar quien tiene la mejor mano, da mucha tensión en el ambiente.</description>
-    </item>
-    <item>
-      <title>[Informativo] El Camino de la Palabra Aventura Bíblica</title>
-      <link>https://store.steampowered.com/app/5837280/El_Camino_de_la_Palabra_Aventura_Bíblica/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5837280-El_Camino_de_la_Palabra_Aventura_B-blica--8de301488e</guid>
-      <pubDate>Mon, 21 Dec 2026 20:10:23 GMT</pubDate>
-      <description>Aventura educativa en 3D que adapta 12 relatos bíblicos con minijuegos. Ofrece bastante contenido y voces en español, pero con un apartado visual sencillo y apoyado en IA.</description>
     </item>
   </channel>
 </rss>
