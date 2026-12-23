@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Stickplosion</title>
+      <link>https://store.steampowered.com/app/4834640/Stickplosion/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4834640-Stickplosion--b3386ea3f3</guid>
+      <pubDate>Wed, 23 Dec 2026 00:20:25 GMT</pubDate>
+      <description>Prometedor brawler 2D con escenarios destructibles, mejoras y editor de mapas. Sus partidas frenéticas entretienen en sesiones cortas, aunque algunas mejoras están algo desbalanceadas.</description>
+    </item>
+    <item>
       <title>[Recomendado] Restaurant Rush Together</title>
       <link>https://store.steampowered.com/app/5499310/Restaurant_Rush_Together/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5499310-Restaurant_Rush_Together--db97338816</guid>
@@ -226,13 +233,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5837280-El_Camino_de_la_Palabra_Aventura_B-blica--8de301488e</guid>
       <pubDate>Mon, 21 Dec 2026 20:10:23 GMT</pubDate>
       <description>Aventura educativa en 3D que adapta 12 relatos bíblicos con minijuegos. Ofrece bastante contenido y voces en español, pero con un apartado visual sencillo y apoyado en IA.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Kaerun</title>
-      <link>https://store.steampowered.com/app/4979030/Kaerun/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4979030-Kaerun--3748f0f1e3</guid>
-      <pubDate>Mon, 21 Dec 2026 19:20:23 GMT</pubDate>
-      <description>Explora una isla olvidada, descifra runas y resuelve puzles en primera persona. Buena atmósfera, gráficos destacables y jugabilidad prometedora; con contenido inicial limitado, pero lleno de misterio.</description>
     </item>
   </channel>
 </rss>

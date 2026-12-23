@@ -3498,5 +3498,19 @@
     "first_seen": "Wed, 23 Dec 2026 00:00:30 GMT",
     "last_updated": "Wed, 23 Dec 2026 00:00:30 GMT",
     "pub_date": "Wed, 23 Dec 2026 00:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/4834640/Stickplosion/": {
+    "curator_id": "9753302",
+    "game_title": "Stickplosion",
+    "title": "[Recomendado] Stickplosion",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4834640/Stickplosion/",
+    "description": "Prometedor brawler 2D con escenarios destructibles, mejoras y editor de mapas. Sus partidas frenéticas entretienen en sesiones cortas, aunque algunas mejoras están algo desbalanceadas.",
+    "comments": "",
+    "content_hash": "b3386ea3f3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4834640-Stickplosion--b3386ea3f3",
+    "first_seen": "Wed, 23 Dec 2026 00:20:25 GMT",
+    "last_updated": "Wed, 23 Dec 2026 00:20:25 GMT",
+    "pub_date": "Wed, 23 Dec 2026 00:20:25 GMT"
   }
 }
