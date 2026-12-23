@@ -5,6 +5,13 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Restaurant Rush Together</title>
+      <link>https://store.steampowered.com/app/5499310/Restaurant_Rush_Together/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5499310-Restaurant_Rush_Together--db97338816</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:30 GMT</pubDate>
+      <description>Entretenido simulador de restaurante donde sirves pasteles brasileños en las mesas. Tiene buen ritmo, gráficos graciosos, partidas rápidas, progresión de la cocina y buena rejugabilidad.</description>
+    </item>
+    <item>
       <title>[Recomendado] Touhou Dont Spill It</title>
       <link>https://store.steampowered.com/app/5548570/Touhou_Dont_Spill_It/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5548570-Touhou_Dont_Spill_It--43ff28dc11</guid>
@@ -226,13 +233,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4979030-Kaerun--3748f0f1e3</guid>
       <pubDate>Mon, 21 Dec 2026 19:20:23 GMT</pubDate>
       <description>Explora una isla olvidada, descifra runas y resuelve puzles en primera persona. Buena atmósfera, gráficos destacables y jugabilidad prometedora; con contenido inicial limitado, pero lleno de misterio.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Wild Crazy 8s</title>
-      <link>https://store.steampowered.com/app/4878180/Wild_Crazy_8s/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4878180-Wild_Crazy_8s--0799bf91b2</guid>
-      <pubDate>Mon, 21 Dec 2026 02:30:47 GMT</pubDate>
-      <description>Sigue la pinta y acumula puntos. Juego de cartas entretenido y te hace pensar en tu jugada que tienes en la mano. Además combina reglas del roguelike que modifica el juego. Eso es muy bueno</description>
     </item>
   </channel>
 </rss>

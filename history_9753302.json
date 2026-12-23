@@ -3484,5 +3484,19 @@
     "first_seen": "Tue, 22 Dec 2026 23:30:29 GMT",
     "last_updated": "Tue, 22 Dec 2026 23:30:29 GMT",
     "pub_date": "Tue, 22 Dec 2026 23:30:29 GMT"
+  },
+  "https://store.steampowered.com/app/5499310/Restaurant_Rush_Together/": {
+    "curator_id": "9753302",
+    "game_title": "Restaurant Rush Together",
+    "title": "[Recomendado] Restaurant Rush Together",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5499310/Restaurant_Rush_Together/",
+    "description": "Entretenido simulador de restaurante donde sirves pasteles brasileños en las mesas. Tiene buen ritmo, gráficos graciosos, partidas rápidas, progresión de la cocina y buena rejugabilidad.",
+    "comments": "",
+    "content_hash": "db97338816",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5499310-Restaurant_Rush_Together--db97338816",
+    "first_seen": "Wed, 23 Dec 2026 00:00:30 GMT",
+    "last_updated": "Wed, 23 Dec 2026 00:00:30 GMT",
+    "pub_date": "Wed, 23 Dec 2026 00:00:30 GMT"
   }
 }
