@@ -3610,5 +3610,47 @@
     "first_seen": "Sat, 26 Dec 2026 16:50:21 GMT",
     "last_updated": "Sat, 26 Dec 2026 16:50:21 GMT",
     "pub_date": "Sat, 26 Dec 2026 16:50:21 GMT"
+  },
+  "https://store.steampowered.com/app/2880010/Dins_Champion/": {
+    "curator_id": "9753302",
+    "game_title": "Dins Champion",
+    "title": "[Recomendado] Dins Champion",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2880010/Dins_Champion/",
+    "description": "Un mundo vivo que reacciona a todo: facciones, físicas, construcción y miles de clases por mezclar. Es tosco y exigente al inicio, pero su caos sistémico engancha como pocos.",
+    "comments": "https://juegohispano.com/mensaje/resena-dins-champion",
+    "content_hash": "528b837c99",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2880010-Dins_Champion--528b837c99",
+    "first_seen": "Sat, 26 Dec 2026 19:00:38 GMT",
+    "last_updated": "Sat, 26 Dec 2026 19:00:38 GMT",
+    "pub_date": "Sat, 26 Dec 2026 19:00:38 GMT"
+  },
+  "https://store.steampowered.com/app/4530800/Monster_Cuisine/": {
+    "curator_id": "9753302",
+    "game_title": "Monster Cuisine",
+    "title": "[Informativo] Monster Cuisine",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/4530800/Monster_Cuisine/",
+    "description": "Caza monstruos, cocina sus restos y atiende tu taberna en un RPG de acción con mucho humor. Su bucle promete muchísimo; solo la cocina necesita pulido antes de su estreno en 2027.",
+    "comments": "https://juegohispano.com/mensaje/resena-preview-monster-cuisine",
+    "content_hash": "c5cf70c884",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4530800-Monster_Cuisine--c5cf70c884",
+    "first_seen": "Sat, 26 Dec 2026 19:00:38 GMT",
+    "last_updated": "Sat, 26 Dec 2026 19:00:38 GMT",
+    "pub_date": "Sat, 26 Dec 2026 19:00:38 GMT"
+  },
+  "https://store.steampowered.com/app/750920/Shadow_of_the_Tomb_Raider_Definitive_Edition/": {
+    "curator_id": "9753302",
+    "game_title": "Shadow of the Tomb Raider Definitive Edition",
+    "title": "[Recomendado] Shadow of the Tomb Raider Definitive Edition",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/750920/Shadow_of_the_Tomb_Raider_Definitive_Edition/",
+    "description": "Lara cierra la trilogía Survivor entre selvas, tumbas y sigilo. La aventura sigue notable y completa, aunque esta versión recorta lo visual; si buscas exploración y puzles, cumple de sobra.",
+    "comments": "https://juegohispano.com/mensaje/resena-shadow-of-the-tomb-raider-definitive-edition",
+    "content_hash": "a777c6aa3e",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-750920-Shadow_of_the_Tomb_Raider_Definitive_Edition--a777c6aa3e",
+    "first_seen": "Sat, 26 Dec 2026 19:00:38 GMT",
+    "last_updated": "Sat, 26 Dec 2026 19:00:38 GMT",
+    "pub_date": "Sat, 26 Dec 2026 19:00:38 GMT"
   }
 }

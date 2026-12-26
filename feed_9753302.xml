@@ -5,6 +5,30 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Dins Champion</title>
+      <link>https://store.steampowered.com/app/2880010/Dins_Champion/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2880010-Dins_Champion--528b837c99</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:38 GMT</pubDate>
+      <description>Un mundo vivo que reacciona a todo: facciones, físicas, construcción y miles de clases por mezclar. Es tosco y exigente al inicio, pero su caos sistémico engancha como pocos.</description>
+      <comments>https://juegohispano.com/mensaje/resena-dins-champion</comments>
+    </item>
+    <item>
+      <title>[Informativo] Monster Cuisine</title>
+      <link>https://store.steampowered.com/app/4530800/Monster_Cuisine/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4530800-Monster_Cuisine--c5cf70c884</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:38 GMT</pubDate>
+      <description>Caza monstruos, cocina sus restos y atiende tu taberna en un RPG de acción con mucho humor. Su bucle promete muchísimo; solo la cocina necesita pulido antes de su estreno en 2027.</description>
+      <comments>https://juegohispano.com/mensaje/resena-preview-monster-cuisine</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Shadow of the Tomb Raider Definitive Edition</title>
+      <link>https://store.steampowered.com/app/750920/Shadow_of_the_Tomb_Raider_Definitive_Edition/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-750920-Shadow_of_the_Tomb_Raider_Definitive_Edition--a777c6aa3e</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:38 GMT</pubDate>
+      <description>Lara cierra la trilogía Survivor entre selvas, tumbas y sigilo. La aventura sigue notable y completa, aunque esta versión recorta lo visual; si buscas exploración y puzles, cumple de sobra.</description>
+      <comments>https://juegohispano.com/mensaje/resena-shadow-of-the-tomb-raider-definitive-edition</comments>
+    </item>
+    <item>
       <title>[No recomendado] Soulbound Online</title>
       <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
@@ -216,30 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
       <description>Defensa de torres minimalista con gran claridad visual. Gestiona tu economía de día y comanda tropas a caballo de noche, con modificadores variados y un desafiante modo roguelike infinito.</description>
       <comments>https://juegohispano.com/mensaje/resena-thronefall</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Sort Them Cats</title>
-      <link>https://store.steampowered.com/app/5263460/Sort_Them_Cats/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5263460-Sort_Them_Cats--e8c75244aa</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Simulación relajante de organización con más de 5000 figuras felinas en 25 temáticas. Ofrece mejoras, secretos y tareas extra entretenidas; solo falta una música más memorable.</description>
-      <comments>https://juegohispano.com/mensaje/resena-sort-them-cats-un-pequeno-caos-de-gatos-que-resulta-encantador-ordenar</comments>
-    </item>
-    <item>
-      <title>[Informativo] DreamWorks Shrek 2 Remastered</title>
-      <link>https://store.steampowered.com/app/2523740/DreamWorks_Shrek_2_Remastered/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2523740-DreamWorks_Shrek_2_Remastered--7d1150d5c5</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Remasterización de plataformas y acción con escuadrón de 4 personajes y buen humor. Mantiene el encanto del clásico de 2004, pero sufre cierres inesperados, errores de IA y fallos en multijugador.</description>
-      <comments>https://juegohispano.com/mensaje/resena-shrek-2-remastered</comments>
-    </item>
-    <item>
-      <title>[Recomendado] The Third Seal</title>
-      <link>https://store.steampowered.com/app/5362060/The_Third_Seal/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5362060-The_Third_Seal--9fe0864830</guid>
-      <pubDate>Tue, 22 Dec 2026 20:40:24 GMT</pubDate>
-      <description>Terror y engaño en una mesa victoriana. Elige objetos malditos a ciegas y reúne 3 sellos bajo las reglas de un ente para escapar. Estética oscura, buen rendimiento y tensión ideal solo o con amigos.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-third-seal</comments>
     </item>
   </channel>
 </rss>
