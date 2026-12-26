@@ -3554,5 +3554,33 @@
     "first_seen": "Sat, 26 Dec 2026 16:20:26 GMT",
     "last_updated": "Sat, 26 Dec 2026 16:20:26 GMT",
     "pub_date": "Sat, 26 Dec 2026 16:20:26 GMT"
+  },
+  "https://store.steampowered.com/app/2950410/Gear_Up_Einstein/": {
+    "curator_id": "9753302",
+    "game_title": "Gear Up Einstein",
+    "title": "[Recomendado] Gear Up Einstein",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2950410/Gear_Up_Einstein/",
+    "description": "Einstein con AK-47 y Gandhi de tanque: auto-battler táctico con 30 agentes históricos, 80 objetos, sinergias y cooperativo hasta 3. Una idea disparatada con sistemas que de verdad dan juego.",
+    "comments": "https://juegohispano.com/mensaje/resena-gear-up-einstein",
+    "content_hash": "763cc49ee6",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2950410-Gear_Up_Einstein--763cc49ee6",
+    "first_seen": "Sat, 26 Dec 2026 16:40:23 GMT",
+    "last_updated": "Sat, 26 Dec 2026 16:40:23 GMT",
+    "pub_date": "Sat, 26 Dec 2026 16:40:23 GMT"
+  },
+  "https://store.steampowered.com/app/1798230/ATMOSFAR/": {
+    "curator_id": "9753302",
+    "game_title": "ATMOSFAR",
+    "title": "[Recomendado] ATMOSFAR",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1798230/ATMOSFAR/",
+    "description": "Supervivencia y exploración entre islas flotantes: recolecta, fabrica y surca los cielos de Tycos en tu base aérea móvil. Hermoso, con buen rendimiento y mucho potencial en acceso anticipado.",
+    "comments": "https://juegohispano.com/mensaje/resena-atmosfar",
+    "content_hash": "d5a2b14864",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1798230-ATMOSFAR--d5a2b14864",
+    "first_seen": "Sat, 26 Dec 2026 16:40:23 GMT",
+    "last_updated": "Sat, 26 Dec 2026 16:40:23 GMT",
+    "pub_date": "Sat, 26 Dec 2026 16:40:23 GMT"
   }
 }

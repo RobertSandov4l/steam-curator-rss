@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Gear Up Einstein</title>
+      <link>https://store.steampowered.com/app/2950410/Gear_Up_Einstein/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2950410-Gear_Up_Einstein--763cc49ee6</guid>
+      <pubDate>Sat, 26 Dec 2026 16:40:23 GMT</pubDate>
+      <description>Einstein con AK-47 y Gandhi de tanque: auto-battler táctico con 30 agentes históricos, 80 objetos, sinergias y cooperativo hasta 3. Una idea disparatada con sistemas que de verdad dan juego.</description>
+      <comments>https://juegohispano.com/mensaje/resena-gear-up-einstein</comments>
+    </item>
+    <item>
+      <title>[Recomendado] ATMOSFAR</title>
+      <link>https://store.steampowered.com/app/1798230/ATMOSFAR/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1798230-ATMOSFAR--d5a2b14864</guid>
+      <pubDate>Sat, 26 Dec 2026 16:40:23 GMT</pubDate>
+      <description>Supervivencia y exploración entre islas flotantes: recolecta, fabrica y surca los cielos de Tycos en tu base aérea móvil. Hermoso, con buen rendimiento y mucho potencial en acceso anticipado.</description>
+      <comments>https://juegohispano.com/mensaje/resena-atmosfar</comments>
+    </item>
+    <item>
       <title>[Recomendado] Waltz and Jam</title>
       <link>https://store.steampowered.com/app/2686570/Waltz_and_Jam/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2686570-Waltz_and_Jam--e7a1a53ba6</guid>
@@ -222,20 +238,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3115490-Lunar_Drifter--cb0ad351e5</guid>
       <pubDate>Tue, 22 Dec 2026 19:30:29 GMT</pubDate>
       <description>FPS arcade frenético contrarreloj con estética estilizada. Destaca por sus 4 personajes con arsenales únicos, más de 15 niveles variados y modos cooperativo y competitivo para hasta 8 jugadores.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Prelude Dark Pain</title>
-      <link>https://store.steampowered.com/app/2479090/Prelude_Dark_Pain/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2479090-Prelude_Dark_Pain--c3fd8ec110</guid>
-      <pubDate>Tue, 22 Dec 2026 20:30:30 GMT</pubDate>
-      <description>RPG táctico de fantasía oscura en acceso anticipado con arte dibujado a mano. Brilla por sus combates por turnos en cuadrícula, sinergias entre héroes y uso estratégico del terreno.</description>
-    </item>
-    <item>
-      <title>[Informativo] County Hospital Outbreak</title>
-      <link>https://store.steampowered.com/app/4644190/County_Hospital_Outbreak/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4644190-County_Hospital_Outbreak--a0c2e484b5</guid>
-      <pubDate>Tue, 22 Dec 2026 19:10:25 GMT</pubDate>
-      <description>Terror de ciencia ficción en solitario o cooperativo para cuatro jugadores. Investiga hospitales infestados, usa tarjetas y purga la infección con lanzallamas y granadas.</description>
     </item>
   </channel>
 </rss>
