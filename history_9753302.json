@@ -3582,5 +3582,33 @@
     "first_seen": "Sat, 26 Dec 2026 16:40:23 GMT",
     "last_updated": "Sat, 26 Dec 2026 16:40:23 GMT",
     "pub_date": "Sat, 26 Dec 2026 16:40:23 GMT"
+  },
+  "https://store.steampowered.com/app/4369490/Soulbound_Online/": {
+    "curator_id": "9753302",
+    "game_title": "Soulbound Online",
+    "title": "[No recomendado] Soulbound Online",
+    "verdict": "No recomendado",
+    "link": "https://store.steampowered.com/app/4369490/Soulbound_Online/",
+    "description": "MMORPG roguelite bonito y con mucho contenido, pero su mundo se siente vacío por la falta de jugadores y arrastra problemas de rendimiento y cierres. Hoy no lo recomendamos.",
+    "comments": "https://juegohispano.com/mensaje/resena-soulbound-online",
+    "content_hash": "bfe4cb6ce5",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5",
+    "first_seen": "Sat, 26 Dec 2026 16:50:21 GMT",
+    "last_updated": "Sat, 26 Dec 2026 16:50:21 GMT",
+    "pub_date": "Sat, 26 Dec 2026 16:50:21 GMT"
+  },
+  "https://store.steampowered.com/app/4857350/The_Trivia_Show/": {
+    "curator_id": "9753302",
+    "game_title": "The Trivia Show",
+    "title": "[Recomendado] The Trivia Show",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4857350/The_Trivia_Show/",
+    "description": "Un concurso de TV caótico entre amigos: más de 2500 preguntas en 10 categorías, minijuegos variados, traiciones y fantasmas explosivos. Ideal para reírse por horas en grupo.",
+    "comments": "https://juegohispano.com/mensaje/resena-the-trivia-show",
+    "content_hash": "76fd47c95d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4857350-The_Trivia_Show--76fd47c95d",
+    "first_seen": "Sat, 26 Dec 2026 16:50:21 GMT",
+    "last_updated": "Sat, 26 Dec 2026 16:50:21 GMT",
+    "pub_date": "Sat, 26 Dec 2026 16:50:21 GMT"
   }
 }

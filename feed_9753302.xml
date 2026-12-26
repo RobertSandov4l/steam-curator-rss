@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[No recomendado] Soulbound Online</title>
+      <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
+      <pubDate>Sat, 26 Dec 2026 16:50:21 GMT</pubDate>
+      <description>MMORPG roguelite bonito y con mucho contenido, pero su mundo se siente vacío por la falta de jugadores y arrastra problemas de rendimiento y cierres. Hoy no lo recomendamos.</description>
+      <comments>https://juegohispano.com/mensaje/resena-soulbound-online</comments>
+    </item>
+    <item>
+      <title>[Recomendado] The Trivia Show</title>
+      <link>https://store.steampowered.com/app/4857350/The_Trivia_Show/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4857350-The_Trivia_Show--76fd47c95d</guid>
+      <pubDate>Sat, 26 Dec 2026 16:50:21 GMT</pubDate>
+      <description>Un concurso de TV caótico entre amigos: más de 2500 preguntas en 10 categorías, minijuegos variados, traiciones y fantasmas explosivos. Ideal para reírse por horas en grupo.</description>
+      <comments>https://juegohispano.com/mensaje/resena-the-trivia-show</comments>
+    </item>
+    <item>
       <title>[Recomendado] Gear Up Einstein</title>
       <link>https://store.steampowered.com/app/2950410/Gear_Up_Einstein/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2950410-Gear_Up_Einstein--763cc49ee6</guid>
@@ -224,20 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 20:40:24 GMT</pubDate>
       <description>Terror y engaño en una mesa victoriana. Elige objetos malditos a ciegas y reúne 3 sellos bajo las reglas de un ente para escapar. Estética oscura, buen rendimiento y tensión ideal solo o con amigos.</description>
       <comments>https://juegohispano.com/mensaje/resena-the-third-seal</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Vultures Scavengers of Death</title>
-      <link>https://store.steampowered.com/app/2537470/Vultures_Scavengers_of_Death/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2537470-Vultures_Scavengers_of_Death--96d34b94bd</guid>
-      <pubDate>Tue, 22 Dec 2026 20:30:30 GMT</pubDate>
-      <description>Survival horror táctico por turnos con estética de PS1 y gran tensión. Brilla por su gestión de recursos limitada, combates estratégicos en cuadrícula y sus 2 operativos con habilidades únicas.</description>
-    </item>
-    <item>
-      <title>[Recomendado] Lunar Drifter</title>
-      <link>https://store.steampowered.com/app/3115490/Lunar_Drifter/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3115490-Lunar_Drifter--cb0ad351e5</guid>
-      <pubDate>Tue, 22 Dec 2026 19:30:29 GMT</pubDate>
-      <description>FPS arcade frenético contrarreloj con estética estilizada. Destaca por sus 4 personajes con arsenales únicos, más de 15 niveles variados y modos cooperativo y competitivo para hasta 8 jugadores.</description>
     </item>
   </channel>
 </rss>
