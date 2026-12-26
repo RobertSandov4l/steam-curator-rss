@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Waltz and Jam</title>
+      <link>https://store.steampowered.com/app/2686570/Waltz_and_Jam/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2686570-Waltz_and_Jam--e7a1a53ba6</guid>
+      <pubDate>Sat, 26 Dec 2026 16:20:26 GMT</pubDate>
+      <description>Una sombría y carismática travesía por el más allá junto a Jam: plataformas de acción, puzles ingeniosos, gran narrativa y un mundo entre lo colorido y lo oscuro. Más de 30 horas que valen la pena.</description>
+      <comments>https://juegohispano.com/mensaje/resena-waltz-and-jam</comments>
+    </item>
+    <item>
       <title>[Recomendado] Kitchen Wars</title>
       <link>https://store.steampowered.com/app/2955840/Kitchen_Wars/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2955840-Kitchen_Wars--8807196c35</guid>
@@ -228,13 +236,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4644190-County_Hospital_Outbreak--a0c2e484b5</guid>
       <pubDate>Tue, 22 Dec 2026 19:10:25 GMT</pubDate>
       <description>Terror de ciencia ficción en solitario o cooperativo para cuatro jugadores. Investiga hospitales infestados, usa tarjetas y purga la infección con lanzallamas y granadas.</description>
-    </item>
-    <item>
-      <title>[Informativo] BoBOTs</title>
-      <link>https://store.steampowered.com/app/5058490/BoBOTs/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5058490-BoBOTs--c0c2d809bf</guid>
-      <pubDate>Tue, 22 Dec 2026 19:10:25 GMT</pubDate>
-      <description>Frenético juego de fiesta con físicas para cuatro jugadores en local o Remote Play. Un solo botón desata el caos en cuatro modos y arenas de juguetes. Llega gratis en 2027.</description>
     </item>
   </channel>
 </rss>
