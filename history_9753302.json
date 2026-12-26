@@ -3526,5 +3526,19 @@
     "first_seen": "Wed, 23 Dec 2026 01:30:47 GMT",
     "last_updated": "Wed, 23 Dec 2026 01:30:47 GMT",
     "pub_date": "Wed, 23 Dec 2026 01:30:47 GMT"
+  },
+  "https://store.steampowered.com/app/2955840/Kitchen_Wars/": {
+    "curator_id": "9753302",
+    "game_title": "Kitchen Wars",
+    "title": "[Recomendado] Kitchen Wars",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2955840/Kitchen_Wars/",
+    "description": "Cocina, rivalidad y sabotaje entre amigos: partidas caóticas y muy divertidas, fáciles de empezar y perfectas en grupo. Su mecánica puede repetirse y faltan mapas, pero el caos lo compensa.",
+    "comments": "https://juegohispano.com/mensaje/resena-kitchen-wars",
+    "content_hash": "8807196c35",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2955840-Kitchen_Wars--8807196c35",
+    "first_seen": "Sat, 26 Dec 2026 16:10:23 GMT",
+    "last_updated": "Sat, 26 Dec 2026 16:10:23 GMT",
+    "pub_date": "Sat, 26 Dec 2026 16:10:23 GMT"
   }
 }

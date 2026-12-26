@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Kitchen Wars</title>
+      <link>https://store.steampowered.com/app/2955840/Kitchen_Wars/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2955840-Kitchen_Wars--8807196c35</guid>
+      <pubDate>Sat, 26 Dec 2026 16:10:23 GMT</pubDate>
+      <description>Cocina, rivalidad y sabotaje entre amigos: partidas caóticas y muy divertidas, fáciles de empezar y perfectas en grupo. Su mecánica puede repetirse y faltan mapas, pero el caos lo compensa.</description>
+      <comments>https://juegohispano.com/mensaje/resena-kitchen-wars</comments>
+    </item>
+    <item>
       <title>[Recomendado] 灵魂甜品 Soulcake</title>
       <link>https://store.steampowered.com/app/4792160/灵魂甜品_Soulcake/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4792160-_Soulcake--313e2bc0ef</guid>
@@ -227,13 +235,6 @@
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5058490-BoBOTs--c0c2d809bf</guid>
       <pubDate>Tue, 22 Dec 2026 19:10:25 GMT</pubDate>
       <description>Frenético juego de fiesta con físicas para cuatro jugadores en local o Remote Play. Un solo botón desata el caos en cuatro modos y arenas de juguetes. Llega gratis en 2027.</description>
-    </item>
-    <item>
-      <title>[Recomendado] OCTOBLUFF</title>
-      <link>https://store.steampowered.com/app/5795080/OCTOBLUFF/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5795080-OCTOBLUFF--cc1096dc14</guid>
-      <pubDate>Tue, 22 Dec 2026 02:50:23 GMT</pubDate>
-      <description>Un juego de poker muy particular. Es entretenido cuando entiendes cuando se juega, la mecánica de jugar a las cartas incógnitas y apostar quien tiene la mejor mano, da mucha tensión en el ambiente.</description>
     </item>
   </channel>
 </rss>
