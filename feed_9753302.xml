@@ -5,6 +5,30 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] ExMaster Zombie</title>
+      <link>https://store.steampowered.com/app/4546130/ExMaster_Zombie/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4546130-ExMaster_Zombie--6a3ed95e1c</guid>
+      <pubDate>Sun, 27 Dec 2026 16:10:22 GMT</pubDate>
+      <description>Metroidvania pixel art donde empiezas como cabeza y recuperas tu cuerpo por partes. Corto, con humor y personalidad; morir castiga, pero recomendamos ir con calma.</description>
+      <comments>https://juegohispano.com/mensaje/resena-ex-master-zombie-playstation</comments>
+    </item>
+    <item>
+      <title>[Informativo] Tiny Dwellings</title>
+      <link>https://store.steampowered.com/app/4531250/Tiny_Dwellings/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4531250-Tiny_Dwellings--7594f38328</guid>
+      <pubDate>Sun, 27 Dec 2026 16:10:22 GMT</pubDate>
+      <description>Constructor acogedor en pixel art con más de 1.000 objetos desde el inicio y música lo-fi. Ideal para relajarse decorando, aunque menús y herramientas aún tienen errores por pulir.</description>
+      <comments>https://juegohispano.com/mensaje/resena-tiny-dwellings</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Castillon</title>
+      <link>https://store.steampowered.com/app/2483570/Castillon/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2483570-Castillon--cc9a1ea7fd</guid>
+      <pubDate>Sun, 27 Dec 2026 16:10:22 GMT</pubDate>
+      <description>Estrategia y defensa de torres en sesiones cortas: construye de día, resiste hordas de noche y repite un día más. Sencillo, adictivo y muy agradable, aunque le falta algo de profundidad.</description>
+      <comments>https://juegohispano.com/mensaje/resena-castillon</comments>
+    </item>
+    <item>
       <title>[Recomendado] As Long As She Forgot</title>
       <link>https://store.steampowered.com/app/4974620/As_Long_As_She_Forgot/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4974620-As_Long_As_She_Forgot--3e5dd9ab77</guid>
@@ -219,30 +243,6 @@
       <pubDate>Sat, 26 Dec 2026 19:00:38 GMT</pubDate>
       <description>Lara cierra la trilogía Survivor entre selvas, tumbas y sigilo. La aventura sigue notable y completa, aunque esta versión recorta lo visual; si buscas exploración y puzles, cumple de sobra.</description>
       <comments>https://juegohispano.com/mensaje/resena-shadow-of-the-tomb-raider-definitive-edition</comments>
-    </item>
-    <item>
-      <title>[Recomendado] The Trivia Show</title>
-      <link>https://store.steampowered.com/app/4857350/The_Trivia_Show/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4857350-The_Trivia_Show--76fd47c95d</guid>
-      <pubDate>Sat, 26 Dec 2026 16:50:21 GMT</pubDate>
-      <description>Un concurso de TV caótico entre amigos: más de 2500 preguntas en 10 categorías, minijuegos variados, traiciones y fantasmas explosivos. Ideal para reírse por horas en grupo.</description>
-      <comments>https://juegohispano.com/mensaje/resena-the-trivia-show</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Gear Up Einstein</title>
-      <link>https://store.steampowered.com/app/2950410/Gear_Up_Einstein/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2950410-Gear_Up_Einstein--763cc49ee6</guid>
-      <pubDate>Sat, 26 Dec 2026 16:40:23 GMT</pubDate>
-      <description>Einstein con AK-47 y Gandhi de tanque: auto-battler táctico con 30 agentes históricos, 80 objetos, sinergias y cooperativo hasta 3. Una idea disparatada con sistemas que de verdad dan juego.</description>
-      <comments>https://juegohispano.com/mensaje/resena-gear-up-einstein</comments>
-    </item>
-    <item>
-      <title>[Recomendado] ATMOSFAR</title>
-      <link>https://store.steampowered.com/app/1798230/ATMOSFAR/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1798230-ATMOSFAR--d5a2b14864</guid>
-      <pubDate>Sat, 26 Dec 2026 16:40:23 GMT</pubDate>
-      <description>Supervivencia y exploración entre islas flotantes: recolecta, fabrica y surca los cielos de Tycos en tu base aérea móvil. Hermoso, con buen rendimiento y mucho potencial en acceso anticipado.</description>
-      <comments>https://juegohispano.com/mensaje/resena-atmosfar</comments>
     </item>
   </channel>
 </rss>

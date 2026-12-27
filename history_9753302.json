@@ -3974,5 +3974,47 @@
     "first_seen": "Sun, 27 Dec 2026 15:50:24 GMT",
     "last_updated": "Sun, 27 Dec 2026 15:50:24 GMT",
     "pub_date": "Sun, 27 Dec 2026 15:50:24 GMT"
+  },
+  "https://store.steampowered.com/app/4546130/ExMaster_Zombie/": {
+    "curator_id": "9753302",
+    "game_title": "ExMaster Zombie",
+    "title": "[Recomendado] ExMaster Zombie",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4546130/ExMaster_Zombie/",
+    "description": "Metroidvania pixel art donde empiezas como cabeza y recuperas tu cuerpo por partes. Corto, con humor y personalidad; morir castiga, pero recomendamos ir con calma.",
+    "comments": "https://juegohispano.com/mensaje/resena-ex-master-zombie-playstation",
+    "content_hash": "6a3ed95e1c",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4546130-ExMaster_Zombie--6a3ed95e1c",
+    "first_seen": "Sun, 27 Dec 2026 16:10:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:10:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:10:22 GMT"
+  },
+  "https://store.steampowered.com/app/4531250/Tiny_Dwellings/": {
+    "curator_id": "9753302",
+    "game_title": "Tiny Dwellings",
+    "title": "[Informativo] Tiny Dwellings",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/4531250/Tiny_Dwellings/",
+    "description": "Constructor acogedor en pixel art con más de 1.000 objetos desde el inicio y música lo-fi. Ideal para relajarse decorando, aunque menús y herramientas aún tienen errores por pulir.",
+    "comments": "https://juegohispano.com/mensaje/resena-tiny-dwellings",
+    "content_hash": "7594f38328",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4531250-Tiny_Dwellings--7594f38328",
+    "first_seen": "Sun, 27 Dec 2026 16:10:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:10:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:10:22 GMT"
+  },
+  "https://store.steampowered.com/app/2483570/Castillon/": {
+    "curator_id": "9753302",
+    "game_title": "Castillon",
+    "title": "[Recomendado] Castillon",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2483570/Castillon/",
+    "description": "Estrategia y defensa de torres en sesiones cortas: construye de día, resiste hordas de noche y repite un día más. Sencillo, adictivo y muy agradable, aunque le falta algo de profundidad.",
+    "comments": "https://juegohispano.com/mensaje/resena-castillon",
+    "content_hash": "cc9a1ea7fd",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2483570-Castillon--cc9a1ea7fd",
+    "first_seen": "Sun, 27 Dec 2026 16:10:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:10:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:10:22 GMT"
   }
 }
