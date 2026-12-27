@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] HavenCraft</title>
+      <link>https://store.steampowered.com/app/2481240/HavenCraft/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2481240-HavenCraft--36ef0a20e9</guid>
+      <pubDate>Sun, 27 Dec 2026 00:30:29 GMT</pubDate>
+      <description>Sandbox de construcción y gestión de colonias muy relajante y bien optimizado, ideal en Steam Deck. Su calma también lo vuelve plano y repetitivo cuando todo queda organizado.</description>
+      <comments>https://juegohispano.com/mensaje/resena-havencraft</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Revenge of the Mage</title>
+      <link>https://store.steampowered.com/app/2287150/Revenge_of_the_Mage/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2287150-Revenge_of_the_Mage--d8a9aacca6</guid>
+      <pubDate>Sun, 27 Dec 2026 00:30:29 GMT</pubDate>
+      <description>Roguelite en primera persona frenético: fuego, hielo, rayo y más magia contra hordas sin parar. Engancha por su movimiento y efectos, aunque la pantalla se satura y exige reflejos.</description>
+      <comments>https://juegohispano.com/mensaje/resena-revenge-of-the-mage</comments>
+    </item>
+    <item>
       <title>[No recomendado] Soulbound Online</title>
       <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
@@ -224,22 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 21:20:29 GMT</pubDate>
       <description>Roguelike de acción submarina estilo bullet hell y twin-stick shooter en pixel art. Destaca por sus más de 60 artefactos locos, 3 regiones únicas, 6 jefes intensos y partidas cortas pero adictivas.</description>
       <comments>https://juegohispano.com/mensaje/resena-aquanaut</comments>
-    </item>
-    <item>
-      <title>[Recomendado] TANUKI Pons Summer</title>
-      <link>https://store.steampowered.com/app/3218570/TANUKI_Pons_Summer/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3218570-TANUKI_Pons_Summer--55d79a9bfb</guid>
-      <pubDate>Tue, 22 Dec 2026 21:20:29 GMT</pubDate>
-      <description>Aventura de verano y simulación de vida en Japón. Reparte correo en BMX con más de 100 desafíos, reconstruye un santuario y disfruta minijuegos variados con gran estilo artístico y música genial.</description>
-      <comments>https://juegohispano.com/mensaje/resena-tanuki-pons-summer</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Hela of Mice Magic</title>
-      <link>https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3161310-Hela_of_Mice_Magic--0feb19a0fd</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Aventura 3D de mundo abierto protagonizada por un ratón con mochila mágica en paisajes nórdicos. Destaca por su cooperativo para hasta 4 jugadores, aunque presenta fallos técnicos y de optimización.</description>
-      <comments>https://juegohispano.com/mensaje/resena-hela-of-mice-and-magic</comments>
     </item>
   </channel>
 </rss>

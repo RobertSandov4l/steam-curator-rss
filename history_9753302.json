@@ -3736,5 +3736,33 @@
     "first_seen": "Sun, 27 Dec 2026 00:10:21 GMT",
     "last_updated": "Sun, 27 Dec 2026 00:10:21 GMT",
     "pub_date": "Sun, 27 Dec 2026 00:10:21 GMT"
+  },
+  "https://store.steampowered.com/app/2481240/HavenCraft/": {
+    "curator_id": "9753302",
+    "game_title": "HavenCraft",
+    "title": "[Informativo] HavenCraft",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/2481240/HavenCraft/",
+    "description": "Sandbox de construcción y gestión de colonias muy relajante y bien optimizado, ideal en Steam Deck. Su calma también lo vuelve plano y repetitivo cuando todo queda organizado.",
+    "comments": "https://juegohispano.com/mensaje/resena-havencraft",
+    "content_hash": "36ef0a20e9",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2481240-HavenCraft--36ef0a20e9",
+    "first_seen": "Sun, 27 Dec 2026 00:30:29 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:30:29 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:30:29 GMT"
+  },
+  "https://store.steampowered.com/app/2287150/Revenge_of_the_Mage/": {
+    "curator_id": "9753302",
+    "game_title": "Revenge of the Mage",
+    "title": "[Recomendado] Revenge of the Mage",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2287150/Revenge_of_the_Mage/",
+    "description": "Roguelite en primera persona frenético: fuego, hielo, rayo y más magia contra hordas sin parar. Engancha por su movimiento y efectos, aunque la pantalla se satura y exige reflejos.",
+    "comments": "https://juegohispano.com/mensaje/resena-revenge-of-the-mage",
+    "content_hash": "d8a9aacca6",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2287150-Revenge_of_the_Mage--d8a9aacca6",
+    "first_seen": "Sun, 27 Dec 2026 00:30:29 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:30:29 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:30:29 GMT"
   }
 }
