@@ -3764,5 +3764,33 @@
     "first_seen": "Sun, 27 Dec 2026 00:30:29 GMT",
     "last_updated": "Sun, 27 Dec 2026 00:30:29 GMT",
     "pub_date": "Sun, 27 Dec 2026 00:30:29 GMT"
+  },
+  "https://store.steampowered.com/app/3979570/Factomancer/": {
+    "curator_id": "9753302",
+    "game_title": "Factomancer",
+    "title": "[Informativo] Factomancer",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/3979570/Factomancer/",
+    "description": "Original mezcla de automatización mágica con roguelite y cuotas diarias. Destaca por su estética de fantasía, interfaz clara y buen rendimiento, aunque tiene traducción incompleta y audio abrupto.",
+    "comments": "https://juegohispano.com/mensaje/preview-factomancer",
+    "content_hash": "6d6bb8f46d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3979570-Factomancer--6d6bb8f46d",
+    "first_seen": "Sun, 27 Dec 2026 03:10:40 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:10:40 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:10:40 GMT"
+  },
+  "https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/": {
+    "curator_id": "9753302",
+    "game_title": "Melvor Idle 2 A RuneScape Adventure",
+    "title": "[Recomendado] Melvor Idle 2 A RuneScape Adventure",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/",
+    "description": "Secuela idle inspirada en RuneScape con mejor interfaz, economía bien balanceada, combate táctico y progreso offline. Ideal para jugar sin prisa, aunque subir niveles altos resulta muy lento.",
+    "comments": "https://juegohispano.com/mensaje/resena-melvor-idle-2",
+    "content_hash": "5293d1dd53",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3218350-Melvor_Idle_2_A_RuneScape_Adventure--5293d1dd53",
+    "first_seen": "Sun, 27 Dec 2026 03:10:40 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:10:40 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:10:40 GMT"
   }
 }

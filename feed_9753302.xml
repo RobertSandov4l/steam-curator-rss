@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Factomancer</title>
+      <link>https://store.steampowered.com/app/3979570/Factomancer/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3979570-Factomancer--6d6bb8f46d</guid>
+      <pubDate>Sun, 27 Dec 2026 03:10:40 GMT</pubDate>
+      <description>Original mezcla de automatización mágica con roguelite y cuotas diarias. Destaca por su estética de fantasía, interfaz clara y buen rendimiento, aunque tiene traducción incompleta y audio abrupto.</description>
+      <comments>https://juegohispano.com/mensaje/preview-factomancer</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Melvor Idle 2 A RuneScape Adventure</title>
+      <link>https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3218350-Melvor_Idle_2_A_RuneScape_Adventure--5293d1dd53</guid>
+      <pubDate>Sun, 27 Dec 2026 03:10:40 GMT</pubDate>
+      <description>Secuela idle inspirada en RuneScape con mejor interfaz, economía bien balanceada, combate táctico y progreso offline. Ideal para jugar sin prisa, aunque subir niveles altos resulta muy lento.</description>
+      <comments>https://juegohispano.com/mensaje/resena-melvor-idle-2</comments>
+    </item>
+    <item>
       <title>[Informativo] HavenCraft</title>
       <link>https://store.steampowered.com/app/2481240/HavenCraft/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2481240-HavenCraft--36ef0a20e9</guid>
@@ -224,22 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 21:20:29 GMT</pubDate>
       <description>Frenética acción de gladiadores robóticos con estética vóxel y desmembramientos épicos. Brilla por sus combates precisos con espada láser, humor negro, editor de niveles y modos multijugador.</description>
       <comments>https://juegohispano.com/mensaje/resena-clone-drone-in-the-danger-zone</comments>
-    </item>
-    <item>
-      <title>[Recomendado] PETAFAB Bot Invasion</title>
-      <link>https://store.steampowered.com/app/5354780/PETAFAB_Bot_Invasion/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5354780-PETAFAB_Bot_Invasion--9a066d5d02</guid>
-      <pubDate>Tue, 22 Dec 2026 21:20:29 GMT</pubDate>
-      <description>FPS frenético para un jugador con escenarios 100% destructibles y físicas a gran escala. Destaca por sus hordas de bots, jefes enormes, gran rendimiento y música electrónica.</description>
-      <comments>https://juegohispano.com/mensaje/resena-petafab-bot-invasion</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Aquanaut</title>
-      <link>https://store.steampowered.com/app/5091050/Aquanaut/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5091050-Aquanaut--f674cea1a5</guid>
-      <pubDate>Tue, 22 Dec 2026 21:20:29 GMT</pubDate>
-      <description>Roguelike de acción submarina estilo bullet hell y twin-stick shooter en pixel art. Destaca por sus más de 60 artefactos locos, 3 regiones únicas, 6 jefes intensos y partidas cortas pero adictivas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-aquanaut</comments>
     </item>
   </channel>
 </rss>
