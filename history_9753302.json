@@ -3792,5 +3792,61 @@
     "first_seen": "Sun, 27 Dec 2026 03:10:40 GMT",
     "last_updated": "Sun, 27 Dec 2026 03:10:40 GMT",
     "pub_date": "Sun, 27 Dec 2026 03:10:40 GMT"
+  },
+  "https://store.steampowered.com/app/2249060/Edenfall_Legacy_of_the_First_Wardens/": {
+    "curator_id": "9753302",
+    "game_title": "Edenfall Legacy of the First Wardens",
+    "title": "[Recomendado] Edenfall Legacy of the First Wardens",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2249060/Edenfall_Legacy_of_the_First_Wardens/",
+    "description": "Aventura de acción con estética de cuento, transformaciones animales y combate original por combos. Su rendimiento exigente, poca guía inicial y traducción por pulir empañan la experiencia.",
+    "comments": "https://juegohispano.com/mensaje/resena-edenfall-legacy-of-the-first-wardens",
+    "content_hash": "fcef9552bb",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2249060-Edenfall_Legacy_of_the_First_Wardens--fcef9552bb",
+    "first_seen": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:20:22 GMT"
+  },
+  "https://store.steampowered.com/app/3314790/CloverPit/": {
+    "curator_id": "9753302",
+    "game_title": "CloverPit",
+    "title": "[Recomendado] CloverPit",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3314790/CloverPit/",
+    "description": "Roguelite de terror psicológico con máquina de apuestas, más de 150 objetos, historia oculta y gran rejugabilidad. Engancha por su estrategia, aunque una mala racha puede arruinar la partida.",
+    "comments": "https://juegohispano.com/mensaje/resena-clover-pit",
+    "content_hash": "cedae092b0",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3314790-CloverPit--cedae092b0",
+    "first_seen": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:20:22 GMT"
+  },
+  "https://store.steampowered.com/app/3596700/TerraTech_Legion/": {
+    "curator_id": "9753302",
+    "game_title": "TerraTech Legion",
+    "title": "[Recomendado] TerraTech Legion",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3596700/TerraTech_Legion/",
+    "description": "Survivor-like de autos donde armar tu vehículo por piezas es adictivo y funciona bien en Steam Deck. Sin embargo, reacomodar módulos frena el ritmo y la dificultad escala de golpe.",
+    "comments": "https://juegohispano.com/mensaje/resena-terratech-legion",
+    "content_hash": "88fe0edf36",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3596700-TerraTech_Legion--88fe0edf36",
+    "first_seen": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:20:22 GMT"
+  },
+  "https://store.steampowered.com/app/2276980/FACEMINER/": {
+    "curator_id": "9753302",
+    "game_title": "FACEMINER",
+    "title": "[Recomendado] FACEMINER",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2276980/FACEMINER/",
+    "description": "Incremental de suspense con estética de PC noventero, narrativa por correo y modo online. Engancha al automatizar datos y gestionar recursos, aunque lograr sus finales dura solo 2 o 3 horas.",
+    "comments": "https://juegohispano.com/mensaje/resena-faceminer",
+    "content_hash": "2ee4c32faa",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2276980-FACEMINER--2ee4c32faa",
+    "first_seen": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:20:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:20:22 GMT"
   }
 }
