@@ -3918,5 +3918,61 @@
     "first_seen": "Sun, 27 Dec 2026 03:40:24 GMT",
     "last_updated": "Sun, 27 Dec 2026 03:40:24 GMT",
     "pub_date": "Sun, 27 Dec 2026 03:40:24 GMT"
+  },
+  "https://store.steampowered.com/app/4974620/As_Long_As_She_Forgot/": {
+    "curator_id": "9753302",
+    "game_title": "As Long As She Forgot",
+    "title": "[Recomendado] As Long As She Forgot",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4974620/As_Long_As_She_Forgot/",
+    "description": "Terror breve y emotivo con una protagonista de 86 años: memoria, soledad y una casa que inquieta. Dura menos de una hora, pero su sonido y atmósfera dejan huella.",
+    "comments": "https://juegohispano.com/mensaje/resena-as-long-as-she-forgot",
+    "content_hash": "3e5dd9ab77",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4974620-As_Long_As_She_Forgot--3e5dd9ab77",
+    "first_seen": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 15:50:24 GMT"
+  },
+  "https://store.steampowered.com/app/3370870/Berry_Bury_Berry/": {
+    "curator_id": "9753302",
+    "game_title": "Berry Bury Berry",
+    "title": "[Recomendado] Berry Bury Berry",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3370870/Berry_Bury_Berry/",
+    "description": "Incremental en primera persona tan colorido como inquietante: alimenta el agujero, mejora y descubre secretos entre gnomos. Adictivo, peculiar y con 4 finales en menos de 10 horas.",
+    "comments": "https://juegohispano.com/mensaje/resena-berry-bury-berry",
+    "content_hash": "f1d783bee0",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3370870-Berry_Bury_Berry--f1d783bee0",
+    "first_seen": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 15:50:24 GMT"
+  },
+  "https://store.steampowered.com/app/4183130/WERE_ALL_IN/": {
+    "curator_id": "9753302",
+    "game_title": "WERE ALL IN",
+    "title": "[Informativo] WERE ALL IN",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/4183130/WERE_ALL_IN/",
+    "description": "Party game de apuestas hasta 8 jugadores: 40 minijuegos, fichas que se vuelven estrellas y amistades en riesgo. Caótico y divertido, aunque falta un tutorial claro.",
+    "comments": "https://juegohispano.com/mensaje/resena-were-all-in",
+    "content_hash": "df0def91af",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4183130-WERE_ALL_IN--df0def91af",
+    "first_seen": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 15:50:24 GMT"
+  },
+  "https://store.steampowered.com/app/4508450/Death_Dealer/": {
+    "curator_id": "9753302",
+    "game_title": "Death Dealer",
+    "title": "[Recomendado] Death Dealer",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4508450/Death_Dealer/",
+    "description": "Pierdes a las cartas y tus amigos salen a cazarte: terror multijugador hasta 6 con una idea brillante y mucho caos. En acceso anticipado aún tiene fallos, pero la fórmula engancha.",
+    "comments": "https://juegohispano.com/mensaje/resena-death-dealer",
+    "content_hash": "15d1591c8e",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4508450-Death_Dealer--15d1591c8e",
+    "first_seen": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 15:50:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 15:50:24 GMT"
   }
 }
