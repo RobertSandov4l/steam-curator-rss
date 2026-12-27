@@ -3694,5 +3694,47 @@
     "first_seen": "Sun, 27 Dec 2026 00:00:30 GMT",
     "last_updated": "Sun, 27 Dec 2026 00:00:30 GMT",
     "pub_date": "Sun, 27 Dec 2026 00:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/1459800/Fakutori/": {
+    "curator_id": "9753302",
+    "game_title": "Fakutori",
+    "title": "[Recomendado] Fakutori",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1459800/Fakutori/",
+    "description": "Combinar fuego, agua, tierra y aire para automatizar una fábrica es tan relajante como adictivo. Descubrir más de 100 elementos engancha, aunque a veteranos del género puede resultarles fácil.",
+    "comments": "https://juegohispano.com/mensaje/resena-fakutori",
+    "content_hash": "28b66dd93f",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1459800-Fakutori--28b66dd93f",
+    "first_seen": "Sun, 27 Dec 2026 00:10:21 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:10:21 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:10:21 GMT"
+  },
+  "https://store.steampowered.com/app/5532730/Christmas_Toys_Restoration/": {
+    "curator_id": "9753302",
+    "game_title": "Christmas Toys Restoration",
+    "title": "[Recomendado] Christmas Toys Restoration",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5532730/Christmas_Toys_Restoration/",
+    "description": "Restaurar cinco juguetes navideños es una experiencia breve, cálida y muy relajante. Sus controles y ambiente encantan, aunque dura menos de hora y media y presenta algunos fallos menores.",
+    "comments": "https://juegohispano.com/mensaje/resena-christmas-toys-restoration",
+    "content_hash": "e0b26bfaaf",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5532730-Christmas_Toys_Restoration--e0b26bfaaf",
+    "first_seen": "Sun, 27 Dec 2026 00:10:21 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:10:21 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:10:21 GMT"
+  },
+  "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/": {
+    "curator_id": "9753302",
+    "game_title": "Guns of Eschaton",
+    "title": "[Recomendado] Guns of Eschaton",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+    "description": "Un soulslike western en primera persona donde cada bala y punto débil importan. Su arte surrealista y combate táctico lo hacen original y exigente, aunque pide una PC potente y tiene tirones.",
+    "comments": "https://juegohispano.com/mensaje/resena-guns-of-eschaton",
+    "content_hash": "46f6e82a5b",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3734220-Guns_of_Eschaton--46f6e82a5b",
+    "first_seen": "Sun, 27 Dec 2026 00:10:21 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:10:21 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:10:21 GMT"
   }
 }

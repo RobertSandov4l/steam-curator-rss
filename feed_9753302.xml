@@ -5,6 +5,30 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Fakutori</title>
+      <link>https://store.steampowered.com/app/1459800/Fakutori/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1459800-Fakutori--28b66dd93f</guid>
+      <pubDate>Sun, 27 Dec 2026 00:10:21 GMT</pubDate>
+      <description>Combinar fuego, agua, tierra y aire para automatizar una fábrica es tan relajante como adictivo. Descubrir más de 100 elementos engancha, aunque a veteranos del género puede resultarles fácil.</description>
+      <comments>https://juegohispano.com/mensaje/resena-fakutori</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Christmas Toys Restoration</title>
+      <link>https://store.steampowered.com/app/5532730/Christmas_Toys_Restoration/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5532730-Christmas_Toys_Restoration--e0b26bfaaf</guid>
+      <pubDate>Sun, 27 Dec 2026 00:10:21 GMT</pubDate>
+      <description>Restaurar cinco juguetes navideños es una experiencia breve, cálida y muy relajante. Sus controles y ambiente encantan, aunque dura menos de hora y media y presenta algunos fallos menores.</description>
+      <comments>https://juegohispano.com/mensaje/resena-christmas-toys-restoration</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Guns of Eschaton</title>
+      <link>https://store.steampowered.com/app/3734220/Guns_of_Eschaton/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3734220-Guns_of_Eschaton--46f6e82a5b</guid>
+      <pubDate>Sun, 27 Dec 2026 00:10:21 GMT</pubDate>
+      <description>Un soulslike western en primera persona donde cada bala y punto débil importan. Su arte surrealista y combate táctico lo hacen original y exigente, aunque pide una PC potente y tiene tirones.</description>
+      <comments>https://juegohispano.com/mensaje/resena-guns-of-eschaton</comments>
+    </item>
+    <item>
       <title>[Informativo] Ships At Sea</title>
       <link>https://store.steampowered.com/app/1266540/Ships_At_Sea/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1266540-Ships_At_Sea--550e80d236</guid>
@@ -216,30 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
       <description>Aventura 3D de mundo abierto protagonizada por un ratón con mochila mágica en paisajes nórdicos. Destaca por su cooperativo para hasta 4 jugadores, aunque presenta fallos técnicos y de optimización.</description>
       <comments>https://juegohispano.com/mensaje/resena-hela-of-mice-and-magic</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Hope Timbre</title>
-      <link>https://store.steampowered.com/app/2873610/Hope_Timbre/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2873610-Hope_Timbre--be6f826d0d</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Aventura de puzles 3D acogedora y surrealista. Manipula escenarios giratorios en sueños y reúne instrumentos para sanar un mundo roto, con música adaptativa y progresión no lineal.</description>
-      <comments>https://juegohispano.com/mensaje/resena-hope-timbre</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Sucker for Love Crush Landing</title>
-      <link>https://store.steampowered.com/app/3848900/Sucker_for_Love_Crush_Landing/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3848900-Sucker_for_Love_Crush_Landing--03332a8941</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Novela visual de romance y terror cósmico con arte anime noventero dibujado a mano. Alimenta el fuego de un cometa en tu apartamento, lidia con visitas inquietantes y descubre múltiples finales.</description>
-      <comments>https://juegohispano.com/mensaje/resena-sucker-for-love-crush-landing</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Takeover 2</title>
-      <link>https://store.steampowered.com/app/4423270/Takeover_2/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4423270-Takeover_2--c2bf090fcb</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Beat 'em up arcade frenético con combate renovado, combos y sistema de parry. Brilla por su cooperativo local, modos Arcade y Desafío, 2 minijuegos extra y una banda sonora potente.</description>
-      <comments>https://juegohispano.com/mensaje/resena-takeover-2</comments>
     </item>
   </channel>
 </rss>
