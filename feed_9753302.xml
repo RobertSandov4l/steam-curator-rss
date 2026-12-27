@@ -5,6 +5,30 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Ships At Sea</title>
+      <link>https://store.steampowered.com/app/1266540/Ships_At_Sea/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1266540-Ships_At_Sea--550e80d236</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:30 GMT</pubDate>
+      <description>Simulador marítimo ambicioso en Noruega: navegar, pescar, transportar y gestionar tu flota se siente muy bien, aunque su acceso anticipado aún arrastra fallos y contenido pendiente.</description>
+      <comments>https://juegohispano.com/mensaje/resena-ships-at-sea</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Winter Whiskers</title>
+      <link>https://store.steampowered.com/app/4484810/Winter_Whiskers/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4484810-Winter_Whiskers--98fb0afcf7</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:30 GMT</pubDate>
+      <description>Limpiar una aldea nevada se vuelve una aventura breve, cálida y relajante. Ayudar a sus vecinos y ver cómo revive el pueblo engancha; solo echamos en falta más variedad musical.</description>
+      <comments>https://juegohispano.com/mensaje/resena-winter-whiskers</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Poubelle City</title>
+      <link>https://store.steampowered.com/app/3856700/Poubelle_City/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3856700-Poubelle_City--03b59035d3</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:30 GMT</pubDate>
+      <description>Una aventura narrativa corta, bizarra y muy divertida: comedia negra, decisiones absurdas y 12 finales por descubrir. Tiene asperezas técnicas, pero su personalidad y su guion la hacen memorable.</description>
+      <comments>https://juegohispano.com/mensaje/resena-poubelle-city</comments>
+    </item>
+    <item>
       <title>[No recomendado] Soulbound Online</title>
       <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
@@ -216,30 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
       <description>Beat 'em up arcade frenético con combate renovado, combos y sistema de parry. Brilla por su cooperativo local, modos Arcade y Desafío, 2 minijuegos extra y una banda sonora potente.</description>
       <comments>https://juegohispano.com/mensaje/resena-takeover-2</comments>
-    </item>
-    <item>
-      <title>[Informativo] Scream Operator Haunted House Manager</title>
-      <link>https://store.steampowered.com/app/4480080/Scream_Operator_Haunted_House_Manager/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4480080-Scream_Operator_Haunted_House_Manager--01ef161378</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Simulador de gestión de una atracción embrujada con estética pixel art. Controla carros, activa sustos, gestiona la energía y mejora la mansión desde la cabina antes de su estreno en enero de 2027.</description>
-      <comments>https://juegohispano.com/mensaje/resena-scream-operator</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Rita</title>
-      <link>https://store.steampowered.com/app/2984850/Rita/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2984850-Rita--68f70be60f</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Acogedora aventura de puzles de palabras con toques de plataformas y metroidvania. Resuelve crucigramas y anagramas para transformar el entorno mientras disfrutas una historia emotiva y relajante.</description>
-      <comments>https://juegohispano.com/mensaje/resena-rita</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Thronefall</title>
-      <link>https://store.steampowered.com/app/2239150/Thronefall/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2239150-Thronefall--7561d7e0be</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:23 GMT</pubDate>
-      <description>Defensa de torres minimalista con gran claridad visual. Gestiona tu economía de día y comanda tropas a caballo de noche, con modificadores variados y un desafiante modo roguelike infinito.</description>
-      <comments>https://juegohispano.com/mensaje/resena-thronefall</comments>
     </item>
   </channel>
 </rss>

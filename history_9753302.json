@@ -3652,5 +3652,47 @@
     "first_seen": "Sat, 26 Dec 2026 19:00:38 GMT",
     "last_updated": "Sat, 26 Dec 2026 19:00:38 GMT",
     "pub_date": "Sat, 26 Dec 2026 19:00:38 GMT"
+  },
+  "https://store.steampowered.com/app/1266540/Ships_At_Sea/": {
+    "curator_id": "9753302",
+    "game_title": "Ships At Sea",
+    "title": "[Informativo] Ships At Sea",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/1266540/Ships_At_Sea/",
+    "description": "Simulador marítimo ambicioso en Noruega: navegar, pescar, transportar y gestionar tu flota se siente muy bien, aunque su acceso anticipado aún arrastra fallos y contenido pendiente.",
+    "comments": "https://juegohispano.com/mensaje/resena-ships-at-sea",
+    "content_hash": "550e80d236",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1266540-Ships_At_Sea--550e80d236",
+    "first_seen": "Sun, 27 Dec 2026 00:00:30 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:00:30 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/4484810/Winter_Whiskers/": {
+    "curator_id": "9753302",
+    "game_title": "Winter Whiskers",
+    "title": "[Recomendado] Winter Whiskers",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4484810/Winter_Whiskers/",
+    "description": "Limpiar una aldea nevada se vuelve una aventura breve, cálida y relajante. Ayudar a sus vecinos y ver cómo revive el pueblo engancha; solo echamos en falta más variedad musical.",
+    "comments": "https://juegohispano.com/mensaje/resena-winter-whiskers",
+    "content_hash": "98fb0afcf7",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4484810-Winter_Whiskers--98fb0afcf7",
+    "first_seen": "Sun, 27 Dec 2026 00:00:30 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:00:30 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/3856700/Poubelle_City/": {
+    "curator_id": "9753302",
+    "game_title": "Poubelle City",
+    "title": "[Recomendado] Poubelle City",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3856700/Poubelle_City/",
+    "description": "Una aventura narrativa corta, bizarra y muy divertida: comedia negra, decisiones absurdas y 12 finales por descubrir. Tiene asperezas técnicas, pero su personalidad y su guion la hacen memorable.",
+    "comments": "https://juegohispano.com/mensaje/resena-poubelle-city",
+    "content_hash": "03b59035d3",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3856700-Poubelle_City--03b59035d3",
+    "first_seen": "Sun, 27 Dec 2026 00:00:30 GMT",
+    "last_updated": "Sun, 27 Dec 2026 00:00:30 GMT",
+    "pub_date": "Sun, 27 Dec 2026 00:00:30 GMT"
   }
 }
