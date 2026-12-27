@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Pure Pool Pro</title>
+      <link>https://store.steampowered.com/app/3456930/Pure_Pool_Pro/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3456930-Pure_Pool_Pro--803a54995d</guid>
+      <pubDate>Sun, 27 Dec 2026 03:30:27 GMT</pubDate>
+      <description>Simulador de billar con gráficos en 8K nativos, físicas realistas y gran optimización. Destaca por su modo carrera con 20 rivales, multijugador local y en línea, desafíos y buena personalización.</description>
+      <comments>https://juegohispano.com/mensaje/resena-pure-pool-pro</comments>
+    </item>
+    <item>
       <title>[Recomendado] Edenfall Legacy of the First Wardens</title>
       <link>https://store.steampowered.com/app/2249060/Edenfall_Legacy_of_the_First_Wardens/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2249060-Edenfall_Legacy_of_the_First_Wardens--fcef9552bb</guid>
@@ -232,14 +240,6 @@
       <pubDate>Tue, 22 Dec 2026 21:30:40 GMT</pubDate>
       <description>RPG de acción y supervivencia en un planeta helado. Destaca por permitirte absorber ataques enemigos, reclutar aliados jugables, mejorar equipo con cristales y disfrutar su cooperativo loca</description>
       <comments>https://juegohispano.com/mensaje/resena-goldilock-one-the-mists-of-jakaira</comments>
-    </item>
-    <item>
-      <title>[Recomendado] BOXROOM</title>
-      <link>https://store.steampowered.com/app/4335460/BOXROOM/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4335460-BOXROOM--2a4cb54c78</guid>
-      <pubDate>Tue, 22 Dec 2026 21:30:40 GMT</pubDate>
-      <description>Simulador relajante para diseñar tu cuarto gamer y organizar tu biblioteca real de Steam en cajas físicas. Permite iniciar títulos, compartir salas y sumar objetos con el Workshop.</description>
-      <comments>https://juegohispano.com/mensaje/resena-boxroom</comments>
     </item>
   </channel>
 </rss>

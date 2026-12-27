@@ -3848,5 +3848,19 @@
     "first_seen": "Sun, 27 Dec 2026 03:20:22 GMT",
     "last_updated": "Sun, 27 Dec 2026 03:20:22 GMT",
     "pub_date": "Sun, 27 Dec 2026 03:20:22 GMT"
+  },
+  "https://store.steampowered.com/app/3456930/Pure_Pool_Pro/": {
+    "curator_id": "9753302",
+    "game_title": "Pure Pool Pro",
+    "title": "[Recomendado] Pure Pool Pro",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3456930/Pure_Pool_Pro/",
+    "description": "Simulador de billar con gráficos en 8K nativos, físicas realistas y gran optimización. Destaca por su modo carrera con 20 rivales, multijugador local y en línea, desafíos y buena personalización.",
+    "comments": "https://juegohispano.com/mensaje/resena-pure-pool-pro",
+    "content_hash": "803a54995d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3456930-Pure_Pool_Pro--803a54995d",
+    "first_seen": "Sun, 27 Dec 2026 03:30:27 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:30:27 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:30:27 GMT"
   }
 }
