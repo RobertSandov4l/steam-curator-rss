@@ -4086,5 +4086,61 @@
     "first_seen": "Sun, 27 Dec 2026 16:30:29 GMT",
     "last_updated": "Sun, 27 Dec 2026 16:30:29 GMT",
     "pub_date": "Sun, 27 Dec 2026 16:30:29 GMT"
+  },
+  "https://store.steampowered.com/app/3764290/ReBurn_The_Bonfire_of_Taiwan/": {
+    "curator_id": "9753302",
+    "game_title": "ReBurn The Bonfire of Taiwan",
+    "title": "[Recomendado] ReBurn The Bonfire of Taiwan",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3764290/ReBurn_The_Bonfire_of_Taiwan/",
+    "description": "Novela visual que adapta un drama taiwanés de más de 300 episodios: rivalidad familiar, romance y duelos de evidencias. Nostalgia para fans y accesible para nuevos.",
+    "comments": "https://juegohispano.com/mensaje/resena-reburn-the-bonfire-of-taiwan",
+    "content_hash": "e8297e41a1",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3764290-ReBurn_The_Bonfire_of_Taiwan--e8297e41a1",
+    "first_seen": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:50:22 GMT"
+  },
+  "https://store.steampowered.com/app/2710920/Aeterna_Lucis/": {
+    "curator_id": "9753302",
+    "game_title": "Aeterna Lucis",
+    "title": "[Recomendado] Aeterna Lucis",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2710920/Aeterna_Lucis/",
+    "description": "Metroidvania español dibujado a mano: la Reina de la Luz contra el Caos, combate fluido y exploración recompensada. Engancha por completo, pese a cinemáticas sencillas.",
+    "comments": "https://juegohispano.com/mensaje/resena-aeterna-lucis",
+    "content_hash": "7fd34df955",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2710920-Aeterna_Lucis--7fd34df955",
+    "first_seen": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:50:22 GMT"
+  },
+  "https://store.steampowered.com/app/4339280/ShipShaper/": {
+    "curator_id": "9753302",
+    "game_title": "ShipShaper",
+    "title": "[Recomendado] ShipShaper",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4339280/ShipShaper/",
+    "description": "Sandbox naval en acceso anticipado: diseña tu barco desde cero y navega un océano enorme. Creatividad, arte impecable y comunidad activa, sin tutoriales que te lleven de la mano.",
+    "comments": "https://juegohispano.com/mensaje/resena-shipshaper",
+    "content_hash": "319d790e54",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4339280-ShipShaper--319d790e54",
+    "first_seen": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:50:22 GMT"
+  },
+  "https://store.steampowered.com/app/1282410/Hard_West_2/": {
+    "curator_id": "9753302",
+    "game_title": "Hard West 2",
+    "title": "[Recomendado] Hard West 2",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1282410/Hard_West_2/",
+    "description": "Táctico por turnos en un oeste sobrenatural: forajidos, humor negro y venganza contra el Tren Fantasma. Muy bien diseñado, aunque la versión de consola trae fallos de audio y menús.",
+    "comments": "https://juegohispano.com/mensaje/resena-hard-west-2-xbox",
+    "content_hash": "d86a57b63b",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1282410-Hard_West_2--d86a57b63b",
+    "first_seen": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "last_updated": "Sun, 27 Dec 2026 16:50:22 GMT",
+    "pub_date": "Sun, 27 Dec 2026 16:50:22 GMT"
   }
 }
