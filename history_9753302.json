@@ -4408,5 +4408,61 @@
     "first_seen": "Sun, 27 Dec 2026 22:40:23 GMT",
     "last_updated": "Sun, 27 Dec 2026 22:40:23 GMT",
     "pub_date": "Sun, 27 Dec 2026 22:40:23 GMT"
+  },
+  "https://store.steampowered.com/app/2487190/Main_Sequence/": {
+    "curator_id": "9753302",
+    "game_title": "Main Sequence",
+    "title": "[Recomendado] Main Sequence",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2487190/Main_Sequence/",
+    "description": "Diseña naves, construye estaciones y automatiza minería espacial en primera persona. Adictivo y gratificante, con tutorial que lleva de la mano al principiante.",
+    "comments": "https://juegohispano.com/mensaje/resena-main-sequence",
+    "content_hash": "d098d0fe7f",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2487190-Main_Sequence--d098d0fe7f",
+    "first_seen": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 23:10:24 GMT"
+  },
+  "https://store.steampowered.com/app/5044240/InkQuest_Text_Game_Engine/": {
+    "curator_id": "9753302",
+    "game_title": "InkQuest Text Game Engine",
+    "title": "[Recomendado] InkQuest Text Game Engine",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/5044240/InkQuest_Text_Game_Engine/",
+    "description": "Motor para crear aventuras de texto sin programar: mapas, menús simples y arte ASCII. Excepcional para aprender ficción interactiva; sin sonido y con fallos menores.",
+    "comments": "https://juegohispano.com/mensaje/resena-inkquest-text-game-engine",
+    "content_hash": "089a25abf1",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5044240-InkQuest_Text_Game_Engine--089a25abf1",
+    "first_seen": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 23:10:24 GMT"
+  },
+  "https://store.steampowered.com/app/2959770/Duck_Side_of_the_Moon/": {
+    "curator_id": "9753302",
+    "game_title": "Duck Side of the Moon",
+    "title": "[Recomendado] Duck Side of the Moon",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2959770/Duck_Side_of_the_Moon/",
+    "description": "Un pato astronauta explora planetas en un collectathon cozy sin enemigos: baja gravedad, favores a aldeanos roca y botón de cuac. Tierno y relajante.",
+    "comments": "https://juegohispano.com/mensaje/resena-duck-side-of-the-moon",
+    "content_hash": "08dabbbfc1",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2959770-Duck_Side_of_the_Moon--08dabbbfc1",
+    "first_seen": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 23:10:24 GMT"
+  },
+  "https://store.steampowered.com/app/5387220/Derelict_Division_LLC/": {
+    "curator_id": "9753302",
+    "game_title": "Derelict Division LLC",
+    "title": "[Informativo] Derelict Division LLC",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5387220/Derelict_Division_LLC/",
+    "description": "Desguazar naves en gravedad cero con amigos: láser, electroimán y cargas de demolición. Prealfa con enorme potencial, animaciones toscas e iluminación por pulir.",
+    "comments": "https://juegohispano.com/mensaje/resena-derelict-division-llc",
+    "content_hash": "392c519d49",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5387220-Derelict_Division_LLC--392c519d49",
+    "first_seen": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 23:10:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 23:10:24 GMT"
   }
 }
