@@ -3862,5 +3862,61 @@
     "first_seen": "Sun, 27 Dec 2026 03:30:27 GMT",
     "last_updated": "Sun, 27 Dec 2026 03:30:27 GMT",
     "pub_date": "Sun, 27 Dec 2026 03:30:27 GMT"
+  },
+  "https://store.steampowered.com/app/1085040/Raider_Kid_and_the_Ruby_Chest/": {
+    "curator_id": "9753302",
+    "game_title": "Raider Kid and the Ruby Chest",
+    "title": "[Recomendado] Raider Kid and the Ruby Chest",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1085040/Raider_Kid_and_the_Ruby_Chest/",
+    "description": "Microvania pixel art con alma de Game Boy Color, ágil, corto y lleno de secretos. Sus pasillos ocultos no siempre se leen bien, pero es una carta de amor retro.",
+    "comments": "https://juegohispano.com/mensaje/resena-raider-kid-and-the-ruby-chest",
+    "content_hash": "978d34183b",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1085040-Raider_Kid_and_the_Ruby_Chest--978d34183b",
+    "first_seen": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:40:24 GMT"
+  },
+  "https://store.steampowered.com/app/2600820/The_Journey_Home/": {
+    "curator_id": "9753302",
+    "game_title": "The Journey Home",
+    "title": "[Recomendado] The Journey Home",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2600820/The_Journey_Home/",
+    "description": "Una aventura surrealista y emocional sobre volver a casa, con arte y sonido preciosos y mecánicas variadas. Dura menos de tres horas y la física de saltos puede frustrar.",
+    "comments": "https://juegohispano.com/mensaje/resena-the-journey-home",
+    "content_hash": "599955fe48",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2600820-The_Journey_Home--599955fe48",
+    "first_seen": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:40:24 GMT"
+  },
+  "https://store.steampowered.com/app/3749760/Sushi_On_Wheels/": {
+    "curator_id": "9753302",
+    "game_title": "Sushi On Wheels",
+    "title": "[Recomendado] Sushi On Wheels",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3749760/Sushi_On_Wheels/",
+    "description": "Cocinar sushi, atender clientes y recorrer pueblos en tu camión es sencillo y con mucho encanto. Algunas tareas se repiten y quedan detalles por pulir, pero relaja.",
+    "comments": "https://juegohispano.com/mensaje/resena-sushi-on-wheels",
+    "content_hash": "1b4b6315f9",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3749760-Sushi_On_Wheels--1b4b6315f9",
+    "first_seen": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:40:24 GMT"
+  },
+  "https://store.steampowered.com/app/2402630/Egypt_Frontiers/": {
+    "curator_id": "9753302",
+    "game_title": "Egypt Frontiers",
+    "title": "[Recomendado] Egypt Frontiers",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/2402630/Egypt_Frontiers/",
+    "description": "Construir tumbas y templos en el antiguo Egipto es sencillo, histórico y rinde muy bien en PC y Steam Deck. Su gráfico y el apuntado para asignar obreros necesitan pulido.",
+    "comments": "https://juegohispano.com/mensaje/resena-egypt-frontiers",
+    "content_hash": "74be829a27",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2402630-Egypt_Frontiers--74be829a27",
+    "first_seen": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "last_updated": "Sun, 27 Dec 2026 03:40:24 GMT",
+    "pub_date": "Sun, 27 Dec 2026 03:40:24 GMT"
   }
 }
