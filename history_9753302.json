@@ -4464,5 +4464,33 @@
     "first_seen": "Sun, 27 Dec 2026 23:10:24 GMT",
     "last_updated": "Sun, 27 Dec 2026 23:10:24 GMT",
     "pub_date": "Sun, 27 Dec 2026 23:10:24 GMT"
+  },
+  "https://store.steampowered.com/app/1967630/Survival_Fountain_of_Youth/": {
+    "curator_id": "9753302",
+    "game_title": "Survival Fountain of Youth",
+    "title": "[Recomendado] Survival Fountain of Youth",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/1967630/Survival_Fountain_of_Youth/",
+    "description": "Supervivencia de náufrago en el Caribe del siglo XVI: explorar, cartografiar, craftear y buscar la Fuente de la Juventud. Travesía inmersiva, dura al inicio y muy completa.",
+    "comments": "https://juegohispano.com/mensaje/resena-survival-fountain-of-youth",
+    "content_hash": "5214b5708f",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-1967630-Survival_Fountain_of_Youth--5214b5708f",
+    "first_seen": "Mon, 28 Dec 2026 19:10:26 GMT",
+    "last_updated": "Mon, 28 Dec 2026 19:10:26 GMT",
+    "pub_date": "Mon, 28 Dec 2026 19:10:26 GMT"
+  },
+  "https://store.steampowered.com/app/3872430/SCP_Project_Pneuma/": {
+    "curator_id": "9753302",
+    "game_title": "SCP Project Pneuma",
+    "title": "[Recomendado] SCP Project Pneuma",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3872430/SCP_Project_Pneuma/",
+    "description": "Terror y supervivencia en una Fundación SCP caída: explorar, investigar y sobrevivir sin pelear con todo. Buena idea en acceso anticipado, aún por pulir y sin español.",
+    "comments": "https://juegohispano.com/mensaje/resena-scp-project-pneuma",
+    "content_hash": "c2f4621568",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3872430-SCP_Project_Pneuma--c2f4621568",
+    "first_seen": "Mon, 28 Dec 2026 19:10:26 GMT",
+    "last_updated": "Mon, 28 Dec 2026 19:10:26 GMT",
+    "pub_date": "Mon, 28 Dec 2026 19:10:26 GMT"
   }
 }

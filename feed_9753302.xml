@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Survival Fountain of Youth</title>
+      <link>https://store.steampowered.com/app/1967630/Survival_Fountain_of_Youth/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1967630-Survival_Fountain_of_Youth--5214b5708f</guid>
+      <pubDate>Mon, 28 Dec 2026 19:10:26 GMT</pubDate>
+      <description>Supervivencia de náufrago en el Caribe del siglo XVI: explorar, cartografiar, craftear y buscar la Fuente de la Juventud. Travesía inmersiva, dura al inicio y muy completa.</description>
+      <comments>https://juegohispano.com/mensaje/resena-survival-fountain-of-youth</comments>
+    </item>
+    <item>
+      <title>[Recomendado] SCP Project Pneuma</title>
+      <link>https://store.steampowered.com/app/3872430/SCP_Project_Pneuma/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3872430-SCP_Project_Pneuma--c2f4621568</guid>
+      <pubDate>Mon, 28 Dec 2026 19:10:26 GMT</pubDate>
+      <description>Terror y supervivencia en una Fundación SCP caída: explorar, investigar y sobrevivir sin pelear con todo. Buena idea en acceso anticipado, aún por pulir y sin español.</description>
+      <comments>https://juegohispano.com/mensaje/resena-scp-project-pneuma</comments>
+    </item>
+    <item>
       <title>[Recomendado] Main Sequence</title>
       <link>https://store.steampowered.com/app/2487190/Main_Sequence/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2487190-Main_Sequence--d098d0fe7f</guid>
@@ -227,22 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 16:30:29 GMT</pubDate>
       <description>Constructor de mazos roguelite cooperativo con héroes, sinergias y combates claros donde ves la intención enemiga. Muy entretenido; solo le falta traducción al español.</description>
       <comments>https://juegohispano.com/mensaje/resena-forsaken-land</comments>
-    </item>
-    <item>
-      <title>[No recomendado] Sound System</title>
-      <link>https://store.steampowered.com/app/4242730/Sound_System/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4242730-Sound_System--4e7402d7cb</guid>
-      <pubDate>Sun, 27 Dec 2026 16:30:29 GMT</pubDate>
-      <description>Ritmo rock en acceso anticipado con controles raros, retraso, desincronización e interfaz confusa. En su estado actual no lo recomendamos, ni en oferta.</description>
-      <comments>https://juegohispano.com/mensaje/resena-sound-system</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Drawquarium</title>
-      <link>https://store.steampowered.com/app/4045480/Drawquarium/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4045480-Drawquarium--1396e13c8d</guid>
-      <pubDate>Sun, 27 Dec 2026 16:30:29 GMT</pubDate>
-      <description>Dibuja peces, plantas y hasta la comida, y mira cómo cobran vida en tu acuario. Sandbox relajante, creativo y muy bien optimizado, con libertad casi infinita.</description>
-      <comments>https://juegohispano.com/mensaje/resena-drawquarium</comments>
     </item>
   </channel>
 </rss>
