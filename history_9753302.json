@@ -4520,5 +4520,19 @@
     "first_seen": "Mon, 28 Dec 2026 21:00:30 GMT",
     "last_updated": "Mon, 28 Dec 2026 21:00:30 GMT",
     "pub_date": "Mon, 28 Dec 2026 21:00:30 GMT"
+  },
+  "https://store.steampowered.com/app/2637940/Used_Cars_Simulator/": {
+    "curator_id": "9753302",
+    "game_title": "Used Cars Simulator",
+    "title": "[No recomendado] Used Cars Simulator",
+    "verdict": "No recomendado",
+    "link": "https://store.steampowered.com/app/2637940/Used_Cars_Simulator/",
+    "description": "Comprar, restaurar y revender coches usados es divertido y personalizable, pero controles, físicas y errores gráficos arruinan parte de la experiencia.",
+    "comments": "https://juegohispano.com/mensaje/resena-used-cars-simulator",
+    "content_hash": "d70bec80e7",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-2637940-Used_Cars_Simulator--d70bec80e7",
+    "first_seen": "Mon, 28 Dec 2026 23:30:42 GMT",
+    "last_updated": "Mon, 28 Dec 2026 23:30:42 GMT",
+    "pub_date": "Mon, 28 Dec 2026 23:30:42 GMT"
   }
 }

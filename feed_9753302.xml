@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[No recomendado] Used Cars Simulator</title>
+      <link>https://store.steampowered.com/app/2637940/Used_Cars_Simulator/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2637940-Used_Cars_Simulator--d70bec80e7</guid>
+      <pubDate>Mon, 28 Dec 2026 23:30:42 GMT</pubDate>
+      <description>Comprar, restaurar y revender coches usados es divertido y personalizable, pero controles, físicas y errores gráficos arruinan parte de la experiencia.</description>
+      <comments>https://juegohispano.com/mensaje/resena-used-cars-simulator</comments>
+    </item>
+    <item>
       <title>[Recomendado] ENDLESS Legend 2</title>
       <link>https://store.steampowered.com/app/3407390/ENDLESS_Legend_2/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3407390-ENDLESS_Legend_2--bc6e42341f</guid>
@@ -235,14 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 16:50:22 GMT</pubDate>
       <description>Novela visual que adapta un drama taiwanés de más de 300 episodios: rivalidad familiar, romance y duelos de evidencias. Nostalgia para fans y accesible para nuevos.</description>
       <comments>https://juegohispano.com/mensaje/resena-reburn-the-bonfire-of-taiwan</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Aeterna Lucis</title>
-      <link>https://store.steampowered.com/app/2710920/Aeterna_Lucis/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2710920-Aeterna_Lucis--7fd34df955</guid>
-      <pubDate>Sun, 27 Dec 2026 16:50:22 GMT</pubDate>
-      <description>Metroidvania español dibujado a mano: la Reina de la Luz contra el Caos, combate fluido y exploración recompensada. Engancha por completo, pese a cinemáticas sencillas.</description>
-      <comments>https://juegohispano.com/mensaje/resena-aeterna-lucis</comments>
     </item>
   </channel>
 </rss>
