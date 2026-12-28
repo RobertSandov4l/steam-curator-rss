@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[No recomendado] Soulbound Online</title>
+      <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
+      <pubDate>Sat, 26 Dec 2026 16:50:21 GMT</pubDate>
+      <description>MMORPG roguelite bonito y con mucho contenido, pero su mundo se siente vacío por la falta de jugadores y arrastra problemas de rendimiento y cierres. Hoy no lo recomendamos.</description>
+      <comments>https://juegohispano.com/mensaje/resena-soulbound-online</comments>
+    </item>
+    <item>
       <title>[Recomendado] Survival Fountain of Youth</title>
       <link>https://store.steampowered.com/app/1967630/Survival_Fountain_of_Youth/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1967630-Survival_Fountain_of_Youth--5214b5708f</guid>
@@ -235,14 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 16:50:22 GMT</pubDate>
       <description>Táctico por turnos en un oeste sobrenatural: forajidos, humor negro y venganza contra el Tren Fantasma. Muy bien diseñado, aunque la versión de consola trae fallos de audio y menús.</description>
       <comments>https://juegohispano.com/mensaje/resena-hard-west-2-xbox</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Forsaken Lands</title>
-      <link>https://store.steampowered.com/app/2464640/Forsaken_Lands/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2464640-Forsaken_Lands--5ae8cd6899</guid>
-      <pubDate>Sun, 27 Dec 2026 16:30:29 GMT</pubDate>
-      <description>Constructor de mazos roguelite cooperativo con héroes, sinergias y combates claros donde ves la intención enemiga. Muy entretenido; solo le falta traducción al español.</description>
-      <comments>https://juegohispano.com/mensaje/resena-forsaken-land</comments>
     </item>
   </channel>
 </rss>
