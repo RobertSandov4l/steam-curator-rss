@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Tricky Madness</title>
+      <link>https://store.steampowered.com/app/2743850/Tricky_Madness/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2743850-Tricky_Madness--98d81d4b11</guid>
+      <pubDate>Mon, 28 Dec 2026 20:40:22 GMT</pubDate>
+      <description>Snowboard arcade con piruetas, mapas irreales y nostalgia noventera. Velocidad, turbo y acrobacias en acceso anticipado.</description>
+      <comments>https://juegohispano.com/mensaje/resena-tricky-madness</comments>
+    </item>
+    <item>
       <title>[No recomendado] Soulbound Online</title>
       <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
@@ -235,14 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 16:50:22 GMT</pubDate>
       <description>Sandbox naval en acceso anticipado: diseña tu barco desde cero y navega un océano enorme. Creatividad, arte impecable y comunidad activa, sin tutoriales que te lleven de la mano.</description>
       <comments>https://juegohispano.com/mensaje/resena-shipshaper</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Hard West 2</title>
-      <link>https://store.steampowered.com/app/1282410/Hard_West_2/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-1282410-Hard_West_2--d86a57b63b</guid>
-      <pubDate>Sun, 27 Dec 2026 16:50:22 GMT</pubDate>
-      <description>Táctico por turnos en un oeste sobrenatural: forajidos, humor negro y venganza contra el Tren Fantasma. Muy bien diseñado, aunque la versión de consola trae fallos de audio y menús.</description>
-      <comments>https://juegohispano.com/mensaje/resena-hard-west-2-xbox</comments>
     </item>
   </channel>
 </rss>
