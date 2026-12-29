@@ -4604,5 +4604,33 @@
     "first_seen": "Tue, 29 Dec 2026 01:00:32 GMT",
     "last_updated": "Tue, 29 Dec 2026 01:00:32 GMT",
     "pub_date": "Tue, 29 Dec 2026 01:00:32 GMT"
+  },
+  "https://store.steampowered.com/app/4964860/Eggscape/": {
+    "curator_id": "9753302",
+    "game_title": "Eggscape",
+    "title": "[No recomendado] Eggscape",
+    "verdict": "No recomendado",
+    "link": "https://store.steampowered.com/app/4964860/Eggscape/",
+    "description": "Party brawler multijugador hasta seis huevos con quince armas y arenas caóticas, premisa divertida con potencial entre amigos, aunque fallos de movimiento e interacción lo dejan poco pulido hoy.",
+    "comments": "https://juegohispano.com/mensaje/resena-de-eggscape",
+    "content_hash": "5fe39fd970",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4964860-Eggscape--5fe39fd970",
+    "first_seen": "Tue, 29 Dec 2026 01:20:21 GMT",
+    "last_updated": "Tue, 29 Dec 2026 01:20:21 GMT",
+    "pub_date": "Tue, 29 Dec 2026 01:20:21 GMT"
+  },
+  "https://store.steampowered.com/app/4133210/Dung_Ho/": {
+    "curator_id": "9753302",
+    "game_title": "Dung Ho",
+    "title": "[Recomendado] Dung Ho",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4133210/Dung_Ho/",
+    "description": "Cooperativo de físicas hasta seis jugadores rodando una bola por África, arte limpio y colorido, control fluido y caos divertido en grupo, aunque en solitario exige paciencia y precisión constante.",
+    "comments": "https://juegohispano.com/mensaje/resena-de-dung-ho-rodando-hacia-la-gloria",
+    "content_hash": "c83458b8a7",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4133210-Dung_Ho--c83458b8a7",
+    "first_seen": "Tue, 29 Dec 2026 01:20:21 GMT",
+    "last_updated": "Tue, 29 Dec 2026 01:20:21 GMT",
+    "pub_date": "Tue, 29 Dec 2026 01:20:21 GMT"
   }
 }

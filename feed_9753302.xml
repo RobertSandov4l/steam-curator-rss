@@ -5,6 +5,22 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[No recomendado] Eggscape</title>
+      <link>https://store.steampowered.com/app/4964860/Eggscape/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4964860-Eggscape--5fe39fd970</guid>
+      <pubDate>Tue, 29 Dec 2026 01:20:21 GMT</pubDate>
+      <description>Party brawler multijugador hasta seis huevos con quince armas y arenas caóticas, premisa divertida con potencial entre amigos, aunque fallos de movimiento e interacción lo dejan poco pulido hoy.</description>
+      <comments>https://juegohispano.com/mensaje/resena-de-eggscape</comments>
+    </item>
+    <item>
+      <title>[Recomendado] Dung Ho</title>
+      <link>https://store.steampowered.com/app/4133210/Dung_Ho/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4133210-Dung_Ho--c83458b8a7</guid>
+      <pubDate>Tue, 29 Dec 2026 01:20:21 GMT</pubDate>
+      <description>Cooperativo de físicas hasta seis jugadores rodando una bola por África, arte limpio y colorido, control fluido y caos divertido en grupo, aunque en solitario exige paciencia y precisión constante.</description>
+      <comments>https://juegohispano.com/mensaje/resena-de-dung-ho-rodando-hacia-la-gloria</comments>
+    </item>
+    <item>
       <title>[No recomendado] Soulbound Online</title>
       <link>https://store.steampowered.com/app/4369490/Soulbound_Online/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4369490-Soulbound_Online--bfe4cb6ce5</guid>
@@ -227,22 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
       <description>Tower defense napoleónico contra hordas monstruosas: cartas de condiciones e ideas propias, pero poca variedad de enemigos y partidas repetitivas. Para fans del género.</description>
       <comments>https://juegohispano.com/mensaje/resena-la-muraille-1806</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Hell Maiden</title>
-      <link>https://store.steampowered.com/app/3372060/Hell_Maiden/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3372060-Hell_Maiden--7ab56ee2d2</guid>
-      <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
-      <description>Dante baja al infierno en este roguelite de hordas con mazos de cartas: exigente, con jefes duros, pixel art precioso y banda sonora gótica. En acceso anticipado, sabe a poco.</description>
-      <comments>https://juegohispano.com/mensaje/resena-hell-maiden</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Thief The Dark Project Remastered</title>
-      <link>https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4200960-Thief_The_Dark_Project_Remastered--09829417ef</guid>
-      <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
-      <description>Garrett vuelve: remasterización espectacular del clásico de sigilo, con Thief Gold, campaña nueva y 4K a 120 fps. Respeto total por la obra original; lo tuyo es mío.</description>
-      <comments>https://juegohispano.com/mensaje/resena-thief-the-dark-project-remastered</comments>
     </item>
   </channel>
 </rss>
