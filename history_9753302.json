@@ -4548,5 +4548,61 @@
     "first_seen": "Tue, 29 Dec 2026 00:50:24 GMT",
     "last_updated": "Tue, 29 Dec 2026 00:50:24 GMT",
     "pub_date": "Tue, 29 Dec 2026 00:50:24 GMT"
+  },
+  "https://store.steampowered.com/app/4362480/Castle_Away/": {
+    "curator_id": "9753302",
+    "game_title": "Castle Away",
+    "title": "[Informativo] Castle Away",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/4362480/Castle_Away/",
+    "description": "Autobattler roguelite de castillo flotante con arte hecho a mano cautivador, sinergias estratégicas y cada intento distinto, aunque combate pasivo limita ajustar estrategia en tiempo real.",
+    "comments": "https://juegohispano.com/mensaje/resena-de-castle-away-crea-tu-fortaleza-flotante",
+    "content_hash": "1ccebbb79d",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4362480-Castle_Away--1ccebbb79d",
+    "first_seen": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "last_updated": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "pub_date": "Tue, 29 Dec 2026 01:00:32 GMT"
+  },
+  "https://store.steampowered.com/app/903930/Brigador_Killers/": {
+    "curator_id": "9753302",
+    "game_title": "Brigador Killers",
+    "title": "[Recomendado] Brigador Killers",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/903930/Brigador_Killers/",
+    "description": "Acción isométrica táctica cyberpunk de insurgencia y venganza contra el poder corporativo, personalización profunda, combate intenso y gran trasfondo, aunque balance y contexto pueden confundir.",
+    "comments": "https://juegohispano.com/mensaje/brigador-killers-resena-early-access",
+    "content_hash": "99d2199634",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-903930-Brigador_Killers--99d2199634",
+    "first_seen": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "last_updated": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "pub_date": "Tue, 29 Dec 2026 01:00:32 GMT"
+  },
+  "https://store.steampowered.com/app/4815990/Babo_Luda_adventure/": {
+    "curator_id": "9753302",
+    "game_title": "Babo Luda adventure",
+    "title": "[Recomendado] Babo Luda adventure",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/4815990/Babo_Luda_adventure/",
+    "description": "Plataformas 3D absurdo y divertido, humor caricaturesco, arte cuidado y personajes carismáticos, aunque hitbox rara complica ataques.",
+    "comments": "https://juegohispano.com/mensaje/resena-babo-luda-adventure-una-caricatura-dosmilera-hecha-videojuego",
+    "content_hash": "c4b32efc11",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-4815990-Babo_Luda_adventure--c4b32efc11",
+    "first_seen": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "last_updated": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "pub_date": "Tue, 29 Dec 2026 01:00:32 GMT"
+  },
+  "https://store.steampowered.com/app/3181660/ASTHENIA/": {
+    "curator_id": "9753302",
+    "game_title": "ASTHENIA",
+    "title": "[Informativo] ASTHENIA",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/3181660/ASTHENIA/",
+    "description": "Fantasía oscura lúgubre y desolada, atmósfera potente e identidad visual única, aunque combate y niveles laberínticos necesitan mejorar.",
+    "comments": "https://juegohispano.com/mensaje/impresiones-de-asthenia-una-atmosfera-lugubre-y-desolada",
+    "content_hash": "8bb0d4a9c5",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3181660-ASTHENIA--8bb0d4a9c5",
+    "first_seen": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "last_updated": "Tue, 29 Dec 2026 01:00:32 GMT",
+    "pub_date": "Tue, 29 Dec 2026 01:00:32 GMT"
   }
 }
