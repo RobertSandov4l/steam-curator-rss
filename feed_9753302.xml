@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] BioEden</title>
+      <link>https://store.steampowered.com/app/3265840/BioEden/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3265840-BioEden--488ab7d855</guid>
+      <pubDate>Tue, 29 Dec 2026 00:50:24 GMT</pubDate>
+      <description>Estrategia relajante solarpunk para restaurar un planeta, gestionar especies extintas y sanar sin presión ni Game Over.</description>
+      <comments>https://juegohispano.com/mensaje/resena-de-bioeden-estrategia-relajante-y-ecologia-solarpunk</comments>
+    </item>
+    <item>
       <title>[No recomendado] Used Cars Simulator</title>
       <link>https://store.steampowered.com/app/2637940/Used_Cars_Simulator/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2637940-Used_Cars_Simulator--d70bec80e7</guid>
@@ -235,14 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
       <description>Eres el espantapájaros: defiende la cosecha de oleadas de plagas y criaturas en este roguelite agrícola con defensa de torres. Bucle adictivo y pixel art bonito, solo o en cooperativo.</description>
       <comments>https://juegohispano.com/mensaje/resena-tattie-bogle</comments>
-    </item>
-    <item>
-      <title>[Recomendado] ReBurn The Bonfire of Taiwan</title>
-      <link>https://store.steampowered.com/app/3764290/ReBurn_The_Bonfire_of_Taiwan/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-3764290-ReBurn_The_Bonfire_of_Taiwan--e8297e41a1</guid>
-      <pubDate>Sun, 27 Dec 2026 16:50:22 GMT</pubDate>
-      <description>Novela visual que adapta un drama taiwanés de más de 300 episodios: rivalidad familiar, romance y duelos de evidencias. Nostalgia para fans y accesible para nuevos.</description>
-      <comments>https://juegohispano.com/mensaje/resena-reburn-the-bonfire-of-taiwan</comments>
     </item>
   </channel>
 </rss>

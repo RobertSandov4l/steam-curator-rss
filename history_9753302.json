@@ -4534,5 +4534,19 @@
     "first_seen": "Mon, 28 Dec 2026 23:30:42 GMT",
     "last_updated": "Mon, 28 Dec 2026 23:30:42 GMT",
     "pub_date": "Mon, 28 Dec 2026 23:30:42 GMT"
+  },
+  "https://store.steampowered.com/app/3265840/BioEden/": {
+    "curator_id": "9753302",
+    "game_title": "BioEden",
+    "title": "[Recomendado] BioEden",
+    "verdict": "Recomendado",
+    "link": "https://store.steampowered.com/app/3265840/BioEden/",
+    "description": "Estrategia relajante solarpunk para restaurar un planeta, gestionar especies extintas y sanar sin presión ni Game Over.",
+    "comments": "https://juegohispano.com/mensaje/resena-de-bioeden-estrategia-relajante-y-ecologia-solarpunk",
+    "content_hash": "488ab7d855",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-3265840-BioEden--488ab7d855",
+    "first_seen": "Tue, 29 Dec 2026 00:50:24 GMT",
+    "last_updated": "Tue, 29 Dec 2026 00:50:24 GMT",
+    "pub_date": "Tue, 29 Dec 2026 00:50:24 GMT"
   }
 }
