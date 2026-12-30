@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Informativo] Mech Reign</title>
+      <link>https://store.steampowered.com/app/5136060/Mech_Reign/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5136060-Mech_Reign--96dc2507ca</guid>
+      <pubDate>Wed, 30 Dec 2026 23:20:23 GMT</pubDate>
+      <description>Combates automáticos y progresión incremental con un árbol tecnológico amplio y batallas en cuadrícula 3x3. Requiere pulir balance, traducción al español y textos en ruso.</description>
+      <comments>https://juegohispano.com/mensaje/resena-mech-reign</comments>
+    </item>
+    <item>
       <title>[Recomendado] Lucky Luke The Lonesome Cowboy Collection</title>
       <link>https://store.steampowered.com/app/4934830/Lucky_Luke_The_Lonesome_Cowboy_Collection/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4934830-Lucky_Luke_The_Lonesome_Cowboy_Collection--14d7d42f16</guid>
@@ -235,14 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
       <description>Reconstruye zonas devastadas con maquinaria pesada, solo o con tres amigos: simulación realista y laboriosa, controles complejos al inicio y mundo que se siente vivo.</description>
       <comments>https://juegohispano.com/mensaje/resena-roadcraft</comments>
-    </item>
-    <item>
-      <title>[Recomendado] Undusted Cartas del pasado</title>
-      <link>https://store.steampowered.com/app/2891020/Undusted_Cartas_del_pasado/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-2891020-Undusted_Cartas_del_pasado--903680345f</guid>
-      <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
-      <description>Limpiar objetos olvidados y restaurar recuerdos familiares: experiencia breve, relajante y emotiva, con piano melancólico. Precio algo elevado; mejor en oferta.</description>
-      <comments>https://juegohispano.com/mensaje/resena-undusted-cartas-del-pasado</comments>
     </item>
   </channel>
 </rss>

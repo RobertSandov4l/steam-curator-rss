@@ -4646,5 +4646,19 @@
     "first_seen": "Wed, 30 Dec 2026 20:00:29 GMT",
     "last_updated": "Wed, 30 Dec 2026 20:00:29 GMT",
     "pub_date": "Wed, 30 Dec 2026 20:00:29 GMT"
+  },
+  "https://store.steampowered.com/app/5136060/Mech_Reign/": {
+    "curator_id": "9753302",
+    "game_title": "Mech Reign",
+    "title": "[Informativo] Mech Reign",
+    "verdict": "Informativo",
+    "link": "https://store.steampowered.com/app/5136060/Mech_Reign/",
+    "description": "Combates automáticos y progresión incremental con un árbol tecnológico amplio y batallas en cuadrícula 3x3. Requiere pulir balance, traducción al español y textos en ruso.",
+    "comments": "https://juegohispano.com/mensaje/resena-mech-reign",
+    "content_hash": "96dc2507ca",
+    "guid": "steam-curator-9753302-https-store-steampowered-com-app-5136060-Mech_Reign--96dc2507ca",
+    "first_seen": "Wed, 30 Dec 2026 23:20:23 GMT",
+    "last_updated": "Wed, 30 Dec 2026 23:20:23 GMT",
+    "pub_date": "Wed, 30 Dec 2026 23:20:23 GMT"
   }
 }
