@@ -5,6 +5,14 @@
     <link>https://store.steampowered.com/curator/9753302/</link>
     <description>Feed RSS individual para el mentor de Steam 9753302.</description>
     <item>
+      <title>[Recomendado] Lucky Luke The Lonesome Cowboy Collection</title>
+      <link>https://store.steampowered.com/app/4934830/Lucky_Luke_The_Lonesome_Cowboy_Collection/</link>
+      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4934830-Lucky_Luke_The_Lonesome_Cowboy_Collection--14d7d42f16</guid>
+      <pubDate>Wed, 30 Dec 2026 20:00:29 GMT</pubDate>
+      <description>Seis clásicos con gráficos HD, rebobinado, guardado libre y un museo interactivo con minijuegos. Aunque algunas entregas se sienten rígidas, es una recopilación arcade que vale mucho la pena.</description>
+      <comments>https://juegohispano.com/mensaje/resena-lucky-luke-the-lonesome-cowboy-collection</comments>
+    </item>
+    <item>
       <title>[No recomendado] Eggscape</title>
       <link>https://store.steampowered.com/app/4964860/Eggscape/</link>
       <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-4964860-Eggscape--5fe39fd970</guid>
@@ -235,14 +243,6 @@
       <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
       <description>Limpiar objetos olvidados y restaurar recuerdos familiares: experiencia breve, relajante y emotiva, con piano melancólico. Precio algo elevado; mejor en oferta.</description>
       <comments>https://juegohispano.com/mensaje/resena-undusted-cartas-del-pasado</comments>
-    </item>
-    <item>
-      <title>[Informativo] La Muraille 1806</title>
-      <link>https://store.steampowered.com/app/5378030/La_Muraille_1806/</link>
-      <guid isPermaLink="false">steam-curator-9753302-https-store-steampowered-com-app-5378030-La_Muraille_1806--cba7de1d13</guid>
-      <pubDate>Sun, 27 Dec 2026 17:10:24 GMT</pubDate>
-      <description>Tower defense napoleónico contra hordas monstruosas: cartas de condiciones e ideas propias, pero poca variedad de enemigos y partidas repetitivas. Para fans del género.</description>
-      <comments>https://juegohispano.com/mensaje/resena-la-muraille-1806</comments>
     </item>
   </channel>
 </rss>
